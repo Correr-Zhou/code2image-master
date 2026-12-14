@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "particle-flocking",
+  "name": "Particle systems and flocking graphics",
+  "aliases": [
+    "Particle system art",
+    "Flocking graphics",
+    "Boids",
+    "Swarm art",
+    "Murmuration"
+  ],
+  "summary": "Use the changing positions, headings and trails of individual particles to describe the shape and movement of a group.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "separation alignment cohesion",
+      "local steering",
+      "collision avoidance",
+      "particle trails",
+      "seeded simulation"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/particle-flocking/STYLE.md",
+    "techniques": "../styles/particle-flocking/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "p5js",
+          "role": "primary",
+          "purpose": "Advance seeded particle states in fixed time steps. Calculate steering from a shared snapshot, preserve individual position histories and render the chosen frame with short trails or oriented marks."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Replay the selected frame from its seed and initial conditions. Trace individuals near obstacles and wrapped boundaries to find penetration or spurious trails."
+      ]
+    },
+    {
+      "id": "the-flock-opens-around-the-tower",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Advance seeded bird neighborhood rules, project trajectories and calculate tower avoidance."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw the native flock silhouettes, architecture and layered sky to the final canvas."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-flock-opens-around-the-tower/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-flock-opens-around-the-tower/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,93 @@
+{
+  "styleId": "geometric-picture-book",
+  "artwork": "showcase.jpg",
+  "sha256": "a83ac5ca7f364c29cc2633723d53d62350b624c162bf85ccca767a8446704d98",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original geometric bird shapes, shared branch and contrasting gaps."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "d18d5ca12b321195ef3656dc90f97e7bae2f25ce236210875a15dacc1a72f990"
+    },
+    {
+      "path": "source/birds.cjs",
+      "sha256": "e556997b3d2d2bd4ad4b48bd61177141482888a0036882f6201d028d9456d889"
+    },
+    {
+      "path": "source/drawing.cjs",
+      "sha256": "9a8229681db57ae9aa9367b8df39acbea08d1cadcc59e3251fe955e52cb85921"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "c5b9ce9491ac161194f8dc00bc6bbd402ac2c6ad90cf5f6f867720c51bc10292"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "b0efc82c23adbd86e16625f6b608f4c591f861f60c9a7516f2b37284334f3308"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "bb76331bf9141b252f3a6aaad7fccba66c625f240d015e05ad0b22432162b2d4"
+    },
+    {
+      "path": "source/plumage.cjs",
+      "sha256": "a73ea3db0fc1e2faf2fa849a85f379a11cd1daf3d3d8603e6036b372e970c000"
+    },
+    {
+      "path": "source/print.cjs",
+      "sha256": "1b08bb24d9c079b03cc6000401d5a4543f3d6cb5d92f89ca7bfd0c6b61e4598d"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "3f687f0070a62d3498ed19a81a01982f4c85a0bcd768f7cf9f1d554737cc6e32"
+    },
+    {
+      "path": "source/scene.cjs",
+      "sha256": "e6ddcb1687db38811f920e7bb203a0223d0940925cdc0a7018b9335c8bb46a95"
+    },
+    {
+      "path": "source/tree.cjs",
+      "sha256": "d5260dd799cce1908e7c45f09ccd2926595f79700ccd8a9c0f0ce6cdd377d149"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs render.png spread.svg"
+    ],
+    "files": [
+      {
+        "path": "spread.svg",
+        "sha256": "3dbdb13614e0693a748b6bbdf6217d0500ebd51de89c88adfa2339fdbdbaceae"
+      }
+    ]
+  }
+}

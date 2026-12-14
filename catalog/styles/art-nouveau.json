@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "art-nouveau",
+  "name": "Art Nouveau",
+  "aliases": [
+    "Art Nouveau",
+    "Art Nouveau movement",
+    "Jugendstil"
+  ],
+  "summary": "Choose a main curve that runs through both the subject and the layout. Use branches, contours, and negative space to make room for the text.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "whiplash curves",
+      "tangential branching",
+      "negative space around lettering",
+      "decorative contours"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/art-nouveau/STYLE.md",
+    "techniques": "../styles/art-nouveau/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "paperjs",
+          "role": "primary",
+          "purpose": "Find the tangent to the main Bézier curve at specified distances along its arc and use it to control the first segment of each branch. Deliver the path source code and a grouped SVG, retaining the control handles, branch positions, and text area."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Adjust one handle on the main curve. Check whether a kink forms where the branch joins it and whether any decorative arc intrudes on the actual letterforms."
+      ]
+    },
+    {
+      "id": "the-night-orchard",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original brush-shaped botanical contours, type outlines and stacked color fields."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-night-orchard/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-night-orchard/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

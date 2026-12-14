@@ -1,0 +1,98 @@
+{
+  "styleId": "medieval-manuscript-illumination",
+  "artwork": "showcase.jpg",
+  "sha256": "c461632efb86e1ceb74d611c4468fc95b1894ca8696f38bd548c57044f83ce1f",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original pen alphabet, miniature, hare, ornaments and gold leaf as editable paths."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native manuscript geometry at the publication size."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Generate seeded variation in vellum, mineral pigment and worn outer edges."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Composite the parchment and pigment surface, then encode the final PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "render.png"
+    ],
+    "output": "render.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "5269075423e4b8d12989b13d135d04c272a5f4bd9056ace31c1a903da54a964a"
+    },
+    {
+      "path": "source/folio.py",
+      "sha256": "5325f6e52ac96be2fbc5197c83763d81589893779d76e90342b563126ee5424c"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "09e5c7ef1e3526bfd85411a36adfdd9994be1e36a7c97f183e2689a5708a7a69"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "ff77b5653bda960dd7a5187d417b697fb694d143e80b95c470ee7f50d4a3d302"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "e695875fb272a97ee865d263fb89bda6208d5de3385885468868579665b42b19"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "fae564b95de3c5093e42adbf20ab9b539c306f0c88a979468491b185cbedc667"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/surface.py",
+      "sha256": "a675991411790a4fd0176e08d85c642d1152b43769811c0de3bde6862eb8164f"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 folio.py folio.svg",
+      "python3 render.py render.png"
+    ],
+    "files": [
+      {
+        "path": "folio.svg",
+        "sha256": "63e0c083ef2914c842802a6d12da49f5134cc2007db883607725fe82d9f129e0"
+      }
+    ],
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  }
+}

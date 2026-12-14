@@ -1,0 +1,3 @@
+Paint a watercolor titled “The Rice Fields Hold the Sky.” At first light, rows of newly flooded rice terraces hold reflections of the morning sky while mist still gathers between the ridges. A white egret lifts away from one of the pools, and the disturbance it leaves behind is the only part of that reflection still moving. Make the departure feel momentary against the patience of the landscape.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

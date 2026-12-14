@@ -1,0 +1,77 @@
+{
+  "styleId": "wireframe-rendering",
+  "artwork": "showcase.jpg",
+  "sha256": "7cccc802c78444bdc7d994d125a0073f0a2c371d9ea39ac205bfab67d0723e20",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project the modeled instrument and resolve visible and hidden surface curves."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw the weighted wire lines and export the complete image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "7fcd365e9c76923f836ce0826e8a3dd8379b655c62417b0a51decc5b491389c0"
+    },
+    {
+      "path": "source/bridge.py",
+      "sha256": "3d7c2c639bca6b0c0d678cfffe2652c114192c032ca04992062c89ccaed8ca60"
+    },
+    {
+      "path": "source/cello.py",
+      "sha256": "a797da7896610838cb59a5c3ab528e546f4db4746dab6d43ac742b6c7bdaa4ca"
+    },
+    {
+      "path": "source/engine.py",
+      "sha256": "e0bdbcdadfbc290c52432c36a6763e6a2a75fd1d2e8402b069d9df5bcfa0769f"
+    },
+    {
+      "path": "source/fittings.py",
+      "sha256": "ea7942739ea974c417acd870a5885ccf36c1d65704f77189eb56a9fb3e3ebc23"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "8744a4d6e7cf685a15cb7f4ab0be6436a78d28f3f03f29829e112dced02a1436"
+    },
+    {
+      "path": "source/plates.py",
+      "sha256": "251ecea96b01352fad0dbc77d4cb5987ef95b01bcd66fe41d3c8b1716d938f72"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "8793195f04ae755cc7d76b48127dc3b412a224c92cdb0d1206a88b95858966f8"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "a943240c0173f18d5ee1a36b19d3e6ba7c520eef74ca7308aa7d46847b21827e"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Make a copperplate mezzotint titled “The Watchmaker’s Midnight.” On a watchmaker’s workbench, an opened pocket watch lies on a dark cloth, with one tiny gear beside it and the hinged lid catching a narrow glow. Only the near objects emerge from the room. Let the brightest marks disclose the turning metal and the shallow space inside the case while so much of the image remains quiet and dark that the viewer has to adjust their eyes.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

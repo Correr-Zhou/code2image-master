@@ -1,0 +1,3 @@
+Make a woodcut titled “The Sail Comes Down.” At a timber wharf just before a squall, two people on a moored fishing boat are lowering a sail that still catches the wind. One steadies the boom as the other gathers the sail. Make the stubborn shape of the wind, the boat’s weight against the wharf, and the coordination of the two gestures legible in a small ink-and-paper silhouette. Keep the palette to black ink and the paper.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

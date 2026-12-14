@@ -1,0 +1,73 @@
+{
+  "styleId": "typographic-poster",
+  "artwork": "showcase.jpg",
+  "sha256": "5897163a5d53b2f43d7d6d0370a3763620e75908b8c06353d3358eba25f270d7",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original Bézier letterforms, decreasing scales and precise spaces."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "838f6858fd4b8a2dc5d12d7c4ec789d7a09db2af902286461a15ad7c008345e6"
+    },
+    {
+      "path": "source/lettering.cjs",
+      "sha256": "d0a8b573d92cb17cb01ff9afc67efad92471916fc8066d958092018ee8de3d95"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "70b94c664859f7099eaf95a0d69da955f1badb768832e41ef9616821eecf9280"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "7aaf095b7b4693089cb3a53429a4753c1f128e237b4ee5029655a1bbcd569c42"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "c13cc1609d7840efbf968955bf88273498819fea518a5c81eba0f95cc8ebb707"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "1f3c9c898ed5ec4cab4f204337746c6f06e494697350f5c579bf340ef39adecc"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs render.png poster.svg"
+    ],
+    "files": [
+      {
+        "path": "poster.svg",
+        "sha256": "26c3091586d5cd988540b034e61f8541d2ae7c0024b2cc0730e3da96138d4a76"
+      }
+    ]
+  }
+}

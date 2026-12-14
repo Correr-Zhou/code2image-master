@@ -1,0 +1,3 @@
+Make a monotype titled “The Tide Erases the Path.” A late incoming tide spreads across a broad beach where a single trail of footprints curves toward the water. The nearer prints still hold their edges, while the last ones lose their form inside a sheet of moving water. Make the slow disappearance carry the feeling of the picture. Let the transfer of ink make the submerged and exposed sand feel different, and keep the figure who made the prints outside the frame.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,77 @@
+{
+  "styleId": "minimalist-graphic-design",
+  "artwork": "showcase.jpg",
+  "sha256": "25098ff51b0dd0c8789fd7c76a5a11db70f921fa7b3593d50a48107311d04786",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the two original contours, profile-shaped counterform and restrained hand-drawn capitals."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "3dfefe5d00c2199e9240429595f04a086b13bf8620f74a1558ab5743c3ae4ebd"
+    },
+    {
+      "path": "source/lettering.cjs",
+      "sha256": "2bb75beffb9857f0795b479263dd5fb7413b6fdba9dd83a9fa7828cc93cb2d01"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "ab107db465c968a77b49c5d6ceca00d4671de0e9c1f7b048a2f14446f69b9e4a"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "d5c8e2738a781ac242f73605833bce7fb9e93b4aaf03af27f76a25b769172dbb"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "28e59cc2485826b245ad02cde0a0d9a986de7197a2c6d29a108e54322316a504"
+    },
+    {
+      "path": "source/profile.cjs",
+      "sha256": "bc77b95120acab835f69acd26971b282e3c3bb984117200f08959516af08403f"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "210c86c6cd7370af19db112f77d1b31cb17a32c59a81bded92e992a80fc807bc"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs rendered.png artwork.svg"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "2210f5d38f7930a870436e2303fac9971c776618aeca7af51a7f3a0a2426ae2d"
+      }
+    ]
+  }
+}

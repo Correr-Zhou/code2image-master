@@ -1,0 +1,3 @@
+Make a spot-color screen print titled “The Umbrella Crossing.” A burst of rain has sent people with open umbrellas across a broad city crossing at the same time. A small child’s umbrella travels close to a larger umbrella and briefly disappears behind it. Let the traffic stripes and the moving canopies form a bold rhythm, with the pair still easy to follow through the crowd. Use no lettering and at most four ink colors, plus paper.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

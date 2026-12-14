@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "ceramic-glaze-relief",
+  "name": "Glazed ceramic relief",
+  "aliases": [
+    "Glazed ceramic relief",
+    "Glazed tile relief",
+    "Relief in glazed clay"
+  ],
+  "summary": "Raised forms, impressed grooves and variations in glaze tone together convey the volume and sheen of the fired ceramic surface.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "height field",
+      "color from glaze pooling",
+      "rounded ridges",
+      "clay body"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/ceramic-glaze-relief/STYLE.md",
+    "techniques": "../styles/ceramic-glaze-relief/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Use a Blender script to build raised ridges and impressed grooves with rounded profiles. Deepen the glaze color in recesses and use one side light to bring out the volume. Deliver a scene that retains the relief geometry, glaze material and light position, along with a render from the camera."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Move the light to verify that highlights travel along the ridges. Then check that the concentration of color at the bottom of each groove corresponds to its depth. An image cannot verify the result of an actual firing."
+      ]
+    },
+    {
+      "id": "the-first-blossom",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Model the native relief height field, its carved surfaces, normals, glaze pooling and shared light."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Encode the projected RGB relief as the final full-resolution PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-first-blossom/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-first-blossom/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

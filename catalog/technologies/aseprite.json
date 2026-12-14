@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "aseprite",
+  "name": "Aseprite",
+  "aliases": [
+    "pixel editor"
+  ],
+  "kind": "application",
+  "summary": "Maintains a palette, layers and per-frame cels on a pixel grid, making it suitable for sprite animations and atlases that can be edited further.",
+  "tags": [
+    "pixel/sprite editing",
+    "frame-by-frame pixel art",
+    "animated sprites",
+    "frame tags",
+    "pixel art atlas",
+    "sprite sheet"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "ASE/ASEPRITE project",
+    "Lua script or CLI arguments"
+  ],
+  "outputs": [
+    "ASEPRITE",
+    "PNG atlas and JSON metadata"
+  ],
+  "editable": [
+    "layers, cels and frame durations",
+    "tags and palette",
+    "scripts"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Requires an installed copy of Aseprite that you are authorized to use. Check scripts and CLI options against the installed version."
+  ],
+  "sources": [
+    "https://www.aseprite.org/",
+    "https://www.aseprite.org/docs/cli/"
+  ],
+  "reference": "references/aseprite.md",
+  "evidence": []
+}

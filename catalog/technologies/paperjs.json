@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "paperjs",
+  "name": "Paper.js",
+  "aliases": [
+    "Paper JS"
+  ],
+  "kind": "library",
+  "summary": "Edit outlines using paths with tangent handles and Boolean operations. This suits cutting, making cutouts and building interactive curve tools.",
+  "tags": [
+    "2D paths",
+    "Bézier handles",
+    "boolean paths",
+    "compound path",
+    "path Boolean operations",
+    "outline intersection",
+    "Bézier control handles",
+    "compound paths"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript or PaperScript",
+    "path points, Bézier control handles or supported SVG"
+  ],
+  "outputs": [
+    "Paper.js project JSON",
+    "image/svg+xml（exportSVG）",
+    "Canvas pixels (canvas snapshot)"
+  ],
+  "editable": [
+    "layers, Path, Segment and handles in the project JSON",
+    "Boolean construction steps and interactions in the script"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Boolean operations create new result objects. Exporting SVG lets you exchange the resulting geometry. To readjust the two inputs to an operation, you must save the original paths."
+  ],
+  "sources": [
+    "https://paperjs.org/",
+    "https://paperjs.org/reference/pathitem/",
+    "https://paperjs.org/reference/project/",
+    "https://paperjs.org/reference/segment/"
+  ],
+  "reference": "references/paperjs.md",
+  "evidence": []
+}

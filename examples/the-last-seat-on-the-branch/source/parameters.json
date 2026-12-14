@@ -1,0 +1,15 @@
+{
+  "camera": [8, 19, 1.1, 9, -8],
+  "branch": {"root": -160, "tip": 710, "owl": 357, "load": 15, "plantedOffset": -56},
+  "visitor": {"center": [760, 293, 30], "scale": 1},
+  "palette": {
+    "paperTop": "#F4E6C7", "paperBottom": "#FBEDD5",
+    "wood": "#484154", "woodLight": "#655569", "woodMid": "#53495C", "woodCut": "#A18888",
+    "leafDark": "#355D61", "leaf": "#548078", "leafLight": "#86A597",
+    "body": "#CF6943", "breast": "#E68A57", "mantle": "#B74F36", "wing": "#A54938", "wingShade": "#8A4039",
+    "face": "#ECAD74", "disc": "#F8DEA9", "ivory": "#FFF1CA", "honey": "#E6A142",
+    "iris": "#BC8147", "eye": "#302F40", "foot": "#A5523C",
+    "bird": "#337D7C", "birdWing": "#296A70", "birdDeep": "#284E60", "birdLight": "#A6CABE", "bib": "#E6A957"
+  },
+  "print": {"seed": 85463, "grain": 0.78}
+}

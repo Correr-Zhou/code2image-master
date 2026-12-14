@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "regl",
+  "name": "regl",
+  "aliases": [
+    "functional WebGL"
+  ],
+  "kind": "library",
+  "summary": "Encapsulate WebGL state in JavaScript draw commands for repeated drawing and for textures updated iteratively by swapping two framebuffers.",
+  "tags": [
+    "WebGL rendering",
+    "draw command",
+    "ping-pong framebuffer",
+    "regl.prop",
+    "multipass rendering",
+    "ping-pong buffering",
+    "drawing commands",
+    "iterative textures",
+    "large instance counts",
+    "instanced arrays"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript regl configuration and GLSL ES",
+    "attributes, uniform values, textures and framebuffers",
+    "props for each command invocation"
+  ],
+  "outputs": [
+    "framebuffers/textures (for subsequent passes)",
+    "pixel arrays (regl.read)",
+    "canvas snapshots (encoded by the host)"
+  ],
+  "editable": [
+    "command configuration, shaders, geometry buffers and initial state",
+    "parameters, time and resource dimensions passed at each step"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Check the WebGL extensions for texture format support and renderability. A single texture cannot serve as both a read source and a write attachment in the same pass."
+  ],
+  "sources": [
+    "https://github.com/regl-project/regl",
+    "https://github.com/regl-project/regl/blob/gh-pages/API.md"
+  ],
+  "reference": "references/regl.md",
+  "evidence": []
+}

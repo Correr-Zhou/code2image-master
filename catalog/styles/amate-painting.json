@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "id": "amate-painting",
+  "name": "Mexican amate bark paper painting",
+  "aliases": [
+    "Mexican amate bark painting",
+    "Nahua amate painting",
+    "Amate bark paper art",
+    "Amate paper painting",
+    "Nahua landscape on amate"
+  ],
+  "summary": "Use documented Guerrero mark and color conventions to draw river bends, slopes, fields and narrative groups. Preserve the role of the bark grain, opaque brush marks and local change in older sheets.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "bark paper support",
+      "color groupings for narrative scenes",
+      "opaque paint",
+      "exposed paper fibers",
+      "local figure and building conventions",
+      "river and hillside patterns on bark paper"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/amate-painting/STYLE.md",
+    "techniques": "../styles/amate-painting/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Build crossing fibers in the coordinates of the whole sheet. Draw a landscape or narrative scene using documented local contour and color. Keep paint coverage editable and check the contrast of bare versus painted bark."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Consult the source for the subject to check how the elements of the scene relate to one another. Spot-check a single bundle of fibers from bare paper into a thickly painted area. The amount of fiber covered should vary with the paint.",
+        "Test the important figures and buildings against the selected works before adding the small field marks.",
+        "Compare the main river, slope and plant marks to relevant Guerrero examples before adding age. Then examine where fibers emerge from thin paint."
+      ]
+    },
+    {
+      "id": "when-the-balsas-bends",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Paint the original river, hills, terraces, boulders and plants, draw crossing bark fibers, and encode the final PNG."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Project the shared terrain, calculate curved brush contours and build correlated paper and pigment fields."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/when-the-balsas-bends/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/when-the-balsas-bends/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

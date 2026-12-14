@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "soft-3d",
+  "name": "Soft-lit 3D illustration",
+  "aliases": [
+    "Soft-lit 3D illustration",
+    "soft 3d"
+  ],
+  "summary": "Actual geometry, soft light sources, differences between materials, and contact shadows make the spatial relationships clear.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "technique": [
+      "soft lighting",
+      "contact shadows"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/soft-3d/STYLE.md",
+    "techniques": "../styles/soft-3d/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "shelter-at-three-ten",
+      "tools": [
+        {
+          "id": "cpp",
+          "role": "primary",
+          "purpose": "Trace geometry, sampled area lights, soft occlusion and wet-ground reflections."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Generate the editable scene and process rendered layers."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Assemble and export the full-resolution image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/shelter-at-three-ten/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/shelter-at-three-ten/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

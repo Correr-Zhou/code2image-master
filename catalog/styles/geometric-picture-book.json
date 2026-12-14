@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "geometric-picture-book",
+  "name": "Geometric picture-book illustration",
+  "aliases": [
+    "Geometric picture-book illustration",
+    "Geometric children's book illustration",
+    "Geometric picture books"
+  ],
+  "summary": "Build characters from a family of related geometric shapes. Convey the action through proportion, tilt, repetition and the placement of empty space across a spread.",
+  "tags": {
+    "domain": [
+      "illustration"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "variations on a base shape",
+      "double-page composition",
+      "shape language",
+      "repetition and variation",
+      "page turns"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/geometric-picture-book/STYLE.md",
+    "techniques": "../styles/geometric-picture-book/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svgjs",
+          "role": "primary",
+          "purpose": "Use symbols and instances to store the characters’ basic geometric shapes. Vary poses, the proportions of individual parts and the number of repetitions from spread to spread. Deliver the SVG.js composition source and an independently editable SVG for each spread. Mark the base shape IDs and the position of the binding line."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Compare two successive spreads to check the action and the features that identify each character. Check the trim and binding positions to see whether they swallow any detail needed for the reveal after the page turn."
+      ]
+    },
+    {
+      "id": "the-last-seat-on-the-branch",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original geometric bird shapes, shared branch and contrasting gaps."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-last-seat-on-the-branch/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-last-seat-on-the-branch/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

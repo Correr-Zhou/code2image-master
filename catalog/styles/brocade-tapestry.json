@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "brocade-tapestry",
+  "name": "Brocade and tapestry",
+  "aliases": [
+    "Brocade and tapestry",
+    "Woven tapestry",
+    "Brocade",
+    "Discontinuous-weft tapestry",
+    "Brocade weaving"
+  ],
+  "summary": "Work the textile structure into the image by following the warp and weft when laying out color boundaries or repeating woven motifs.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "warp and weft",
+      "discontinuous weft",
+      "weft-float patterning",
+      "pattern repeat"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/brocade-tapestry/STYLE.md",
+    "techniques": "../styles/brocade-tapestry/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Take the weft-faced tapestry approach. Record the weft segments of each color by warp column and weft row. Change colors row by row along diagonal edges and draw the interlock between neighboring colored wefts at one vertical color boundary. Generate an SVG organized by row from the table of color segments, and deliver the table with the image."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Zoom in and check that you can trace the weft row from the interlock into the color areas on both sides. View the outlines of the color blocks at delivery size. This approach covers only the selected tapestry weave."
+      ]
+    },
+    {
+      "id": "the-flock-through-the-pass",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Draw and composite the editable cartoon and visible yarn surface."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Sample a weave grid and model the yarn relief and hanging shape."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-flock-through-the-pass/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-flock-through-the-pass/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

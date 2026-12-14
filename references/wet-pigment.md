@@ -1,0 +1,19 @@
+# Let wet passages change existing pigment
+
+Use when a meeting of washes needs to carry depth, light, form or atmosphere in watercolor or ink wash. Choose a small number of actual passages and their neighboring dry edges. Make the subject or value relationship legible at normal viewing size. A crisp contact, a controlled glaze or a still expanse of paper can be right for other passages. This is a drawing method for the existing formal pass; it requires no extra image, review or preview.
+
+## Choose where two marks interact
+
+Design the visible relationship before simulating it. Decide what was put down first, what meets it while it is still wet, and where that meeting should stop. For a wash that turns a form, let one color creep into its neighbor along the actual turn, and let a nearby quiet area keep the large shape intact. For a form receding through mist, carry pigment from a selected part of its edge into an adjoining damp passage, retaining a recognizable anchor on the dry side. For an ink-and-wash accent, a clear mark may carry across dry paper but spread and change density where it enters an existing damp wash.
+
+Define the wet domain from those forms. It can span two incoming pigment shapes within the same paint layer, or be narrow and local. Include a gentle change from wetter to drier where the transition needs to taper. Respect the chosen paper reserves and hard stopping boundaries. Keep scene visibility separate: a pigment interaction within an opaque object cannot make a hidden background visible through the object, and two separate objects need not share wet pigment simply because their regions touch on the screen.
+
+## A small implementation is enough
+
+Separate **where pigment can move** from **where pigment has already been laid**. For one passage, a local grid/buffer of wetness and mobile pigment amounts is enough. Place the first wash in it, add or re-wet a selected area and add the adjoining wash, then allow the combined mobile pigment to exchange between adjacent wet cells. On a dry boundary the transfer falls to zero; inside a damp area it can be weak; a supported flow direction can make the transfer stronger one way. One simple option is to transfer a little of each pigment in proportion to the difference in concentration between neighboring cells, with a weight limited by the smaller wetness of the two cells. Keep transfer bounded, and let the artist limit its extent, its direction and the amount of original color that remains. A shared paint program can also do this directly if it really supports wet interaction between strokes.
+
+Stop the movement while the areas still have distinct clear cores and the intended edge has the right width. Treat the settled result as fixed. Dry overlays can deepen or interrupt it without transporting that fixed layer. Keep paper light and pigment amounts separate when mapping the result back to display colors; limit buildup where further darkening would make the relationship muddled. A damp wash between two other marks can be a useful carrier; the reserved white of the paper and sharp drawn accents can hold the focus.
+
+## Judge the meeting in the finished picture
+
+Look for both evidence of a real local pigment interaction and the visual reason for using it. Their meeting should change the receiving region, for example by carrying an old color farther where it was rewetted or letting unequal deposits mingle without erasing the form. Compare it with the nearby dry contact and the large value masses. If the transition reads as fog over everything or mud, restrict how much can move or use a simpler dry treatment. If the relevant color or boundary has barely changed at intended size, widen or relocate the wet passage or pick a different method. Use any tool or equivalent construction that gives the effect. Independent blurs and noise applied to separate shapes do not by themselves produce moving pigment.

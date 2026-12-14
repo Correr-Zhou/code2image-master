@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "skia",
+  "name": "Skia",
+  "aliases": [
+    "Skia"
+  ],
+  "kind": "library",
+  "summary": "Composites 2D content on a SkCanvas using paths, paints and image filters. It can sample a raster surface or record drawing commands for playback.",
+  "tags": [
+    "2D raster/vector engine",
+    "SkCanvas",
+    "SkPath",
+    "SkPaint",
+    "display list",
+    "raster surface",
+    "path drawing",
+    "image filters",
+    "drawing command playback"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "C++ drawing code or the corresponding language bindings",
+    "SkPath, SkPaint, fonts and image assets",
+    "surface dimensions and color space"
+  ],
+  "outputs": [
+    "SkImage snapshot",
+    "image/png (requires a PNG encoder)",
+    "SkPicture recording of drawing commands (optional)"
+  ],
+  "editable": [
+    "host code, geometry and drawing parameters",
+    "SkPicture can replay drawing commands. Independent layers and domain objects must be retained in the source model."
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "The available interfaces for CPU/GPU surfaces, encoders and language bindings depend on the build and version."
+  ],
+  "sources": [
+    "https://skia.org/",
+    "https://skia.org/docs/user/api/skcanvas_overview/",
+    "https://api.skia.org/classSkPictureRecorder.html",
+    "https://api.skia.org/classSkSurface.html"
+  ],
+  "reference": "references/skia.md",
+  "evidence": []
+}

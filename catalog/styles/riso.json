@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "riso",
+  "name": "Riso",
+  "aliases": [
+    "Risograph printing",
+    "Stencil duplicating",
+    "Riso stencil printing",
+    "Risograph",
+    "RISO printing"
+  ],
+  "summary": "Separate the image into ink-density maps, one for each spot color. The white of the paper and overprints of transparent ink produce additional hues and tonal values.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "spot-color overprinting",
+      "stencil",
+      "color separations"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/riso/STYLE.md",
+    "techniques": "../styles/riso/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Write each spot color as a separate grayscale ink-density map. Apply any screen texture or whole-plate offset only to the plate it belongs to. Composite the plates according to the paper color and the way the transparent inks overlap. Deliver the separations as native-size PNGs, the printing order, color swatches, and the composite print image."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "View each plate separately to check the areas set aside for overprinting. Check whether the smallest type is legible at the chosen offset. Matching the ink colors and paper requires a physical proof."
+      ]
+    },
+    {
+      "id": "night-garden",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Keep the two spot-color separations and title paths editable."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the independent ink-density plates."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/night-garden/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/night-garden/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

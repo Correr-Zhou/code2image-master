@@ -1,0 +1,40 @@
+{
+  "fonts": [
+    {
+      "id": "noto-serif-sc-regular",
+      "family": "Noto Serif SC",
+      "sha256": "a513b97fa1503422d78ee1f40415db736926e2d0d8d99701bdcede8cf6f6058e",
+      "licenseSha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+    },
+    {
+      "id": "lxgw-wenkai-gb-lite-regular",
+      "family": "LXGW WenKai GB Lite",
+      "sha256": "8a07213b51a7c5a61d7ce192728f21483cdbbcb9c74cedf461c57ab35a762d45",
+      "licenseSha256": "96b4e277f74412568e53ec799a1f3d1c839a23def5bba640af9243045756653e"
+    },
+    {
+      "id": "inter-regular",
+      "family": "Inter",
+      "sha256": "db2007cac3f58427030755b0ff368cceef98dc503cf6d3d2aa366a4743f9749f",
+      "licenseSha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "id": "lora-regular",
+      "family": "Lora",
+      "sha256": "76aed5c1cd113d023a0392348a923ac9d18923d7c20feb8373329e809952a6af",
+      "licenseSha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+    },
+    {
+      "id": "dejavu-serif-regular",
+      "family": "DejaVu Serif",
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa",
+      "licenseSha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "id": "liberation-mono-regular",
+      "family": "Liberation Mono",
+      "sha256": "395fa5ab8d40c8eba390ced528744ea75a7f69aabf3e68b6f925ca0e39a27370",
+      "licenseSha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    }
+  ]
+}

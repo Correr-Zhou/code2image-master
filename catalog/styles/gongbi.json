@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "gongbi",
+  "name": "Gongbi heavy-color painting",
+  "aliases": [
+    "Gongbi heavy-color painting",
+    "Gongbi zhongcai",
+    "Meticulous-style heavy-color painting",
+    "Gongbi color painting"
+  ],
+  "summary": "Use line drawing to establish overlaps and the bearing of each form, graded washes to describe local turns, and an overall glaze to unify the layers of rich color.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "brush outlining",
+      "graded washes within individual forms",
+      "glazing",
+      "retracing outlines"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/gongbi/STYLE.md",
+    "techniques": "../styles/gongbi/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Vary the width of the contours to describe how petals or folds of clothing overlap. Within each enclosed color area, build up graded washes layer by layer from the base or the fold. Then glaze the color and selectively retrace the lines. Deliver an SVG with separate groups for the uncolored line drawing, graded washes, glazes and retraced lines."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Toggle the layers one by one. Check that lines disappear where another form covers them and that the direction of the wash follows the structure of each adjacent fold."
+      ]
+    },
+    {
+      "id": "the-lotus-leaf-lets-go",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Render graded washes, fine brush-shaped outlines and the projected contours of the leaf and insect."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-lotus-leaf-lets-go/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-lotus-leaf-lets-go/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

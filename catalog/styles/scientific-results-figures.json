@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "scientific-results-figures",
+  "name": "Scientific results figures",
+  "aliases": [
+    "Research results figure",
+    "Scientific results figure",
+    "Paired observations",
+    "Experimental results plot",
+    "Multi-panel research figure"
+  ],
+  "summary": "Show independent units, paired observations and estimates on scales that let readers judge effect size, variability and uncertainty.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "within-subject change",
+      "technical replicates",
+      "sample size",
+      "confidence interval",
+      "paired measurements"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/scientific-results-figures/STYLE.md",
+    "techniques": "../styles/scientific-results-figures/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "matplotlib",
+          "role": "primary",
+          "purpose": "Map identified samples and units onto comparable axes from the analysis table. Draw paired trajectories and the requested estimate with its interval. Retain the plotting code, data and vector figure."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check a pair, the direction of its difference, the independent sample count and the meaning of each interval against the analysis."
+      ]
+    },
+    {
+      "id": "how-much-evidence-fits",
+      "tools": [
+        {
+          "id": "matplotlib",
+          "role": "primary",
+          "purpose": "Draw the paired budget curves, grouped bars, error ring and typography from the synthetic analysis table."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/how-much-evidence-fits/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/how-much-evidence-fits/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

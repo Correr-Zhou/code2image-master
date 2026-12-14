@@ -1,0 +1,14 @@
+{
+  "ground":"#EF764F",
+  "ink":"#321D29",
+  "highlight":"#FFF0CB",
+  "secondaryGain":"#86403B",
+  "rule":"#AD503D",
+  "canvasWidth":2560,
+  "canvasHeight":1440,
+  "plotLeft":448,
+  "plotRight":1232,
+  "firstRow":265,
+  "rowStep":62,
+  "fruitScale":0.95
+}

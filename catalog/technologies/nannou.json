@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "nannou",
+  "name": "nannou",
+  "aliases": [
+    "creative coding in Rust"
+  ],
+  "kind": "library",
+  "summary": "Use a Rust model and the Draw API to map simulation state to geometry and capture window frames at specified time steps.",
+  "tags": [
+    "Rust creative coding",
+    "Rust generative art",
+    "wgpu",
+    "window capture",
+    "drawing in Rust",
+    "state model",
+    "window frame capture",
+    "centered coordinates"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Rust crate、Cargo.toml/Cargo.lock",
+    "Model state, seed, coordinates and assets",
+    "window and GPU device"
+  ],
+  "outputs": [
+    "window frames",
+    "image/png (specify a PNG path in Window::capture_frame)"
+  ],
+  "editable": [
+    "Model, drawing functions and input data in the Rust source",
+    "locked crate version, random state and frame number"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "This page uses the nannou 0.19 API. Window, graphics adapter and asynchronous frame capture behavior varies by platform or major version."
+  ],
+  "sources": [
+    "https://nannou.cc/",
+    "https://docs.rs/nannou/0.19.0/nannou/draw/struct.Draw.html",
+    "https://docs.rs/nannou/0.19.0/nannou/window/struct.Window.html",
+    "https://guide.nannou.cc/"
+  ],
+  "reference": "references/nannou.md",
+  "evidence": []
+}

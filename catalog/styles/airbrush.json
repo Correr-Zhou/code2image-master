@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "airbrush",
+  "name": "Airbrush illustration",
+  "aliases": [
+    "Airbrush illustration",
+    "Airbrush",
+    "Airbrushed illustration"
+  ],
+  "summary": "The thinning, feathered edge of the spray meets the hard edge cut by a mask. Directional layers of sprayed color and bands of reflected light give the form volume.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "spray pattern",
+      "masking",
+      "atomized feathered edges"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/airbrush/STYLE.md",
+    "techniques": "../styles/airbrush/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Build up grayscale spray patterns along the path of the airbrush, with each pattern fading from the center outward. Use removable masks to define the edges of objects. Save the spray radius, path, masks, and composite PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Move one mask and recalculate. Check that hard edges occur only where the spray was masked and that tonal transitions remain continuous on both sides of the band of reflected light on the rounded form."
+      ]
+    },
+    {
+      "id": "the-last-turn-of-the-carousel",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build localized spray gradients, reflected bands and masked edges."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native airbrush construction to QHD."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-last-turn-of-the-carousel/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-last-turn-of-the-carousel/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

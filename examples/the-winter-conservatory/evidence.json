@@ -1,0 +1,131 @@
+{
+  "styleId": "etching",
+  "artwork": "showcase.jpg",
+  "sha256": "486575657679365b1ca065dbf74270f837b4c765f22ae9e2107a644352989bd5",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Build the line etching and local hatching as editable paths."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the etched linework."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Apply the ink impression and paper finish."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "draw.py"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "d891197926038f69b366266ec32d9f4f9cefba2dff5c76d3ef635155f8e33bb0"
+    },
+    {
+      "path": "source/assets/Liberation-LICENSE.txt",
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "source/botany.py",
+      "sha256": "c2391bee4f9db453f62d2ca72f311e1f58b2afc10105f291e2e8ed79f185169b"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "e4dc06194e1fb31bff18413d37affd056dea0a6da810bbff236199b4ffabfc18"
+    },
+    {
+      "path": "source/environment.py",
+      "sha256": "37ec67c2278fc863ef8e80b85dd7c4fd40dfe34ef529fa24ef6c08a830d18ff5"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "b4457f16f696a6f6472d38f51a117caf0ae60f4edd274807b4de398fe158e964"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "cb8a49d38f1a349e743557128002d994b6960ca49faac327e0cee86803262384"
+    },
+    {
+      "path": "source/glasshouse.py",
+      "sha256": "409883c6dd1ec21ecab92a7f8c96eedc89e82ee0ce95d990021a1a0696105d8a"
+    },
+    {
+      "path": "source/impression.py",
+      "sha256": "d7ef6c8b03dd3a066c3a1b61dd7dc1628f7b1179952dcc5e9bf0abbf32135582"
+    },
+    {
+      "path": "source/ironwork.py",
+      "sha256": "01285030f214f11f98dc0fd1c8ecdbaea1018d5ad4b9b033638480501384fcd2"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "8b98fec0a596e80c2ea312d85bfb6654eadf694bb5e98145d1f4c41068c169ac"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "3cdcbf166045681981a17774b63edcf94b9c0a9b38a6d7495e77e34a7821497f"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "8d2fb6f3eb21152618391ddfb1ea1c571c2beab0429f1a12020ff4f3e500df40"
+    },
+    {
+      "path": "source/plants.py",
+      "sha256": "2e5a23045fef7147f7ecfd77ed0b18aa3bcc4cf676755f0098f5361122b1c369"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "926c838e27fac234181ad30ea5c2d7ba2327232191cd8a6d648742f4e1dde9f5"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python -B draw.py --output vector.png --svg conservatory.svg"
+    ],
+    "files": [
+      {
+        "path": "conservatory.svg",
+        "sha256": "c2b97a1ca8849903196d0e0446aa63784cdd18dc0fe17546cbe5a7c0f5aaba3a"
+      }
+    ],
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "sharedFonts": [
+    {
+      "path": "source/assets/LiberationSerif-Italic.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-Italic.ttf",
+      "sha256": "eaeaf7f2b12544ecde64290c1fa7ec403ff70fd58b313637b265400b20249242"
+    }
+  ]
+}

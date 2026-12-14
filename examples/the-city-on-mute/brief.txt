@@ -1,0 +1,3 @@
+Draw an original editorial metaphor illustration titled “The City on Mute.” The claim is that silencing complaints does not repair the harm. A giant mute button presses down on the visible bell of a civic emergency signal, yet the same pressure visibly cracks the block it is supposed to protect. Make the interaction undeniable as one physical action and let the visual contradiction work at small editorial size. Use no added lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

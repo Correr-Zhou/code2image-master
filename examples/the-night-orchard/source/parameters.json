@@ -1,0 +1,27 @@
+{
+  "width":2560,
+  "height":1440,
+  "titleFirst":"THE",
+  "titleSecond":"NIGHT",
+  "titleThird":"ORCHARD",
+  "exhibition":"A TWILIGHT BOTANICAL EXHIBITION",
+  "date":"18–29 OCTOBER",
+  "colors":{
+    "night":"#252638",
+    "ground":"#345754",
+    "arch":"#526363",
+    "ink":"#39343c",
+    "deepGreen":"#294b4c",
+    "sage":"#809780",
+    "paper":"#f4e2bb",
+    "gold":"#d3a675",
+    "copper":"#a96e62",
+    "pollen":"#dfa558"
+  },
+  "blossomScale":1.21,
+  "flowerLoad":39,
+  "stemWidth":25,
+  "headlineScale":1,
+  "paperGrain":0.64,
+  "seed":18429
+}

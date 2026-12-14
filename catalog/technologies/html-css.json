@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "html-css",
+  "name": "HTML/CSS",
+  "aliases": [
+    "HTML",
+    "CSS",
+    "web layout",
+    "browser layout"
+  ],
+  "kind": "language",
+  "summary": "Uses browser layout to position editable titles, labels and layered image assets.",
+  "tags": [
+    "layout",
+    "typography",
+    "composition",
+    "typesetting",
+    "text",
+    "layers",
+    "poster layout",
+    "multilingual titles",
+    "combined text and image layout",
+    "poster typography",
+    "text layout",
+    "multilingual typography"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "parameters",
+    "HTML/CSS source",
+    "image/svg+xml",
+    "image/png"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "text",
+    "layout",
+    "colors",
+    "native source"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Browser capture requires a working browser. Wait for the specific fonts and images used by the composition before capturing it.",
+    "Retain the HTML, CSS, font declarations and assets to revise the text or layout."
+  ],
+  "sources": [
+    "https://html.spec.whatwg.org/",
+    "https://www.w3.org/Style/CSS/"
+  ],
+  "evidence": [],
+  "reference": "references/html-css.md"
+}

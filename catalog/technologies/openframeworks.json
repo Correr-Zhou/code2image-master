@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "openframeworks",
+  "name": "openFrameworks",
+  "aliases": [
+    "Open Frameworks"
+  ],
+  "kind": "library",
+  "summary": "Draw polylines, meshes or GPU content into an ofFbo in a C++ application. You can read the result back and export it at fixed dimensions.",
+  "tags": [
+    "C++ creative coding",
+    "ofFbo",
+    "ofMesh",
+    "offscreen framebuffer",
+    "offscreen FBO",
+    "real-time meshes",
+    "offscreen output",
+    "C++-driven installations"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "openFrameworks C++ project",
+    "ofPath, ofMesh, textures or shaders",
+    "window/GL configuration and data assets"
+  ],
+  "outputs": [
+    "ofTexture (FBO texture)",
+    "ofPixels (readback to the CPU)",
+    "image/png (via ofSaveImage)"
+  ],
+  "editable": [
+    "C++ project, addons configuration and bin/data assets",
+    "geometry vertices, render state and frame parameters"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "An offscreen FBO still requires a graphics context. Support for OpenGL configurations, antialiasing and pixel formats differs across platforms."
+  ],
+  "sources": [
+    "https://openframeworks.cc/",
+    "https://openframeworks.cc/documentation/gl/ofFbo/",
+    "https://openframeworks.cc/documentation/graphics/ofImage/",
+    "https://openframeworks.cc/documentation/graphics/ofPath/"
+  ],
+  "reference": "references/openframeworks.md",
+  "evidence": []
+}

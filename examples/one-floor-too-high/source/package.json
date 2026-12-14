@@ -1,0 +1,8 @@
+{
+  "name": "one-floor-too-high",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native vector illustration and deterministic PNG render",
+  "engines": { "node": "22.22.3" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

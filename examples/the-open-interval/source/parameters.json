@@ -1,0 +1,14 @@
+{
+  "palette": {
+    "white": "#F7F6EF",
+    "ink": "#191A18",
+    "red": "#DC3328",
+    "blue": "#173EA2",
+    "yellow": "#F8CA29"
+  },
+  "red_right": 278,
+  "entry_height": 21,
+  "yellow_left": 714,
+  "yellow_base": 313,
+  "floor_end": 808
+}

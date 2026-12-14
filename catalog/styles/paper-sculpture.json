@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-sculpture",
+  "name": "Paper sculpture",
+  "aliases": [
+    "Paper sculpture",
+    "Paper relief",
+    "Folded-paper relief"
+  ],
+  "summary": "Use the folded planes of a sheet, its cuts, and the spacing between layers to give the silhouette depth and determine where the shadows fall.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "mountain and valley folds",
+      "layer height",
+      "fold ridges",
+      "cast shadow placement"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/paper-sculpture/STYLE.md",
+    "techniques": "../styles/paper-sculpture/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Build mountain and valley folds in a paper mesh whose faces share fold lines. Split the edges at cuts, space the layers according to the paper thickness, and set up a backing sheet to receive shadows. Deliver the source script with adjustable fold angles and layer heights, the scene, and the camera render."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Change one fold angle and the light position. Check whether the two sides of the ridge stay connected and whether the shadow falls on the paper layer that would actually receive it."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-gorge-opens/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

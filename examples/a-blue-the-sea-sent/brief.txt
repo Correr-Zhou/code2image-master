@@ -1,0 +1,2 @@
+Draw a colored-pencil illustration titled “A Blue the Sea Sent.” A winter tide has just receded. Brown seaweed, shell fragments, and a small cluster of anemones that have yet to close crowd a tide pool. A rounded piece of cobalt-blue sea glass is wedged between two rocks. Make the scene feel like a discovery you would only make by looking down. Let the textures and colors each come alive within the same little patch of water.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

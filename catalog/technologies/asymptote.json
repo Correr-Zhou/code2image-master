@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "asymptote",
+  "name": "Asymptote",
+  "aliases": [
+    "Asymptote drawing"
+  ],
+  "kind": "language",
+  "summary": "Uses mathematical coordinates to specify precise curves, geometric relationships and formula labels for function diagrams and scientific illustrations.",
+  "tags": [
+    "publication vector drawing",
+    "mathematical illustration",
+    "parametric curves",
+    "coordinate geometry",
+    "formula annotations",
+    "technical vector graphics"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Asymptote .asy source code",
+    "parameters and labels"
+  ],
+  "outputs": [
+    "vector PDF and other outputs (depending on the toolchain and target format)"
+  ],
+  "editable": [
+    "coordinates and paths",
+    "transformations",
+    "source code for formula labels"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Requires Asymptote and the backends used for labels and output. Portability differs between 3D views and 2D vector output."
+  ],
+  "sources": [
+    "https://asymptote.sourceforge.io/",
+    "https://asymptote.sourceforge.io/doc/"
+  ],
+  "reference": "references/asymptote.md",
+  "evidence": []
+}

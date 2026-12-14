@@ -1,0 +1,74 @@
+{
+  "styleId": "product-still-life",
+  "artwork": "showcase.jpg",
+  "sha256": "70e5c8f5f78be9480b06c4e689d0b7b89e9e6e844e2a6f3b198db77a701cea25",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "cpp",
+      "role": "primary",
+      "purpose": "Trace the generated scene, including studio reflections, bevels and detailed metalwork."
+    },
+    {
+      "id": "python",
+      "role": "support",
+      "purpose": "Compile the C++ renderer and encode its exact PNG output."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "radio.png"
+    ],
+    "cwd": "source",
+    "output": "radio.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "bcb7f3d92bc1c65d28599d5e5c68b34b3c281799059446f44e41c6cd22eeaec8"
+    },
+    {
+      "path": "source/dependencies.json",
+      "sha256": "ffc5be7958515856c7958c43a559bde80b7952eaf2f85cf65921f7e157f614d9"
+    },
+    {
+      "path": "source/details.hpp",
+      "sha256": "426523824bc282d37e1fe129edbd64b41a1fb7369962da1d194f82e7fae713bd"
+    },
+    {
+      "path": "source/model.hpp",
+      "sha256": "bf885abbccfb5b6759417f11a4ab206a7de17f47ab2b82da5ba81e7b7ad510d4"
+    },
+    {
+      "path": "source/parameters.txt",
+      "sha256": "e20d179cce03b95d8723b7d9dacd06ff323c8407f9343baedc4318dfb3237754"
+    },
+    {
+      "path": "source/radio.cpp",
+      "sha256": "47d8123579ef1c88e28204cc2d0b1c2eb767a5b64a35e58131cfeadb7e08700a"
+    },
+    {
+      "path": "source/render.hpp",
+      "sha256": "bef286c3dc4a1066a90e5541476cdc050b7a020c7309dc1643edcbe7786305c2"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "85c042c36dbb302133b752e7d8a4d6491d3ba1d0478275d562f9ccd3ae5fca67"
+    },
+    {
+      "path": "source/surfaces.hpp",
+      "sha256": "f4cceb6b891a61d2266423a1ff38b2daec75103c733a56776fb89c358c06408e"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "modular-game-environment",
+  "name": "Modular game environment rendering",
+  "aliases": [
+    "Modular game environment",
+    "Game level rendering",
+    "Modular environment kit",
+    "Environment kitbashing"
+  ],
+  "summary": "Build a readable game location from reusable 3D kit parts. Use scale, route geometry, lighting and landmarks to make traversal legible.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "modular geometry",
+      "grid snapping",
+      "instance transforms",
+      "level readability",
+      "environment lighting"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/modular-game-environment/STYLE.md",
+    "techniques": "../styles/modular-game-environment/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "threejs",
+          "role": "primary",
+          "purpose": "Build a grid-aligned kit with reusable meshes, compose the level from named instances, and render camera views with lighting matched to the route."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check stair heights and joins, contact shadows and whether the route reads from the selected frame and a near-eye-level view."
+      ]
+    },
+    {
+      "id": "the-waystation-above-the-cloudline",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Constructs and projects the reusable 3D kit and supplies the numerical scene, optical-depth, shadow and material buffers."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Resamples the atmospheric and geometry passes and encodes the final antialiased PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-waystation-above-the-cloudline/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-waystation-above-the-cloudline/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

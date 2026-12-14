@@ -1,0 +1,70 @@
+{
+  "styleId": "petrykivka",
+  "artwork": "showcase.jpg",
+  "sha256": "b319b7b30a4964713e6f677e66aa98bc34cd59e1accb1990bf5e946caadeaef7",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable native shapes for pressure-tapered brushwork, branching flowers, bird plumage and fruit."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterizes the original SVG at the publication dimensions."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "1c9b0eed8f6c1a98a5f81b1b92ecf891556e66b5cdf9b6568a28fc43ae909939"
+    },
+    {
+      "path": "source/generate.cjs",
+      "sha256": "0a32637292e7b138edd41f3f51ab759f5761fe3307dc7cc5b5abe47d18bdff90"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "ac1e7cbb4e5dd0ceb8f018642d254cc7fe691c04a4bc6e64c1150c1e9ae6a1bc"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "6c0f743e68639658c406f85bbad0260d7e990bb3ffb853473b6561872cd366b3"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "0b3ca9c9c9a954a0bd073f7d754804b81c5cf62538cdca6c5a2ed7e550b9d895"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node generate.cjs painting.svg",
+      "node render.cjs final.png"
+    ],
+    "files": [
+      {
+        "path": "painting.svg",
+        "sha256": "b32eea8dd15beee21ee5811247a7438b194a98d50f6dd0f0aefc4d7ff85546ff"
+      }
+    ]
+  }
+}

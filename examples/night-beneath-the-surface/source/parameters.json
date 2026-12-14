@@ -1,0 +1,13 @@
+{
+  "title": "地表之下的夜",
+  "canvas": [1120, 630],
+  "scale": 3.0,
+  "wing_tip": [512, 447],
+  "turn_degrees": -42,
+  "roll_degrees": 28,
+  "seed": 71639,
+  "nib_radius": 0.52,
+  "dot_spacing": 1.03,
+  "paper": [249, 247, 239],
+  "ink": [24, 23, 22]
+}

@@ -1,0 +1,30 @@
+{
+  "title": "How a cistern stops filling",
+  "paper": "#e3eddf",
+  "ink": "#1a3932",
+  "muted": "#4e6c61",
+  "rule": "#91a99a",
+  "copper": "#cd8148",
+  "brass": "#bd8b4d",
+  "water": "#a0cec2",
+  "wet": "#368e90",
+  "lever": {
+    "pivotX": 162,
+    "pivotY": 204,
+    "shortArm": 71,
+    "longArm": 188,
+    "openAngle": -28,
+    "closedAngle": 0,
+    "padDepth": 15,
+    "immersionOffset": 19
+  },
+  "float": {
+    "radiusX": 45,
+    "radiusY": 36,
+    "radiusZ": 35
+  },
+  "camera": {
+    "azimuth": 12,
+    "elevation": 9
+  }
+}

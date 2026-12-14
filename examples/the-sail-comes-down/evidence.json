@@ -1,0 +1,97 @@
+{
+  "styleId": "woodcut",
+  "artwork": "showcase.jpg",
+  "sha256": "bac7cebf6e4a680b3a29ba6b0959b7908bee8293806565cc453a0c0b47e515d4",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the relief plate with directionally carved channels."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the carved forms before the ink impression."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "df4c3bf0292b598eb79a1b03fa55d4531996544da362e4d422c55ec002e2bd8d"
+    },
+    {
+      "path": "source/boatwork.cjs",
+      "sha256": "6a57b3425dec4836c44c6e05a50b48cee1918592965a3e678e318641383c6ab9"
+    },
+    {
+      "path": "source/figures.cjs",
+      "sha256": "429ad65e63e423125ca1b5caa8947bacdc4bc5a6ef1c3a6075c8517eecdff164"
+    },
+    {
+      "path": "source/geometry.cjs",
+      "sha256": "1809dd355b97887384d6e7ed60b6d3849e8064efc6b1b88fb1005942a9affb24"
+    },
+    {
+      "path": "source/native.cjs",
+      "sha256": "24a6597051d3c9786b1a63ff0a9f3e8f2e05cb8699d7d1ca90ef9016ccadfd3a"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "024a26ae29e86024d6587a7464ff729788c09eb333f41ac29decda1ef2623dce"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "d62e5fb1dbfd4ae741254ca34952059e9741b10833aeda42a2415333b61ad1ea"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "3d78e9d6da08166af97471002f79159541db34cdbd8803f6a35f64d6460a15d3"
+    },
+    {
+      "path": "source/plate.cjs",
+      "sha256": "f2a007a90393f62cef8b163e3319af6ab0979c03199955437e1f0ce31e1adcb0"
+    },
+    {
+      "path": "source/press.cjs",
+      "sha256": "2424952e4d3724d36de56bb3f47f8d5139ba4dd675b16092c099a05208d4f9e7"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "259f169b2eabb793c8fcc23c79c8d324b7713f6097b3b4ff84fd5f387af868c4"
+    },
+    {
+      "path": "source/surfaces.cjs",
+      "sha256": "60194c7e7fe02c8201ff0c0739ad66b11cd870b5d57b580711f5fd2f9c4cc600"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png the-sail-comes-down.svg"
+    ],
+    "files": [
+      {
+        "path": "the-sail-comes-down.svg",
+        "sha256": "128b04cba2e5a5181be67e356aca70fc50a8e730ec5c3442f592ae010c2bb7df"
+      }
+    ]
+  }
+}

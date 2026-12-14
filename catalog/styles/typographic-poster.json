@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "typographic-poster",
+  "name": "Typographic poster",
+  "aliases": [
+    "Typographic poster",
+    "Type-led poster",
+    "Text poster",
+    "Typography poster"
+  ],
+  "summary": "Use the letterforms, line breaks, and negative space of the actual copy as the main image. Set the reading order through type size and letterspacing.",
+  "tags": {
+    "domain": [
+      "typography"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "negative space in counters",
+      "kerning",
+      "rhythm of line breaks",
+      "visible glyph shapes"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/typographic-poster/STYLE.md",
+    "techniques": "../styles/typographic-poster/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "html-css",
+          "role": "primary",
+          "purpose": "Set the complete original copy in independent groups of lines. Control letterspacing, leading, and the negative space within the letters, and preserve manual line breaks in the markup. Deliver editable HTML/CSS, font declarations, and a preview at the target dimensions."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Read the whole sentence in the intended font at the final page dimensions. Then zoom in to inspect key character pairs, counters, and where characters are cropped. Check that every character in the sentence is still present at the specified weight."
+      ]
+    },
+    {
+      "id": "breath-between-bells",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original Bézier letterforms, decreasing scales and precise spaces."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/breath-between-bells/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/breath-between-bells/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

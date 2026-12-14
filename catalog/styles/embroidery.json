@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "embroidery",
+  "name": "Embroidery",
+  "aliases": [
+    "Embroidery",
+    "Thread embroidery",
+    "Needle-and-thread embroidery"
+  ],
+  "summary": "Model the relief of an embroidered surface on a fabric ground through stitch direction, needle entry points, and the order in which stitches overlap.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "satin stitch",
+      "long and short stitch",
+      "stitch direction",
+      "needle entry points"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/embroidery/STYLE.md",
+    "techniques": "../styles/embroidery/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "drawsvg",
+          "role": "primary",
+          "purpose": "Use a script to find where each line of stitching intersects the leaf ridge and outer edge. Generate curved stitches according to the leaf width, and clip fine, light-catching segments from the same geometry. Deliver the stitch direction and spacing parameters, the drawsvg source code, and an SVG with separate visibility controls for the ground fabric, stitches, and embroidered veins."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Spot-check the needle entry points and overlap order at leaf tips and where leaves overlap. At delivery size, check whether changes of stitch direction produce a discernible band of light."
+      ]
+    },
+    {
+      "id": "the-kingfishers-wake",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculate projected anatomy, thread direction, sheen, and weave."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Composite the original stitch layers and export the full image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-kingfishers-wake/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-kingfishers-wake/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

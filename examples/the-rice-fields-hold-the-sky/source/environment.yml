@@ -1,0 +1,8 @@
+name: rice-fields-watercolor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.3
+  - numpy=1.26.4
+  - pillow=11.1.0
+  - opencv=4.10.0

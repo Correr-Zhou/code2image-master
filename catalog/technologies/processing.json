@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "processing",
+  "name": "Processing",
+  "aliases": [
+    "Processing creative coding"
+  ],
+  "kind": "language",
+  "summary": "Use the sketch loop in Processing’s Java mode to organize paths, time and random numbers and generate reproducible stills or replayable frame sequences.",
+  "tags": [
+    "Java creative coding",
+    "Java sketch",
+    "PGraphics",
+    "saveFrame",
+    "creative coding",
+    "frame-by-frame saving",
+    "sketch loop",
+    "random seed"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    ".pde sketch and data directory",
+    "random seed, frame number and dimensions in Java mode",
+    "optional renderers and contributed libraries"
+  ],
+  "outputs": [
+    "image/png (specified by the saveFrame filename)",
+    "numbered frame sequence",
+    "application/pdf (optional PDF library and supported commands)"
+  ],
+  "editable": [
+    "sketch, data files, seed and frame parameters",
+    "supported primitives retained by the vector recorder"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The P2D/P3D hardware context and the PDF library must be set up for the environment. Vector recording can represent only the operations that the corresponding renderer supports."
+  ],
+  "sources": [
+    "https://processing.org/",
+    "https://processing.org/reference/saveFrame_.html",
+    "https://processing.org/reference/libraries/pdf/",
+    "https://processing.org/reference/pixelDensity_.html"
+  ],
+  "reference": "references/processing.md",
+  "evidence": []
+}

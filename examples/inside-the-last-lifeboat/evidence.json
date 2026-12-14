@@ -1,0 +1,85 @@
+{
+  "styleId": "cutaway-diagram",
+  "artwork": "showcase.jpg",
+  "sha256": "5d6a7f7582b689c4a807ee1adbf2f08121002c9ba35684eeb9c0698828407f23",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the projected cutaway, internal fittings, cut surfaces, and painted wave marks."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native SVG and bundled lettering to the final canvas."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "draw.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "de91553cc7b16a53fcd04ca4880c6f7206c3ad6016db0e020996906b132b697b"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "3e8feca087794c457b17324ace2180433074a2cb37cbca8b6d534eda66a0a571"
+    },
+    {
+      "path": "source/finish.py",
+      "sha256": "561946c3fa84f72114a3679c8a8a1d1aae20914cb69c5be542514d2db40ef392"
+    },
+    {
+      "path": "source/fittings.py",
+      "sha256": "762c0b0a2ab2c551611ca13d8603f262ceb83ea0b40bac6367bb44f54f8aa5e9"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "f5adae8572fad97b6a7879ad2ff7a39c9962750dc74a1a8fd48cec558a2e7d33"
+    },
+    {
+      "path": "source/fonts/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "f51bdb10ac2fab3fb2a7b18e4c57a07c8a87420daa83fd9b803c919a23fdeefa"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "0bd40cc386bcc0bb0978daf871ce8002b28a8afdf62fbcc8468cac36c3be6cbe"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "4757a4cdf6351b32918ff8b1f3039a0077d29c807b47d94eb316ee3920c220f9"
+    },
+    {
+      "path": "source/voyage.py",
+      "sha256": "529b237f671aac17f6eae2fc46a56d9c07ff3c074b0e8b8c4868e725ffe22d74"
+    }
+  ],
+  "sharedFonts": [
+    {
+      "path": "source/fonts/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+  ]
+}

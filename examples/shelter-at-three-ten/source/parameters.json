@@ -1,0 +1,17 @@
+{
+  "title": "Shelter at 03:10",
+  "width": 2560,
+  "height": 1440,
+  "camera": [[4.13, 6.16, 2.37], [0.60, 1.48, 0.95], 28.8],
+  "robot": [-0.26, 0.76, 0.0],
+  "yaw": 18,
+  "head_yaw": 16,
+  "lip": 1.67,
+  "shell": "cd744c",
+  "seed": 391,
+  "exposure": 1.13,
+  "lamp_strength": 1.0,
+  "rain_density": 1.0,
+  "samples": 6,
+  "light_samples": 5
+}

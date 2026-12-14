@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "wireframe-rendering",
+  "name": "Wireframe rendering",
+  "aliases": [
+    "Wireframe rendering",
+    "Wireframe illustration",
+    "Wireframe model",
+    "Mesh wireframe"
+  ],
+  "summary": "Separate the surface mesh, silhouettes, and hidden edges into layers so that the direction of the edges shows how the form turns and how its cross sections are structured.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "hidden-line elimination",
+      "hidden-line removal",
+      "edge loops",
+      "depth testing",
+      "topological edges"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/wireframe-rendering/STYLE.md",
+    "techniques": "../styles/wireframe-rendering/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "threejs",
+          "role": "primary",
+          "purpose": "Select line segments from the model’s stored edge loops and creases. Render the surfaces in a depth-only pass, then draw the visible segments. Update the silhouette as the camera moves. Deliver the mesh, structural edge indices, camera position, source code, and a still render."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Rotate the camera and compare fine edges on the far side with the rims of openings. Check whether hidden lines show through and whether the depth offset for coplanar lines and surfaces causes lines to flicker or break up."
+      ]
+    },
+    {
+      "id": "the-shape-of-a-note",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project the modeled instrument and resolve visible and hidden surface curves."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw the weighted wire lines and export the complete image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-shape-of-a-note/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-shape-of-a-note/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

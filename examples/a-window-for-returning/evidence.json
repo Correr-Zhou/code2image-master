@@ -1,0 +1,61 @@
+{
+  "styleId": "stained-glass",
+  "artwork": "showcase.jpg",
+  "sha256": "b3f52c37e92e6fc2feb68cf8c9fc90291ab30c69381b91073c17e449d1ee6dcc",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project the shared harbor and wave geometry, calculate pane absorption and directional glass variation, and model the lead profile."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Rasterize visible glass pieces, apply enamel marks, and encode the finished RGB PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "e05ed842db11a0a4f1ddea8e50935dd6af69dfa130bb8ca7baa632d96a9424e8"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "dc763a2d5ccb5fcef6105ec56cb601932904faed5b1acd26f6c19796d49754ef"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "ae682286d11f3fd9b5f5f18d73b50527e7073320a26d3b5136ac68cad9fcc861"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "85f1c6c0fcaac476adea75beb3b439b8188b96a666249038761daa1d5505c712"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "styleId": "paper-collage",
+  "artwork": "showcase.jpg",
+  "sha256": "06d087aa6566cfadc816ca88f4c8c8357c93a430f788e27591f1c2437f1d254c",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draw and composite the editable cut-paper shapes."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Compute the scene projection, paper stocks and fiber variation."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c14eedb7c7394efe9c0137cff282dcf79ad0b503291322189b4a5adddf901200"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "2616e94098a6de591baf11338bff4bd714a118de2121b3ebff14ee5cf7a8e547"
+    },
+    {
+      "path": "source/lost.py",
+      "sha256": "964037312db1bbfec4a704494f3b80eba1a493fd588fb21e812006165a8c9d30"
+    },
+    {
+      "path": "source/paper.py",
+      "sha256": "288b92eb79f0a33e02d4f8f3d1a48152346915e10e245ec111d3135821b578b3"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "f552ca93f9e7802bea985bb03d4095553a01b833e1dba3d797c8ba81c1591c43"
+    },
+    {
+      "path": "source/people.py",
+      "sha256": "2d52596dd349cb451e9526efad91d08cf6ecdab6e0cd5ac43c6f470cee74873f"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "5a4b3ffe2b73498f2c7dca97acee6476a14553c088f4ae5653d251a47878f6c9"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/room.py",
+      "sha256": "13b8c9aa4f88a1dc53ff666aa85406c590f50e41aa855ddec0b60e06e4c8fe5e"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "c6d1fefb5a8c1e81a60dcc9ec999077fb27ff220de7fd3a4d571a3b07edb8bd3"
+    }
+  ]
+}

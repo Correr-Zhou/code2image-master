@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "mezzotint",
+  "name": "Copperplate mezzotint",
+  "aliases": [
+    "Mezzotint",
+    "Mezzotint engraving",
+    "Mezzotint print",
+    "Black manner engraving"
+  ],
+  "summary": "Scrape and burnish light out of a plate covered in ink-holding burrs. An unbroken field of velvety black surrounds the halftones and small highlights made by burnishing.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "rocking the plate",
+      "scraping and burnishing highlights",
+      "velvety black"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/mezzotint/STYLE.md",
+    "techniques": "../styles/mezzotint/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Begin with a uniformly inked black plate. Use a series of scraping and burnishing masks of varying strengths to reduce the velvety black by degrees, retaining fine black dots in the halftones. Burnish the narrow highlights last. Deliver the original black plate, the scraping and burnishing sequence and a PNG of the simulated proof."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Follow a curved surface from an area of preserved black to the white of the paper. Check that the halftones are continuous and that a bright edge stops where it is occluded."
+      ]
+    },
+    {
+      "id": "the-watchmakers-midnight",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Generate surface lighting and simulate scraping and burnishing with a native C++ rasterizer."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Composite tonal fields and output the finished impression."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-watchmakers-midnight/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-watchmakers-midnight/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

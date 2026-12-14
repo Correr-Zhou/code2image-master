@@ -1,0 +1,3 @@
+Create an engineering blueprint for an original fold-flat reading lamp for a night train compartment. A narrow enclosure unfolds into a broad reading light without intruding into the aisle. Let the drawing convey the pleasure of a useful object hiding in plain sight. Use aligned orthographic views with dimensioned geometry and unambiguous line types. A compact comparison of the stowed and deployed states should let a viewer check what clears the wall and what pivots. Use an explicitly dimensioned original concept.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

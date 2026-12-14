@@ -1,0 +1,108 @@
+{
+  "styleId": "art-nouveau",
+  "artwork": "showcase.jpg",
+  "sha256": "f1e3621afe14b28500af7e8cdbf3fcd664b2a4a0f99019d67f27310e910d9e32",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original brush-shaped botanical contours, type outlines and stacked color fields."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "rerender.png"
+    ],
+    "cwd": "source",
+    "output": "rerender.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "601470e3b2d12192fa050c618d7141f7c526eb23ee887db7bfdfd18d65088c1b"
+    },
+    {
+      "path": "source/blossom.cjs",
+      "sha256": "a5210ce13ea0c6df268c43a99129360ef8f3f79e70b687be16e7457abfbca864"
+    },
+    {
+      "path": "source/cactus.cjs",
+      "sha256": "1d6fbde8d4e4fcdab4ef2722baf0e544bd1a407360e70d52dd8feaf8ee66cd0b"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "f5adae8572fad97b6a7879ad2ff7a39c9962750dc74a1a8fd48cec558a2e7d33"
+    },
+    {
+      "path": "source/fonts/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/fonts/source.json",
+      "sha256": "c5e9445f3790873f9d98ef36d23ed9e3009236e3efd2c7df6fcd8f8ffd0d98e3"
+    },
+    {
+      "path": "source/geometry.cjs",
+      "sha256": "abb2ac7616ed2a2b1b2b6e3d48fdb2e6b0fc841e299df0b80d64fa9a36772343"
+    },
+    {
+      "path": "source/lettering.cjs",
+      "sha256": "026781cfae3dda91d19bf58f16773204a0ce0382d6b7a1f25b0296946a0a5597"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "9181353b8e1811b12c0bf6a00d745025c1928e19a9ddc1554d7ba3bb8a231131"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "2b2e458a8a56f7fbb39818043be463fd4a2f479ffdd099fc70ddf11eb122a6bb"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "bcd558e99851aa3c2d056698923ff25d78fe422dba5f00be920b35909dbb4ff9"
+    },
+    {
+      "path": "source/plate.cjs",
+      "sha256": "0e1614533fd1a6ae781844adf4b6b86fcdfa4e244e54dde0a32da45f59d65093"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "f5258c5e63d85410d1bdde556713932cffa72a61f1e37920e8e004c7f8570c75"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png orchard.svg"
+    ],
+    "files": [
+      {
+        "path": "orchard.svg",
+        "sha256": "232a9ab16632d9bc025489f7e57f58cc86804038013883b4739db7279dd6905c"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/fonts/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+  ]
+}

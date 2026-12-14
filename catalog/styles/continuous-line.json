@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "continuous-line",
+  "name": "Continuous line",
+  "aliases": [
+    "Continuous line drawing",
+    "One-line drawing",
+    "Single-stroke drawing",
+    "Unbroken line drawing"
+  ],
+  "summary": "A single line, traceable from beginning to end, uses turns, return strokes and gaps to convey overlap and movement.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "continuous path",
+      "return strokes",
+      "negative shapes"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/continuous-line/STYLE.md",
+    "techniques": "../styles/continuous-line/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use one continuous path, with a move command only at the start, to arrange the turns, return strokes and areas left open. Save the control points in drawing order. Deliver an SVG that can be traced segment by segment, with the start and end points marked."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Follow the path from the first point to the last. Check for unintended crossings, review retraced segments and the narrowest gaps, and see whether the subject remains recognizable at a smaller size."
+      ]
+    },
+    {
+      "id": "a-belated-embrace",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "One continuous Bézier path, revisiting existing strokes where the pen must return."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native SVG to match the editable drawing."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-belated-embrace/evidence.json",
+          "scope": "Original continuous-line illustration. Independent visual acceptance confirmed the embrace and shared weight, and SVG inspection verified a single visible path with a single move and no breaks."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-belated-embrace/evidence.json",
+      "scope": "Original continuous-line illustration. Independent visual acceptance confirmed the embrace and shared weight, and SVG inspection verified a single visible path with a single move and no breaks."
+    }
+  ],
+  "limitations": []
+}

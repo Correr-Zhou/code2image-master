@@ -1,0 +1,2 @@
+Create a pen drawing titled “Spring Beneath the Bridge.” Over a river that has yet to rise, a pair of swallows carry fresh mud to the underside of an old riveted railway bridge. A commuter train is passing above at that very moment, and a third swallow is emerging from its nest in a narrow gap beneath the bridge. Show the contrast between the vast industrial structure and these small lives sharing the same moment.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

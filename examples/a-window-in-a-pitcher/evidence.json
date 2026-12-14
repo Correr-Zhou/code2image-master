@@ -1,0 +1,58 @@
+{
+  "styleId": "transparent-refraction",
+  "artwork": "showcase.jpg",
+  "sha256": "d52c3d420c0b4231e7912b5633f944d6e99e42739c343c7ff44e65104b23dec3",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "cpp",
+      "role": "primary",
+      "purpose": "Trace paths through hollow glass and water and calculate refracted light on the surface beneath."
+    },
+    {
+      "id": "python",
+      "role": "support",
+      "purpose": "Build the C++ renderer and encode the complete PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "f0f3106011abf8216a439b1218ee21a1e2a0c9284f03fa8fa5432c1646c634f4"
+    },
+    {
+      "path": "source/dependencies.json",
+      "sha256": "85ad7737cc5c87d78469f0ac70e3fac3ea28f154805fc5140a1253eca4077384"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "52d036cb09964e3743661277cc72e3184ae2162a07ffac51e4bfddff0f9e05c3"
+    },
+    {
+      "path": "source/pitcher.cpp",
+      "sha256": "c0cdabec602410e41e9c5e6eea903365fb31ef7b3fa1fa4ea5d96ac8f9313541"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "9d91681a91ad58505670db841ea56aaf251d7c2b0b790d6c00fbaf0d08a2eb90"
+    }
+  ]
+}

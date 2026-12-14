@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "oil-impasto",
+  "name": "Oil painting / impasto",
+  "aliases": [
+    "Oil and impasto",
+    "oil painting",
+    "impasto",
+    "painterly",
+    "Impasto oil painting",
+    "Thick paint application",
+    "Oil painting and impasto"
+  ],
+  "summary": "Strokes that follow the form and masses of thick and thin paint establish volume, changes of plane and the visual hierarchy.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "directional strokes",
+      "impasto",
+      "overlaid strokes",
+      "contrast of thick and thin paint"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/oil-impasto/STYLE.md",
+    "techniques": "../styles/oil-impasto/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "a-bell-full-of-rain",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Build the direction, coverage and paint load of the oil strokes."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Composite the authored shapes and output the painting."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-bell-full-of-rain/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-bell-full-of-rain/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

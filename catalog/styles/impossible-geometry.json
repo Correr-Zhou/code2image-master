@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "impossible-geometry",
+  "name": "Impossible geometry",
+  "aliases": [
+    "Impossible figures",
+    "Penrose stairs",
+    "Impossible staircase",
+    "Penrose triangle",
+    "Forced-perspective geometry"
+  ],
+  "summary": "Make each junction read as a coherent spatial connection while a complete circuit gives a contradictory depth or height ordering.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "projected axes",
+      "local occlusion",
+      "T-junction",
+      "depth cycle",
+      "forced perspective"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/impossible-geometry/STYLE.md",
+    "techniques": "../styles/impossible-geometry/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Define a projected circuit with matching beam or tread widths. Split faces at occlusion changes and apply local masks. Preserve the projected construction and editable visible paths."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Follow one edge around the full circuit. Check each junction in isolation, including edge termination, face direction and projected width."
+      ]
+    },
+    {
+      "id": "every-landing-is-higher",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project the editable geometry, place stair treads at each joint and calculate visibility and shadow."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Export the supersampled original scene as a 2560 × 1440 RGB PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/every-landing-is-higher/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/every-landing-is-higher/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

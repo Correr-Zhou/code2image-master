@@ -1,0 +1,3 @@
+Create an original wireframe rendering titled “The Shape of a Note.” Present a cello as a real modeled object whose ribs, curved plates, waisted outline and long string line can be understood through the mesh alone. Vary the weight, color or clarity of visible and hidden curves to lead the viewer from the arching body to the bridge and strings. Let the instrument feel poised to sound while preserving the precise spatial reading of the wireframe. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

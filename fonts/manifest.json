@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "fonts": [
+    {
+      "id": "noto-sans-sc-regular",
+      "family": "Noto Sans SC",
+      "version": "2.004-H2",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": true,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaG9_FnYw.ttf",
+        "sha256": "450625c8d46ab3df97b7904ded955ec2746d17ec76740cb1e91d1ba63a0f89af",
+        "filename": "NotoSansSC-Regular.ttf",
+        "bundledPath": "fonts/assets/NotoSansSC-Regular.ttf",
+        "bytes": 10540644
+      },
+      "license": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/LICENSE?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+        "bytes": 4301,
+        "filename": "LICENSE_OFL",
+        "bundledPath": "fonts/assets/LICENSE_CJK"
+      }
+    },
+    {
+      "id": "dejavu-sans-regular",
+      "family": "DejaVu Sans",
+      "version": "2.35",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": true,
+      "font": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf?ref=v3.10.0",
+        "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+        "filename": "DejaVuSans.ttf",
+        "bundledPath": "fonts/assets/DejaVuSans.ttf",
+        "bytes": 756072
+      },
+      "license": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU?ref=v3.10.0",
+        "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+        "filename": "LICENSE_DEJAVU",
+        "bundledPath": "fonts/assets/LICENSE_DEJAVU",
+        "bytes": 4816
+      }
+    },
+    {
+      "id": "noto-sans-jp-regular",
+      "family": "Noto Sans CJK JP",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Kana",
+        "Latin"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+        "bytes": 16467736,
+        "filename": "NotoSansCJKjp-Regular.otf"
+      },
+      "license": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/LICENSE?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+        "bytes": 4301,
+        "filename": "LICENSE_OFL"
+      }
+    },
+    {
+      "id": "noto-sans-kr-regular",
+      "family": "Noto Sans CJK KR",
+      "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Hangul",
+        "Latin"
+      ],
+      "regions": [
+        "KR"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/Sans/OTF/Korean/NotoSansCJKkr-Regular.otf?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "6bcb2a0703aa137e874fc2dffa85f6c21ba9a67fa329e81b8c801663af7e992a",
+        "bytes": 16433112,
+        "filename": "NotoSansCJKkr-Regular.otf"
+      },
+      "license": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/LICENSE?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+        "bytes": 4301,
+        "filename": "LICENSE_OFL"
+      }
+    },
+    {
+      "id": "noto-sans-arabic-regular",
+      "family": "Noto Sans Arabic",
+      "version": "Version 2.012",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Arabic",
+        "Latin"
+      ],
+      "regions": [
+        "Arab"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://api.github.com/repos/google/fonts/contents/ofl/notosansarabic/NotoSansArabic%5Bwdth,wght%5D.ttf?ref=06bfe0d62a98375cb09c942fa18e68bd32cff057",
+        "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+        "bytes": 844676,
+        "filename": "NotoSansArabic.ttf"
+      },
+      "license": {
+        "url": "https://api.github.com/repos/google/fonts/contents/ofl/notosansarabic/OFL.txt?ref=06bfe0d62a98375cb09c942fa18e68bd32cff057",
+        "sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+        "bytes": 4382,
+        "filename": "LICENSE_OFL"
+      },
+      "variableAxes": [
+        {
+          "tag": "wght",
+          "default": 400.0
+        },
+        {
+          "tag": "wdth",
+          "default": 100.0
+        }
+      ]
+    },
+    {
+      "id": "noto-sans-sc-bold",
+      "family": "Noto Sans SC",
+      "face": "Bold",
+      "version": "Version 2.004-H2;hotconv 1.0.118;makeotfexe 2.5.65603",
+      "weight": 700,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/notosanssc/v41/k3kCo84MPvpLmixcA63oeAL7Iqp5IZJF9bmaGzjCnYw.ttf",
+        "filename": "NotoSansSC-Bold.ttf",
+        "sha256": "0066a522a1ac007c1d72bc4fccb114f80ff7294641c78cead9715bd14d43b9ea",
+        "bytes": 10530408
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://api.github.com/repos/notofonts/noto-cjk/contents/LICENSE?ref=523d033d6cb47f4a80c58a35753646f5c3608a78",
+        "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+        "bytes": 4301,
+        "filename": "LICENSE_OFL",
+        "bundledPath": "fonts/assets/LICENSE_CJK"
+      }
+    },
+    {
+      "id": "noto-serif-sc-regular",
+      "family": "Noto Serif SC",
+      "face": "Regular",
+      "version": "Version 2.003-H1;hotconv 1.1.1;makeotfexe 2.6.0",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/notoserifsc/v36/H4cyBXePl9DZ0Xe7gG9cyOj7uK2-n-D2rd4FY7SCqyWv.ttf",
+        "filename": "NotoSerifSC-Regular.ttf",
+        "sha256": "a513b97fa1503422d78ee1f40415db736926e2d0d8d99701bdcede8cf6f6058e",
+        "bytes": 14785412
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://api.github.com/repos/google/fonts/contents/ofl/notoserifsc/OFL.txt?ref=beff1d8226e598dfaf06f9f8312c01021f70e9d2",
+        "filename": "LICENSE_OFL",
+        "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+        "bytes": 4350
+      }
+    },
+    {
+      "id": "dejavu-sans-bold",
+      "family": "DejaVu Sans",
+      "face": "Bold",
+      "version": "Version 2.35",
+      "weight": 700,
+      "font": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans-Bold.ttf?ref=v3.10.0",
+        "filename": "DejaVuSans-Bold.ttf",
+        "sha256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167",
+        "bytes": 704128
+      },
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU?ref=v3.10.0",
+        "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+        "filename": "LICENSE_DEJAVU",
+        "bundledPath": "fonts/assets/LICENSE_DEJAVU",
+        "bytes": 4816
+      }
+    },
+    {
+      "id": "dejavu-serif-regular",
+      "family": "DejaVu Serif",
+      "face": "Book",
+      "version": "Version 2.35",
+      "weight": 400,
+      "font": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif.ttf?ref=v3.10.0",
+        "filename": "DejaVuSerif.ttf",
+        "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa",
+        "bytes": 379740
+      },
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU?ref=v3.10.0",
+        "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+        "filename": "LICENSE_DEJAVU",
+        "bundledPath": "fonts/assets/LICENSE_DEJAVU",
+        "bytes": 4816
+      }
+    },
+    {
+      "id": "dejavu-serif-italic",
+      "family": "DejaVu Serif",
+      "face": "Italic",
+      "version": "Version 2.35",
+      "weight": 400,
+      "font": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSerif-Italic.ttf?ref=v3.10.0",
+        "filename": "DejaVuSerif-Italic.ttf",
+        "sha256": "3e7994fbc54fa10ce3352a42d548fadd7d9cadb69cb1109bc9d960f6dac57f04",
+        "bytes": 345612
+      },
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU?ref=v3.10.0",
+        "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+        "filename": "LICENSE_DEJAVU",
+        "bundledPath": "fonts/assets/LICENSE_DEJAVU",
+        "bytes": 4816
+      }
+    },
+    {
+      "id": "lxgw-wenkai-gb-lite-regular",
+      "family": "LXGW WenKai GB Lite",
+      "face": "Regular",
+      "version": "Version 1.530; October 18, 2026",
+      "weight": 400,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/lxgw/LxgwWenKaiGB-Lite@1.530/fonts/TTF/LXGWWenKaiGBLite-Regular.ttf",
+        "filename": "LXGWWenKaiGBLite-Regular.ttf",
+        "sha256": "8a07213b51a7c5a61d7ce192728f21483cdbbcb9c74cedf461c57ab35a762d45",
+        "bytes": 14191220
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/lxgw/LxgwWenKaiGB-Lite@1.530/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "96b4e277f74412568e53ec799a1f3d1c839a23def5bba640af9243045756653e",
+        "bytes": 5178
+      },
+      "sourceRepository": "https://github.com/lxgw/LxgwWenKaiGB-Lite/tree/v1.530"
+    },
+    {
+      "id": "zcool-xiaowei-regular",
+      "family": "站酷小薇体",
+      "face": "常规",
+      "version": "Version 1.000",
+      "weight": 400,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf",
+        "filename": "ZCOOLXiaoWei-Regular.ttf",
+        "sha256": "a42b620140f493db42f741351dfbf343c0936d58588ee8004b8b2a218d997ff1",
+        "bytes": 6313808
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolxiaowei/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "a094514ca57cf8f9c5e8d8d1adab5d8cd3a377297ff016f9df2c05b3ecd77f0a",
+        "bytes": 4400
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolxiaowei"
+    },
+    {
+      "id": "zcool-qingke-huangyou-regular",
+      "family": "ZCOOL QingKe HuangYou",
+      "face": "Regular",
+      "version": "Version 1.000",
+      "weight": 400,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolqingkehuangyou/ZCOOLQingKeHuangYou-Regular.ttf",
+        "filename": "ZCOOLQingKeHuangYou-Regular.ttf",
+        "sha256": "54f0c0df4308cd74cd0f2fd3494ae054dbc4a1fd6fa7d71f4807eb4cdd8b4136",
+        "bytes": 8328684
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolqingkehuangyou/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "f1bce31b817dee01c1e4ef8bc45d8ecb95f01f4abbf0a985007cb3cd0fd8123d",
+        "bytes": 4419
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolqingkehuangyou"
+    },
+    {
+      "id": "zcool-kuaile-regular",
+      "family": "ZCOOL KuaiLe",
+      "face": "Regular",
+      "version": "Version 2.001",
+      "weight": 400,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolkuaile/ZCOOLKuaiLe-Regular.ttf",
+        "filename": "ZCOOLKuaiLe-Regular.ttf",
+        "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+        "bytes": 1514968
+      },
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolkuaile/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "538078469839b4a2e7ad22bef4ebe41681a4e53749bb2a072144024f1d6d703d",
+        "bytes": 4398
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zcoolkuaile"
+    },
+    {
+      "id": "inter-regular",
+      "family": "Inter",
+      "face": "Regular",
+      "version": "Version 4.001;git-66647c0bb",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hjQ.ttf",
+        "filename": "Inter-Regular.ttf",
+        "sha256": "db2007cac3f58427030755b0ff368cceef98dc503cf6d3d2aa366a4743f9749f",
+        "bytes": 66592
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/inter/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+        "bytes": 4377
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/inter",
+      "discoveryUrl": "https://fonts.googleapis.com/css?family=Inter%3A400"
+    },
+    {
+      "id": "lora-regular",
+      "family": "Lora",
+      "face": "Regular",
+      "version": "Version 3.008",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkqg.ttf",
+        "filename": "Lora-Regular.ttf",
+        "sha256": "76aed5c1cd113d023a0392348a923ac9d18923d7c20feb8373329e809952a6af",
+        "bytes": 47396
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/lora/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+        "bytes": 4423
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/lora",
+      "discoveryUrl": "https://fonts.googleapis.com/css?family=Lora%3A400"
+    },
+    {
+      "id": "libre-baskerville-regular",
+      "family": "Libre Baskerville",
+      "face": "Regular",
+      "version": "Version 2.005",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4iDgNK.ttf",
+        "filename": "LibreBaskerville-Regular.ttf",
+        "sha256": "5cfa82b83bfafd1253e4a18811b6d787a468356742e207c78b0b8c92fa6bbd9b",
+        "bytes": 45720
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/librebaskerville/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd",
+        "bytes": 4542
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/librebaskerville",
+      "discoveryUrl": "https://fonts.googleapis.com/css?family=Libre+Baskerville%3A400"
+    },
+    {
+      "id": "caveat-regular",
+      "family": "Caveat",
+      "face": "Regular",
+      "version": "Version 2.000",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9eIWpZA.ttf",
+        "filename": "Caveat-Regular.ttf",
+        "sha256": "6b1476e1c29f6e0b6eca8d7ade8e311ee035eb06372406974fef79caea510821",
+        "bytes": 112736
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/caveat/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+        "bytes": 4385
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/caveat",
+      "discoveryUrl": "https://fonts.googleapis.com/css?family=Caveat%3A400"
+    },
+    {
+      "id": "bebas-neue-regular",
+      "family": "Bebas Neue",
+      "face": "Regular",
+      "version": "Version 2.000",
+      "weight": 400,
+      "font": {
+        "url": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXoo9Wlhzg.ttf",
+        "filename": "BebasNeue-Regular.ttf",
+        "sha256": "cafdd215963ac7b6dc4581af122019d4106c54928cc7850a0c59de4c265b9749",
+        "bytes": 34860
+      },
+      "scripts": [
+        "Latin"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/bebasneue/OFL.txt",
+        "filename": "OFL.txt",
+        "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341",
+        "bytes": 4337
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/bebasneue",
+      "discoveryUrl": "https://fonts.googleapis.com/css?family=Bebas+Neue%3A400"
+    },
+    {
+      "id": "ma-shan-zheng-regular",
+      "family": "Ma Shan Zheng",
+      "version": "Version 2.003",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Latin"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+        "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+        "bytes": 5857936,
+        "filename": "MaShanZheng-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/mashanzheng/OFL.txt",
+        "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+        "bytes": 4397,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/mashanzheng"
+    },
+    {
+      "id": "shippori-mincho-regular",
+      "family": "Shippori Mincho",
+      "version": "Version 3.110; ttfautohint (v1.8.3)",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Kana",
+        "Latin"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho/ShipporiMincho-Regular.ttf",
+        "sha256": "769b5269f0f9bc6534b352c0e6bd856a566e03ff788f107191c2d835863570b2",
+        "bytes": 8677284,
+        "filename": "ShipporiMincho-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho/OFL.txt",
+        "sha256": "41fba056279be5f45ff9a99e44b7b53897b42732f5806d8e666e0ab49ac6bd38",
+        "bytes": 4399,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho"
+    },
+    {
+      "id": "shippori-mincho-bold",
+      "family": "Shippori Mincho",
+      "version": "Version 3.110; ttfautohint (v1.8.3)",
+      "face": "Bold",
+      "weight": 700,
+      "scripts": [
+        "Han",
+        "Kana",
+        "Latin"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho/ShipporiMincho-Bold.ttf",
+        "sha256": "63bc4eddc74793f671c3ab827c5175e773ffbe569d0bf50ee65375ea9e3bc286",
+        "bytes": 8563788,
+        "filename": "ShipporiMincho-Bold.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho/OFL.txt",
+        "sha256": "41fba056279be5f45ff9a99e44b7b53897b42732f5806d8e666e0ab49ac6bd38",
+        "bytes": 4399,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/shipporimincho"
+    },
+    {
+      "id": "zen-maru-gothic-regular",
+      "family": "Zen Maru Gothic",
+      "version": "Version 1.002",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Han",
+        "Kana",
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zenmarugothic/ZenMaruGothic-Regular.ttf",
+        "sha256": "a0c0b53543e0993ae2225e629c833f3d51495ad31720694ff112ce4ce11111ef",
+        "bytes": 3832756,
+        "filename": "ZenMaruGothic-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zenmarugothic/OFL.txt",
+        "sha256": "2a20cf7ce1909d8ee1e949095d340f7d7656705f7c810a2d6faf56800ad0cb3d",
+        "bytes": 4402,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/zenmarugothic"
+    },
+    {
+      "id": "gowun-batang-regular",
+      "family": "Gowun Batang",
+      "version": "Version 2.000",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Hangul",
+        "Latin"
+      ],
+      "regions": [
+        "KR"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowunbatang/GowunBatang-Regular.ttf",
+        "sha256": "466c593e7147412e748af4856d5ad14709b5a860bdf62b9c2546f2c5874e9849",
+        "bytes": 8433296,
+        "filename": "GowunBatang-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowunbatang/OFL.txt",
+        "sha256": "49a57cc769fa9affd6eefb9070a61e3d3f6b757c97cafb15848bc6d1c81acc78",
+        "bytes": 4397,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowunbatang"
+    },
+    {
+      "id": "gowun-dodum-regular",
+      "family": "Gowun Dodum",
+      "version": "Version 2.000",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Hangul",
+        "Latin"
+      ],
+      "regions": [
+        "KR"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowundodum/GowunDodum-Regular.ttf",
+        "sha256": "a6e457933227483a11758fd0947bc74422a106d46f0bf057fdaa5af94a30067d",
+        "bytes": 7229088,
+        "filename": "GowunDodum-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowundodum/OFL.txt",
+        "sha256": "a7c73f9521cd646bbdfb6684c99a62311bbd7bce11898dc11ef0b3c69eda1aca",
+        "bytes": 4395,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/gowundodum"
+    },
+    {
+      "id": "amiri-regular",
+      "family": "Amiri",
+      "version": "Version 1.002",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Arabic",
+        "Latin"
+      ],
+      "regions": [
+        "Arab"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri/Amiri-Regular.ttf",
+        "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7",
+        "bytes": 431116,
+        "filename": "Amiri-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri/OFL.txt",
+        "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
+        "bytes": 4389,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri"
+    },
+    {
+      "id": "amiri-bold",
+      "family": "Amiri",
+      "version": "Version 1.002",
+      "face": "Bold",
+      "weight": 700,
+      "scripts": [
+        "Arabic",
+        "Latin"
+      ],
+      "regions": [
+        "Arab"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri/Amiri-Bold.ttf",
+        "sha256": "cfccb794268e7d573d857e6d6a67f89cf8a053e8ffd85dfa0c8ec1bb36fc4827",
+        "bytes": 413480,
+        "filename": "Amiri-Bold.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri/OFL.txt",
+        "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
+        "bytes": 4389,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/amiri"
+    },
+    {
+      "id": "lalezar-regular",
+      "family": "Lalezar",
+      "version": "Version 1.004",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Arabic",
+        "Latin"
+      ],
+      "regions": [
+        "Arab"
+      ],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/lalezar/Lalezar-Regular.ttf",
+        "sha256": "7b80807bc831f141de0f7dcf6816412bf0c548968d548c5156ca388733390ea9",
+        "bytes": 290016,
+        "filename": "Lalezar-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/lalezar/OFL.txt",
+        "sha256": "327bac41d89cf9f32e0efe353228018e1661cff458a5d4905714958514df7bd5",
+        "bytes": 4383,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/lalezar"
+    },
+    {
+      "id": "golos-text-variable",
+      "family": "Golos Text",
+      "version": "Version 2.004",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/golostext/GolosText%5Bwght%5D.ttf",
+        "sha256": "17bb58fb69aec2dfb047a2ebf52534023e9b688c97a6b7ac795b0a72912c2063",
+        "bytes": 184292,
+        "filename": "GolosText.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/golostext/OFL.txt",
+        "sha256": "ff532f9e8789f09a9fdffc3c0954eedfb0a48be77b2e2eb90f5f82e4f347f50c",
+        "bytes": 4394,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/golostext",
+      "variableAxes": [
+        {
+          "tag": "wght",
+          "default": 400.0
+        }
+      ]
+    },
+    {
+      "id": "pt-serif-regular",
+      "family": "PT Serif",
+      "version": "Version 1.000W OFL",
+      "face": "Regular",
+      "weight": 400,
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif/PT_Serif-Web-Regular.ttf",
+        "sha256": "a4951fade06ff8f09b7673aa81ffb65a8cd409e24d3289a6dc670bc4dda2557a",
+        "bytes": 359048,
+        "filename": "PT_Serif-Web-Regular.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif/OFL.txt",
+        "sha256": "ddf311c28ddf5a5ad9747649837346b67bed9d356789c3072bb27dbce49e514d",
+        "bytes": 4434,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif"
+    },
+    {
+      "id": "pt-serif-bold",
+      "family": "PT Serif",
+      "version": "Version 1.000W OFL",
+      "face": "Bold",
+      "weight": 700,
+      "scripts": [
+        "Latin",
+        "Cyrillic"
+      ],
+      "regions": [],
+      "defaultInstall": false,
+      "font": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif/PT_Serif-Web-Bold.ttf",
+        "sha256": "038ba7336bd7ea14f12ad155bed51a4345cac5153275d521dec3ba04021c526e",
+        "bytes": 339996,
+        "filename": "PT_Serif-Web-Bold.ttf"
+      },
+      "license": {
+        "url": "https://cdn.jsdelivr.net/gh/google/fonts@06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif/OFL.txt",
+        "sha256": "ddf311c28ddf5a5ad9747649837346b67bed9d356789c3072bb27dbce49e514d",
+        "bytes": 4434,
+        "filename": "OFL.txt"
+      },
+      "sourceRepository": "https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057/ofl/ptserif"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "woodcut",
+  "name": "Woodcut",
+  "aliases": [
+    "Woodcut",
+    "woodblock print"
+  ],
+  "summary": "Create a clear visual tension through masses of black and white, cuts that follow the form, and controlled print texture.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "carved marks",
+      "composition in black and white",
+      "relief printing",
+      "incised white lines"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/woodcut/STYLE.md",
+    "techniques": "../styles/woodcut/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "the-sail-comes-down",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the relief plate with directionally carved channels."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the carved forms before the ink impression."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-sail-comes-down/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-sail-comes-down/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

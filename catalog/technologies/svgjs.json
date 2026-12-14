@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "svgjs",
+  "name": "SVG.js",
+  "aliases": [
+    "SVG object library"
+  ],
+  "kind": "library",
+  "summary": "Manipulates the SVG DOM directly in JavaScript. It suits paths, symbols and annotations that need to be selected, adjusted and exchanged element by element.",
+  "tags": [
+    "SVG DOM manipulation",
+    "SVG DOM",
+    "SVG symbol",
+    "viewBox",
+    "SVG nodes",
+    "vector groups",
+    "symbol reuse",
+    "browser vector graphics"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "browser JavaScript",
+    "SVG markup or path data",
+    "styles, coordinates and referenced resources"
+  ],
+  "outputs": [
+    "image/svg+xml (serialized SVG DOM)"
+  ],
+  "editable": [
+    "paths, text, groups, defs and references in the SVG",
+    "data bindings, interactions and generation parameters in the script"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "External CSS, fonts and linked images must be delivered with the project or explicitly inlined. SVG serialization omits JavaScript event bindings."
+  ],
+  "sources": [
+    "https://svgjs.dev/",
+    "https://svgjs.dev/docs/3.2/importing-exporting/",
+    "https://svgjs.dev/docs/3.2/container-elements/"
+  ],
+  "reference": "references/svgjs.md",
+  "evidence": []
+}

@@ -1,0 +1,12 @@
+{
+  "title": "The Shadow of the Stair",
+  "canvas": [2560, 1440],
+  "seed": 230871,
+  "camera": [17, 14, 11.15, 0.04, 2.13, 1.64],
+  "sun_ray": [1.54, -1.0, -0.63],
+  "stair": {"count": 16, "rise": 0.205, "going": 0.34, "landing": 0.72, "left": -3.15, "right": -1.56},
+  "caretaker": [1.28, 1.63, 0],
+  "drain": [-0.91, 2.05, 0],
+  "pigments": {"plaster": "ead1a8", "shadow_wall": "777d88", "shadow_paving": "788f96", "apron": "315f6a", "blossom": "b45466"},
+  "petal_density": 1.0
+}

@@ -1,0 +1,87 @@
+{
+  "styleId": "flow-field",
+  "artwork": "showcase.jpg",
+  "sha256": "584859e7419adbee3a708f6cb43115c22ecc7a948891134df88c9d361afca488",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Encode sampled streamlines, layers and open-space composition in editable native vector geometry."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the exact procedural vector artwork at release resolution."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "e236f4cf971ae45d0ba9d4f664f59b96605960866bf9953d1ad44b91d50bdde7"
+    },
+    {
+      "path": "source/field.cjs",
+      "sha256": "0db9cfe5b07a2718ae31818d993038da7f93032f7d18e2005975f06555a6f5ad"
+    },
+    {
+      "path": "source/field.json",
+      "sha256": "321ef9339c19b24daabbc38271647e702cb5f1150f6ab8b2c0361a5214234cb2"
+    },
+    {
+      "path": "source/marks.cjs",
+      "sha256": "2fd30ef9259a7cc070c595a5c000362c1b12c521dba8af478b964afca15b0135"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "fedc01e84be7e59f39cbbdb0ffff2247abcde1e34dcc1611a961bc24b12f5783"
+    },
+    {
+      "path": "source/plant.cjs",
+      "sha256": "eb5f553030fe7e645a8c8e86947eeb27e8dc9777e05563b7d04869137088757d"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "609651dc6e3a7708f720eff21835fb8156ff11c7dff982ff2d49712e959c8956"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png --svg artwork.svg"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "6efff1851c367fe3800fa89abad6328971a919eae6e4ee63c7f023de686f3092"
+      }
+    ]
+  },
+  "generatedFiles": {
+    "cwd": "source",
+    "command": "node plant.cjs",
+    "outputs": [
+      {
+        "path": "seeds.json",
+        "verification": "byte-identical"
+      }
+    ]
+  }
+}

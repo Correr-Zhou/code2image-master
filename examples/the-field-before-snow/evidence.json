@@ -1,0 +1,81 @@
+{
+  "styleId": "lithography",
+  "artwork": "showcase.jpg",
+  "sha256": "b065e35cb20d6885d217b8696463acc49435b35a7d49119c385c3760dbc7e6c3",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Construct lithographic drawing masks and assemble the print."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Model pressure-dependent stone grain and ink tone."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "d869eee2f6117c068b41693ec04228206fa2dd8dfbcbdc2cd0023ba2589220e1"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "b9199943e4016d2ace02510eb9488a9b05507eb836f49678185a7c90032046c6"
+    },
+    {
+      "path": "source/horses.py",
+      "sha256": "7d99b26a673d6b66b7a28f69735206db338bb135caf459ea4987764eb638b6fb"
+    },
+    {
+      "path": "source/lettering.py",
+      "sha256": "79a6461376037f8f641810a90d8cb446d9200b92c2a18d9a22acc72f89e5c0db"
+    },
+    {
+      "path": "source/moor.py",
+      "sha256": "57e4ab45bf3590922dcb834ce24f1c16ed0309367d9b9d85aa61b8d71cfce53a"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "ff17a02de402304e9dd08618fb7b50328c7e3c871f8e398b87826a1097ccb823"
+    },
+    {
+      "path": "source/plate.py",
+      "sha256": "92e84b41e7ec3c23245f3ee39283164426fb9aa23b38405964b375c0d562ebd7"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "c755f22d43952c67cd0c3b3ffea783ceeb769e771453606a89467b297bb6559a"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/stone.py",
+      "sha256": "22547340513a329171e920c94a853fe66839e6d9a09ccb8393766dd812ad3224"
+    }
+  ]
+}

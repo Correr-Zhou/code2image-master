@@ -1,0 +1,3 @@
+Create a procedural tessellation in which the profiles of shorebirds and fish share actual edges. Make the reversal across a tide-like transition feel like a change in who occupies the land and the water. A viewer should read the overall rhythm from a distance and be able to follow a shared contour close up. Generate the shared geometry from a reproducible rule and avoid open slivers or accidental overlaps. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

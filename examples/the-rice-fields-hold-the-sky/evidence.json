@@ -1,0 +1,78 @@
+{
+  "styleId": "watercolor",
+  "artwork": "showcase.jpg",
+  "sha256": "aa6e858596de44a1c4dc522b2479e7de9b4aea040dc0d99fafe62956cd4fc7b2",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Compose transparent pigment fields, terrace reflections and ripples."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Write the titled 2560 × 1440 PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "paint.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "d018481a24ec49d7a368d58d35ef89370b7cb4aeaa77325c1f037cab6ee603bd"
+    },
+    {
+      "path": "source/egret.py",
+      "sha256": "2bac4a0d41363613f6fa4f5a22088a5affc73d8a204bc48cf454da9c8463f0a2"
+    },
+    {
+      "path": "source/environment.yml",
+      "sha256": "cd7004b59ac8548bbb5a80c27cd23f3399fd8967083d1e9f0da10c7781052a7f"
+    },
+    {
+      "path": "source/fields.py",
+      "sha256": "40c220bf1aefc8b3229126f5f09579f7481985cb7a8ceae3f27e8c1403ae8ee3"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "476de95b646e9e25eae429d038bb0ee4ecb4d3662bc398a16b191088fb92386b"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b5843bf36bd2d60477ce592d3e996d47f60ebf43accd8eaaaf25f88e61e059c2"
+    },
+    {
+      "path": "source/pigment.py",
+      "sha256": "82835ae620386a01797897c6e25062fb21366473db2059932a136cbc176690f2"
+    },
+    {
+      "path": "source/spatial.py",
+      "sha256": "c8effedb19aa226e468579bab4bfdac9e674eea8eb1828fefb42e774269a2ae9"
+    },
+    {
+      "path": "source/vegetation.py",
+      "sha256": "27daa575376e152f767fe5c5363154add466cad7308ce87acd5c50cf3a3376c2"
+    }
+  ]
+}

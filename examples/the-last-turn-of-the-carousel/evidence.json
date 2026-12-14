@@ -1,0 +1,97 @@
+{
+  "styleId": "airbrush",
+  "artwork": "showcase.jpg",
+  "sha256": "58fd86c02bd2c84bc156728e8ef4eb2ec65a3e48f5384eb58cab85e6fb2bb997",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Build localized spray gradients, reflected bands and masked edges."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native airbrush construction to QHD."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "b067561a67ddeeea28637b3e0ece5204e75a9124b99c3d7f4b6977a7c67956b4"
+    },
+    {
+      "path": "source/enamel.cjs",
+      "sha256": "1a3e08ab537fd4a7ae934f17d4d3f1085f4596b7c31160c8c47595d6426d4182"
+    },
+    {
+      "path": "source/fluting.cjs",
+      "sha256": "bc126b7caa46432ec9991fa78d96263968700886447d3a2eff63db17a064b59b"
+    },
+    {
+      "path": "source/horse-shapes.cjs",
+      "sha256": "fada74de6c6c59db9ee83906c6929289869a60a9e3109b437f632db5400966ac"
+    },
+    {
+      "path": "source/horse.cjs",
+      "sha256": "729e173ea92c84b5d578e5e9a619bf16ba0ed78a7936a4732792ae4594fd8d88"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "c33dd83917a1cb8d33962ff03512c676ee04942f569e513effa50fe95d207ce2"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "4f481afd059f7fecd33dff4658c6f9e1b29189341b70291aeb73eb3ce4a41014"
+    },
+    {
+      "path": "source/paint.cjs",
+      "sha256": "d4e6d33d3883a34ca3278e2e0e510c99f696cd17998c9fc8cab19d46d8a3e97c"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "2d21e01469967a96342d45b395dedddd9d608d7a50c426a4b2b1d96b22e711db"
+    },
+    {
+      "path": "source/pavilion.cjs",
+      "sha256": "c7c0d68b54951d2ec237efa216db66c683348e7b13a03f9c369d1a1b0c84377b"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "5c75c03cdaee1a478bde820fbdf792d2e7ba8f8bceaca4991d8d0713730feb4c"
+    },
+    {
+      "path": "source/tack.cjs",
+      "sha256": "f5db66d53b34d85f1ea0ac822017e22edd12b2e12604ccf335e9ffa66f2a7e39"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png --svg carousel.svg"
+    ],
+    "files": [
+      {
+        "path": "carousel.svg",
+        "sha256": "8c7f07d7a7422b505f4716c6652a59c0dcaaa3a2975dc81b6a05bec63ba2dd1a"
+      }
+    ]
+  }
+}

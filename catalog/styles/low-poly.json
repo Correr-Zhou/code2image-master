@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "low-poly",
+  "name": "Low-poly",
+  "aliases": [
+    "Low poly",
+    "Low-poly illustration",
+    "Low-polygon illustration",
+    "Low-poly rendering"
+  ],
+  "summary": "Concentrate the geometry budget on the silhouette and the places where the structure changes direction. Use lighting shared by all the faces to convey faceted volume.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "face normals",
+      "flat shading",
+      "polygon simplification",
+      "silhouette corners",
+      "triangle mesh"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/low-poly/STYLE.md",
+    "techniques": "../styles/low-poly/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "threejs",
+          "role": "primary",
+          "purpose": "Concentrate vertices along the silhouette and at changes in the underlying structure. Shade each face with its face normal and a single shared directional light. Deliver the scene source with vertices, indices, materials and camera position, along with a still PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Rotate the light to verify that shading stays uniform within each face and that each facet responds according to its orientation. From the fixed camera position, check the key changes of direction in the simplified silhouette."
+      ]
+    },
+    {
+      "id": "the-glaciers-blue-door",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Construct and project the faceted ice and calculate its light and water reflections."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Assemble the editable scene into the final full-resolution render."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-glaciers-blue-door/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-glaciers-blue-door/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

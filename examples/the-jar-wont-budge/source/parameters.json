@@ -1,0 +1,13 @@
+{
+  "title": "The Jar Won’t Budge",
+  "width": 2560,
+  "height": 1440,
+  "camera": { "eye": [-2.2,10.6,4.2], "aim": [-0.22,0,1.70], "span": 8.03 },
+  "key_light": [-3.55,3.50,6.50],
+  "fingerprint_strength": 1.0,
+  "clay_gray": "878588",
+  "neckerchief": "a94631",
+  "preserve": "841d38",
+  "lid": "b68b42",
+  "shadow_samples": 56
+}

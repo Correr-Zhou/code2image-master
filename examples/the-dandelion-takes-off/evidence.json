@@ -1,0 +1,89 @@
+{
+  "styleId": "cel-shading",
+  "artwork": "showcase.jpg",
+  "sha256": "198bf56732bb51dc1bd2e8384bb1408544dd6daf2bb429a23aeb02d1f0787767",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable paths for the ghost, its expression and grasp, the wind-bent grass and the seed clock."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterizes the native SVG into the publication PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "output.png"
+    ],
+    "output": "output.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "86824a869061a9eb2806ce2d0dfa32440108824e38e2f57b4e7038a83070a466"
+    },
+    {
+      "path": "source/dandelion.py",
+      "sha256": "78d9e74d587165fbdbf3a64fefd76b651beb932339fa91b2a757fdd68f441586"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "a0aa91d80538d990bbf0c92473a124276a0f9be6d88489442ae114a5dcadc864"
+    },
+    {
+      "path": "source/ghost.py",
+      "sha256": "ea1a2f452e3d0ed99934c2663b33db81e2298e0a0690e6ae7543fef2ad2e5dde"
+    },
+    {
+      "path": "source/landscape.py",
+      "sha256": "fbb3950c07f0c2649f5b2ae2c77ea8c8d9fee7abf76809d19996be95a8eda7ab"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "f3652006e8866444daeb92c6ae99ddf3b5aed2796d74fcdc1fd5d544e05b5ae4"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "28ba5cb0ef30ed7d62d9bc7595bbca8ee2dd6dabdac01840ae97fdfdda39e902"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "6a38b550627224a0e23018fac7f28451732739c080e8174a53eae3c739ffcc00"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5f9e14e3a2438e5b36a03adc9b3687e2ec3bb5787d0caaf33a00ee32d04a3460"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "8bd027beb2cb8dc26b641ef1a944be6f2705c0d6bc57695a453f4648191be95e"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs output.png"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "18796a394c7ffb6f27661ccc1ac3f0c1942cc128a4e5480db412afca0dc27d36"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Design a teaching plate about how a cistern’s rising float shuts its inlet through a pivoted linkage. Compare open and closed states and let the reader trace water level, float, linkage, seal and flow. Use a light mineral-green field and give the title, state names and mechanism labels distinctly different visual roles. Integrate the shortest useful labels into the mechanism’s reading path. Keep the illustration and the causal transition prominent.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

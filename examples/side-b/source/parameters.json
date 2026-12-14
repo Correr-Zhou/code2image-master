@@ -1,0 +1,67 @@
+{
+  "canvas": {
+    "width": 2560,
+    "height": 1440
+  },
+  "palette": {
+    "paper": "#D7C9E9",
+    "ink": "#192528",
+    "echo": "#5964B9",
+    "coral": "#FF5A47",
+    "lemon": "#FFD23D",
+    "mint": "#84CCB6",
+    "grooveCool": "#87B4AA",
+    "grooveWarm": "#B9AFC7",
+    "cream": "#FFF2D8"
+  },
+  "text": {
+    "title": "SIDE B",
+    "event": "A LISTENING EVENING",
+    "time": "FRIDAY \u00b7 20:00"
+  },
+  "title": {
+    "x": 48,
+    "y": 273,
+    "scaleX": 1.393,
+    "scaleY": 1.69,
+    "spacing": 5.8
+  },
+  "impressions": {
+    "pivot": [
+      762,
+      525
+    ],
+    "echoes": [
+      {
+        "angle": -31,
+        "widthRadius": 90,
+        "heightRadius": 178
+      },
+      {
+        "angle": -21,
+        "widthRadius": 54,
+        "heightRadius": 184
+      },
+      {
+        "angle": -12,
+        "widthRadius": 23,
+        "heightRadius": 189
+      }
+    ],
+    "edgeAngle": -3.6,
+    "returnAngle": 10.5
+  },
+  "record": {
+    "center": [
+      973,
+      354
+    ],
+    "radius": 223,
+    "labelRadius": 89
+  },
+  "printing": {
+    "checkerSize": 9,
+    "echoWidth": 2.8,
+    "signalWidth": 20
+  }
+}

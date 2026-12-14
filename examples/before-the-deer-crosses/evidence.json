@@ -1,0 +1,104 @@
+{
+  "styleId": "dunhuang-mural",
+  "artwork": "showcase.jpg",
+  "sha256": "b10c81f46b7830d3cda5b0705c2d580d5b1a6f1110cfce7c0150fe6659357bbe",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the deer, rock groups, banks and water as editable paths."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the SVG at the publication size."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Calculate localized abrasion, residual pigment and ground variation."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Resample condition maps, draw fine fissures and write the finished PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "4e66a86648b8e2654015d8fde93780094c534ee74fcb8a2e8f83e8eb00014b15"
+    },
+    {
+      "path": "source/condition.py",
+      "sha256": "0dd8afe9a60ee7013b1e3f2342542132ef4433146d2d40ca334dce64e4b98901"
+    },
+    {
+      "path": "source/contour.py",
+      "sha256": "c0a1e09f84ec269fa395599af7bb4cc18b2a93a4952a66d2e96ed322f7467794"
+    },
+    {
+      "path": "source/fissures.py",
+      "sha256": "c8e83bdb09ea4faab2e3700f51ee625f0a547ca71b93d312f39a4f9549c967cf"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "28c74839a87f7915de2ec49e294da32aa0de778a89a1a4f6d84358f03b1b235f"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "c9b39c6f596f074cd55333888e7ce77a79c260cdc945fca8702415cc1b367a79"
+    },
+    {
+      "path": "source/paint_geometry.py",
+      "sha256": "a1a007e36d6b09381777687160911395889579e22d2ca7ee92fd15ff0b03348c"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "924ee2dd435f3d67f012b935377f0d64c9a1108b5d22143d87a7d4a26f84bb85"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "be44e1b8bc72b87fc4b0007f91ed5ee15a0e0cbfa59664b7dbbc5c647bc09fda"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "216c65a8d106baef1fa8fb8b41cd69ebf5247e1f9ca04e31184191cc19c64c4f"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python paint_geometry.py",
+      "python render.py final.png"
+    ],
+    "files": [
+      {
+        "path": "painting.svg",
+        "sha256": "533ff577ddbdb04a9ccfb606a9aa968e1f8baff03d6631b5c8cb981ba878f078"
+      }
+    ]
+  }
+}

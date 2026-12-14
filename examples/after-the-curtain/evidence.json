@@ -1,0 +1,74 @@
+{
+  "styleId": "charcoal",
+  "artwork": "showcase.jpg",
+  "sha256": "3cca089b943bfa61dcf747beba66973f61cf74b093b56fd1c6b1aeae771e6b7b",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Charcoal marks, masks, contrasts and final raster composition."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Paper grain, pigment density and projection calculations."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/auditorium.py",
+      "sha256": "8ad84a0bb26f5a04ad0b03430b96652abe034736078cdd400470509dd3e91295"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "5a544cc011e230b19a164c5dd5ad63428d729ff83cf332c1f0b7cba9ea047fbb"
+    },
+    {
+      "path": "source/figure.py",
+      "sha256": "9511583cbc2eadfe1b837d489a24c17141a6c0f857968fec8cab5035617e94f0"
+    },
+    {
+      "path": "source/marks.py",
+      "sha256": "c1053f80b1f6954b70007dea2d98cd0de580483cb13d9ec8c0eef16e552b902e"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "dbf8333c5493a5e7691d49f482cdbd056d72ab2904f0c9c58e698298a9fd5e75"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "0cd60fbbd69319c24497853f55f28dcc4229b81f0e462e8caa64801f29ff5384"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "540cf0f0444efffb8d50400acac1ac3609ae1d32e4ac2a137eb005b5ef0b960c"
+    },
+    {
+      "path": "source/space.py",
+      "sha256": "fcf903eabe79d7b129b430edf91c85722b25bf37e99efd9e86db29fb2cdb3bd3"
+    },
+    {
+      "path": "source/stage.py",
+      "sha256": "85c4e2fe3e8bd7b753031b02066bdc7297e83e8492bd24f01b40a9385cb40738"
+    }
+  ]
+}

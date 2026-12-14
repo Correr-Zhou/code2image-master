@@ -1,0 +1,50 @@
+{
+  "logical_dimensions": [
+    320,
+    180
+  ],
+  "scale": 8,
+  "seed": 119,
+  "camera": {
+    "eye": [
+      -20,
+      5.1,
+      16
+    ],
+    "look": [
+      0.4,
+      1.7,
+      0
+    ],
+    "f": 272
+  },
+  "palette": {
+    "night": "#202942",
+    "blue": "#353d59",
+    "plum": "#51516e",
+    "smoke": "#77708a",
+    "rose": "#a18b9c",
+    "dawn": "#c8a9ac",
+    "hill": "#777b97",
+    "far": "#646e8c",
+    "woods": "#505e7b",
+    "haze": "#8999b1",
+    "ink": "#19283b",
+    "dark": "#303d53",
+    "wood": "#45536c",
+    "steel": "#586a83",
+    "bank": "#697e99",
+    "snow": "#9eafc5",
+    "ice": "#b9cad7",
+    "frost": "#d3dadb",
+    "rust": "#875155",
+    "red": "#ae6a53",
+    "stripe": "#d49d76",
+    "glow": "#f4ad66",
+    "honey": "#ffd58c",
+    "lamp": "#ffedbc",
+    "amber": "#c57d51",
+    "muted": "#b39291",
+    "rim": "#e3cdbb"
+  }
+}

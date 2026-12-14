@@ -1,0 +1,11 @@
+{
+  "title": "The Last Turn of the Carousel",
+  "width": 2560,
+  "camera": { "yaw": 27, "tilt": -13, "zoom": 1.22, "cx": 525, "cy": 270 },
+  "litBulbs": 4,
+  "enamelLight": "#ffebcb",
+  "enamelShadow": "#75667e",
+  "saddleCloth": "#397e83",
+  "grain": 2.25,
+  "seed": 48061
+}

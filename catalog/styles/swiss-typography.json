@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "swiss-typography",
+  "name": "Swiss typography",
+  "aliases": [
+    "Swiss typography",
+    "International Typographic Style",
+    "Swiss Style",
+    "Swiss internationalist typography"
+  ],
+  "summary": "Build a shared column grid and baselines around the content hierarchy. Guide reading through asymmetric white space, type weight, and spacing.",
+  "tags": {
+    "domain": [
+      "typography"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "modular grid",
+      "baseline",
+      "flush left, ragged right",
+      "type size hierarchy"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/swiss-typography/STYLE.md",
+    "techniques": "../styles/swiss-typography/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "typst",
+          "role": "primary",
+          "purpose": "Use the longest items in the actual copy to establish the column grid, baseline rhythm, and type size for each level’s text style on a fixed-size page. Anchor text of the same rank to a common left edge. Deliver a reflowable Typst source file, the font declarations, and a PDF at target size."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Once the actual fonts have loaded, check the baselines and line breaks. Check the order in which the title, time, and location read both at normal reading distance and in a reduced view."
+      ]
+    },
+    {
+      "id": "read-the-city",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Set the live title and event text on a shared grid and draw the parallel route arcs."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/read-the-city/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/read-the-city/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

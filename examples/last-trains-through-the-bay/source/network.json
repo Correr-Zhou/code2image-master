@@ -1,0 +1,463 @@
+{
+  "canvas": {
+    "width": 2560,
+    "height": 1440,
+    "viewBox": [
+      0,
+      0,
+      1600,
+      900
+    ]
+  },
+  "palette": {
+    "paper": "#F3EEDF",
+    "ink": "#152C38",
+    "muted": "#526B6D",
+    "line": "#AFB7AB",
+    "water": "#C6DFDE",
+    "waves": "#95BBB9",
+    "label": "#162D33"
+  },
+  "sharedCrossing": {
+    "stops": [
+      "Wh",
+      "Ea"
+    ],
+    "parallelLine": "T",
+    "portOffset": 22
+  },
+  "stations": {
+    "Sp": {
+      "name": "Spindle Yard",
+      "at": [
+        74,
+        340
+      ],
+      "label": [
+        0,
+        40,
+        "start"
+      ]
+    },
+    "St": {
+      "name": "Stamp Mill",
+      "at": [
+        203,
+        340
+      ],
+      "label": [
+        0,
+        -20,
+        "middle"
+      ]
+    },
+    "Ri": {
+      "name": "Rivet Hall",
+      "at": [
+        356,
+        340
+      ],
+      "label": [
+        18,
+        -18,
+        "start"
+      ]
+    },
+    "Si": {
+      "name": "Silo Row",
+      "at": [
+        488,
+        381
+      ],
+      "label": [
+        0,
+        38,
+        "middle"
+      ]
+    },
+    "Ga": {
+      "name": "Gatehouse",
+      "at": [
+        594,
+        403
+      ],
+      "label": [
+        -1,
+        -21,
+        "middle"
+      ]
+    },
+    "Wh": {
+      "name": "West Lock",
+      "at": [
+        698,
+        403
+      ],
+      "label": [
+        -2,
+        -33,
+        "middle"
+      ]
+    },
+    "Ea": {
+      "name": "East Lock",
+      "at": [
+        907,
+        403
+      ],
+      "label": [
+        4,
+        -33,
+        "middle"
+      ]
+    },
+    "Be": {
+      "name": "Bell Orchard",
+      "at": [
+        1029,
+        403
+      ],
+      "label": [
+        0,
+        -21,
+        "middle"
+      ]
+    },
+    "La": {
+      "name": "Lantern Steps",
+      "at": [
+        1201,
+        335
+      ],
+      "label": [
+        16,
+        28,
+        "start"
+      ]
+    },
+    "Ki": {
+      "name": "Kite Hill",
+      "at": [
+        1353,
+        288
+      ],
+      "label": [
+        0,
+        -20,
+        "middle"
+      ]
+    },
+    "Ca": {
+      "name": "Cape Wren",
+      "at": [
+        1512,
+        271
+      ],
+      "label": [
+        0,
+        -24,
+        "end"
+      ]
+    },
+    "Sl": {
+      "name": "Slipway",
+      "at": [
+        74,
+        625
+      ],
+      "label": [
+        1,
+        40,
+        "start"
+      ]
+    },
+    "Br": {
+      "name": "Brass Market",
+      "at": [
+        202,
+        625
+      ],
+      "label": [
+        16,
+        36,
+        "middle"
+      ]
+    },
+    "Ke": {
+      "name": "Keel Court",
+      "at": [
+        356,
+        566
+      ],
+      "label": [
+        -14,
+        -18,
+        "end"
+      ]
+    },
+    "Ro": {
+      "name": "Ropewalk",
+      "at": [
+        516,
+        544
+      ],
+      "label": [
+        0,
+        35,
+        "middle"
+      ]
+    },
+    "Cu": {
+      "name": "Curlew Bank",
+      "at": [
+        1046,
+        488
+      ],
+      "label": [
+        -14,
+        22,
+        "end"
+      ]
+    },
+    "Sa": {
+      "name": "Salt Garden",
+      "at": [
+        1236,
+        565
+      ],
+      "label": [
+        24,
+        -19,
+        "start"
+      ]
+    },
+    "Pe": {
+      "name": "Pebble Strand",
+      "at": [
+        1391,
+        597
+      ],
+      "label": [
+        7,
+        -22,
+        "middle"
+      ]
+    },
+    "Ti": {
+      "name": "Tide Pools",
+      "at": [
+        1512,
+        646
+      ],
+      "label": [
+        0,
+        40,
+        "end"
+      ]
+    },
+    "Pr": {
+      "name": "Press Yard",
+      "at": [
+        307,
+        233
+      ],
+      "label": [
+        18,
+        4,
+        "start"
+      ]
+    },
+    "Cr": {
+      "name": "Crane Street",
+      "at": [
+        356,
+        448
+      ],
+      "label": [
+        -17,
+        7,
+        "end"
+      ]
+    },
+    "Dr": {
+      "name": "Dry Dock",
+      "at": [
+        394,
+        678
+      ],
+      "label": [
+        18,
+        5,
+        "start"
+      ]
+    },
+    "Lo": {
+      "name": "Lookout",
+      "at": [
+        1122,
+        227
+      ],
+      "label": [
+        18,
+        3,
+        "start"
+      ]
+    },
+    "Fe": {
+      "name": "Fern Dell",
+      "at": [
+        1153,
+        447
+      ],
+      "label": [
+        19,
+        2,
+        "start"
+      ]
+    },
+    "Re": {
+      "name": "Reed End",
+      "at": [
+        1315,
+        675
+      ],
+      "label": [
+        19,
+        4,
+        "start"
+      ]
+    }
+  },
+  "lines": [
+    {
+      "code": "K",
+      "name": "Kiln line",
+      "color": "#CA4E38",
+      "strokeWidth": 9,
+      "stops": [
+        "Sp",
+        "St",
+        "Ri",
+        "Si",
+        "Ga",
+        "Wh",
+        "Ea",
+        "Be",
+        "La",
+        "Ki",
+        "Ca"
+      ],
+      "legs": [
+        "H",
+        "H",
+        "H447 L",
+        "L510 403 H",
+        "H",
+        "H",
+        "H",
+        "H1066 Q1101 403 1136 370 Q1169 335",
+        "Q1256 335 1302 306 Q1330 288",
+        "Q1431 288 1468 277 Q1491 271"
+      ]
+    },
+    {
+      "code": "T",
+      "name": "Tidal line",
+      "color": "#086F82",
+      "strokeWidth": 9,
+      "stops": [
+        "Sl",
+        "Br",
+        "Ke",
+        "Ro",
+        "Wh",
+        "Ea",
+        "Cu",
+        "Sa",
+        "Pe",
+        "Ti"
+      ],
+      "legs": [
+        "H",
+        "H243 L302 566 H",
+        "H437 L459 544 H",
+        "H538 L657 425 H",
+        "H",
+        "H950 Q991 425 1017 453 L",
+        "Q1100 553",
+        "Q1316 568",
+        "Q1450 628"
+      ]
+    },
+    {
+      "code": "F",
+      "name": "Foundry local",
+      "color": "#8B5183",
+      "strokeWidth": 7,
+      "stops": [
+        "Pr",
+        "Ri",
+        "Cr",
+        "Ke",
+        "Dr"
+      ],
+      "legs": [
+        "V291 L",
+        "V",
+        "V",
+        "V613 L394 651 V"
+      ]
+    },
+    {
+      "code": "R",
+      "name": "Ridge local",
+      "color": "#6C7438",
+      "strokeWidth": 7,
+      "stops": [
+        "Lo",
+        "La",
+        "Fe",
+        "Sa",
+        "Re"
+      ],
+      "legs": [
+        "Q1173 245",
+        "Q1212 371 1179 404 Q1158 429",
+        "Q1138 512",
+        "Q1287 599"
+      ]
+    }
+  ],
+  "masthead": {
+    "agency": "Latchwater Municipal Rail",
+    "title": "Night rail",
+    "timeWindow": "00:30 \u2013 05:00",
+    "serviceNote": "Both directions",
+    "scheduleTitle": "Nightly service"
+  },
+  "shores": {
+    "west": "Foundry Shore",
+    "east": "Tern Shore",
+    "bay": [
+      "Latchwater",
+      "Bay"
+    ]
+  },
+  "journey": {
+    "origin": "Pr",
+    "legs": [
+      {
+        "line": "F",
+        "to": "Ri"
+      },
+      {
+        "line": "K",
+        "to": "La"
+      },
+      {
+        "line": "R",
+        "to": "Lo"
+      }
+    ]
+  }
+}

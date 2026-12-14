@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "svg",
+  "name": "SVG",
+  "aliases": [
+    "Scalable Vector Graphics",
+    "vector graphic",
+    "vector"
+  ],
+  "kind": "format",
+  "summary": "Preserves editable vector paths, shapes, groups, strokes and live text in a native drawing file.",
+  "tags": [
+    "vector",
+    "paths",
+    "geometry",
+    "vector graphics",
+    "curves",
+    "editable vector graphics",
+    "pen hatching",
+    "woodcut tool marks",
+    "recoloring by group",
+    "editable vector",
+    "vector linework",
+    "editable paths",
+    "editable text",
+    "botanical atlas"
+  ],
+  "backends": [
+    "node",
+    "browser"
+  ],
+  "inputs": [
+    "parameters",
+    "native source"
+  ],
+  "outputs": [
+    "image/svg+xml"
+  ],
+  "editable": [
+    "paths",
+    "colors",
+    "native source",
+    "SVG text when authored as text"
+  ],
+  "preparation": "builtin",
+  "status": "verified",
+  "limitations": [
+    "Keep the viewBox and dimensions with the editable file and retain the generator when geometry is parametric.",
+    "Declare the fonts used by live text. Converting text to paths leaves the glyph outlines available for editing."
+  ],
+  "sources": [
+    "https://www.w3.org/TR/SVG2/"
+  ],
+  "evidence": [
+    {
+      "path": "../examples/spring-beneath-the-bridge/evidence.json",
+      "scope": "Spring Beneath the Bridge. SVG retains editable paths and grouped pen marks for the railway bridge and swallows."
+    },
+    {
+      "path": "../examples/the-sail-comes-down/evidence.json",
+      "scope": "The Sail Comes Down. SVG retains the carved plate and its directional channels as editable geometry."
+    },
+    {
+      "path": "../examples/read-the-city/evidence.json",
+      "scope": "Read the City. SVG retains the live title and event text along with the parallel route arcs."
+    }
+  ],
+  "reference": "references/svg.md"
+}

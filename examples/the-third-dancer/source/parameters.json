@@ -1,0 +1,38 @@
+{
+  "title": "The Third Dancer",
+  "width": 2560,
+  "height": 1440,
+  "camera": {
+    "yaw": 18,
+    "tilt": 24,
+    "scale": 163,
+    "focus": [
+      0.75,
+      1.2,
+      1.24
+    ]
+  },
+  "light": [
+    -4.25,
+    4.7,
+    0.34
+  ],
+  "palette": {
+    "turning": "#182c36",
+    "leading": "#352a38",
+    "plaster": "#855060",
+    "paper": "#f9ddb0",
+    "poolBase": "#efb982",
+    "shadow": "#a95652",
+    "floorLight": "#e4ad79",
+    "floor": "#b97862",
+    "floorShadow": "#995b54"
+  },
+  "seed": 716,
+  "grain": 0.38,
+  "crossedHands": [
+    -0.175,
+    1.73,
+    1.73
+  ]
+}

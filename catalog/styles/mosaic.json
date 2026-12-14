@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "mosaic",
+  "name": "Mosaic",
+  "aliases": [
+    "Mosaic",
+    "Tessera mosaic",
+    "Mosaic picture"
+  ],
+  "summary": "Rows of tesserae change direction with the underlying structure. The widths of the rows and the grout joints together delineate contours, light and shade.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "direction of tessera rows",
+      "contour-following rows",
+      "grout joints",
+      "row termination"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/mosaic/STYLE.md",
+    "techniques": "../styles/mosaic/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Lay rows of tesserae along contours and the axes of the form, increasing or decreasing the tile count on bends. Cut each tessera as a polygon with room for the joints so the mortar bed shows through. Deliver an SVG that retains row numbers, tessera numbers and joint widths."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At tight bends, check that rows can end naturally and that narrow pieces remain distinguishable. Then reduce the image and check whether the direction of the rows still helps describe the form."
+      ]
+    },
+    {
+      "id": "where-the-current-splits",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculate the streamfunction, offset tessera courses, fish geometry, camera projection and seeded mineral surface."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Rasterize each cut polygon, calculate the projected receiver shadow and write the full-size mosaic."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/where-the-current-splits/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/where-the-current-splits/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

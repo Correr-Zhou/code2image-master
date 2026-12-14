@@ -1,0 +1,44 @@
+{
+  "title": "The Pool in Winter",
+  "width": 2560,
+  "height": 1440,
+  "seed": 73129,
+  "camera": {
+    "eye": [
+      -3.95,
+      -12,
+      5.7
+    ],
+    "aim": [
+      -1.55,
+      2.4,
+      1.1
+    ],
+    "focal": 1090
+  },
+  "pool": {
+    "west": -7.85,
+    "lane_centres": [
+      -6.45,
+      -3.33,
+      1.63,
+      4.78,
+      7.9
+    ]
+  },
+  "paint": {
+    "sky": "#ded9c5",
+    "floor": "#c5c9b5",
+    "plaster": "#7caaa8",
+    "treads": "#c4c5b0",
+    "deck": "#c3afa0",
+    "lower_coat": "#46646d",
+    "upper_coat": "#b58b50",
+    "divider": "#b94231"
+  },
+  "shadow_direction": [
+    -1.15,
+    0.54,
+    -1.0
+  ]
+}

@@ -1,0 +1,3 @@
+Create an original miniature model rendering titled “Last Stop, in Miniature.” A tiny tram waits at the end of its line beside an empty shelter at dusk. Show the scene as a hand-built model on a physical base, with the rails, curbside objects and construction details at a believable common scale. Let a few warm lights and the plane of focus give the lonely terminus a sense of time and make the small scale discoverable. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

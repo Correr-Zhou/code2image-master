@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "fonts": [
+    {
+      "id": "noto-sans-sc-regular",
+      "category": "sans",
+      "languages": [
+        "zh-Hans",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "黑体",
+        "中文",
+        "无衬线",
+        "清晰",
+        "neutral",
+        "clear"
+      ],
+      "summary": "常用简体中文黑体；中性、清晰，适合说明、标注及克制标题。Neutral common simplified-Chinese sans.",
+      "pairWith": [
+        "noto-serif-sc-regular",
+        "noto-sans-sc-bold"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "dejavu-sans-regular",
+      "category": "sans",
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "sans serif",
+        "general purpose",
+        "neutral",
+        "clear"
+      ],
+      "summary": "A widely used sans serif for Latin and Cyrillic. Suitable for body text, supporting labels, and clear headlines.",
+      "pairWith": [
+        "dejavu-serif-regular",
+        "dejavu-sans-bold"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "noto-sans-jp-regular",
+      "category": "sans",
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Japanese",
+        "sans serif",
+        "neutral"
+      ],
+      "summary": "A common Japanese sans serif with Japanese regional glyph forms. Prepare it when a project needs Japanese.",
+      "pairWith": [],
+      "common": true,
+      "preferredLanguages": [
+        "ja"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "noto-sans-kr-regular",
+      "category": "sans",
+      "languages": [
+        "ko",
+        "en"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Korean",
+        "sans serif",
+        "neutral"
+      ],
+      "summary": "A common Korean sans serif for clear headings and body text. Prepare it on demand.",
+      "pairWith": [],
+      "common": true,
+      "preferredLanguages": [
+        "ko"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "noto-sans-arabic-regular",
+      "category": "sans",
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Arabic",
+        "sans serif",
+        "clear"
+      ],
+      "summary": "A common sans serif for Arabic. Use correct joining and bidirectional layout. Increased letter spacing cannot substitute for proper shaping.",
+      "pairWith": [],
+      "common": true,
+      "preferredLanguages": [
+        "ar"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "noto-sans-sc-bold",
+      "category": "sans",
+      "languages": [
+        "zh-Hans",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "signage",
+        "caption"
+      ],
+      "tags": [
+        "黑体",
+        "中文",
+        "粗体",
+        "醒目",
+        "bold",
+        "strong"
+      ],
+      "summary": "常用简体中文真粗体，适合明确、醒目的主标题；避免整页同等粗重。Real bold for confident Chinese display.",
+      "pairWith": [
+        "noto-sans-sc-regular",
+        "noto-serif-sc-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "preferredRoles": [
+        "title",
+        "signage"
+      ]
+    },
+    {
+      "id": "noto-serif-sc-regular",
+      "category": "serif",
+      "languages": [
+        "zh-Hans",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "宋体",
+        "中文",
+        "明朝",
+        "衬线",
+        "书卷",
+        "文学",
+        "editorial",
+        "literary"
+      ],
+      "summary": "常用简体中文宋体，适合书卷、文学与编辑气质；小字号检查细笔画。Common literary/editorial Chinese serif.",
+      "pairWith": [
+        "noto-sans-sc-regular",
+        "dejavu-serif-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "preferredRoles": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "id": "dejavu-sans-bold",
+      "category": "sans",
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "roles": [
+        "title",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "bold",
+        "sans serif",
+        "eye-catching",
+        "strong"
+      ],
+      "summary": "The true bold of a common Latin and Cyrillic sans serif. Pair it with Regular to establish a clear heading hierarchy.",
+      "pairWith": [
+        "dejavu-sans-regular",
+        "dejavu-serif-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "preferredRoles": [
+        "title",
+        "signage"
+      ]
+    },
+    {
+      "id": "dejavu-serif-regular",
+      "category": "serif",
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "serif",
+        "bookish",
+        "literary",
+        "general purpose",
+        "editorial"
+      ],
+      "summary": "A widely used serif for Latin and Cyrillic. It gives text a bookish, editorial feel and stays readable in body copy. Pair it with clean, simple labels.",
+      "pairWith": [
+        "dejavu-sans-regular",
+        "dejavu-serif-italic",
+        "noto-serif-sc-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "preferredRoles": [
+        "title",
+        "body"
+      ]
+    },
+    {
+      "id": "dejavu-serif-italic",
+      "category": "serif",
+      "languages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "tags": [
+        "serif",
+        "italic",
+        "soft",
+        "literary"
+      ],
+      "summary": "A true italic for short subtitles, literary accents, or gentle emphasis. Prefer Regular for extended body text and small type.",
+      "pairWith": [
+        "dejavu-serif-regular",
+        "dejavu-sans-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "preferredRoles": [
+        "title",
+        "caption"
+      ]
+    },
+    {
+      "id": "lxgw-wenkai-gb-lite-regular",
+      "category": "handwriting",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "warm",
+        "literary",
+        "handwritten",
+        "楷体",
+        "自然",
+        "亲切"
+      ],
+      "summary": "柔和、自然的楷书节奏，适合亲切、文学与手写感标题；不是连笔书法。Warm, literary handwritten Kai forms; avoid rigid technical labeling.",
+      "pairWith": [
+        "noto-sans-sc-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "zcool-xiaowei-regular",
+      "category": "serif",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "literary",
+        "editorial",
+        "compact",
+        "宋体",
+        "书卷",
+        "文艺"
+      ],
+      "summary": "紧凑、带书卷感的标题宋体，适合文艺、展览与短标题；小字慎用。Compact literary Chinese display serif for short editorial titles.",
+      "pairWith": [
+        "noto-sans-sc-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "zcool-qingke-huangyou-regular",
+      "category": "display",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "bold",
+        "rounded",
+        "geometric",
+        "friendly",
+        "窄体",
+        "圆角",
+        "醒目"
+      ],
+      "summary": "偏窄、圆角几何笔画，适合醒目而轻松的海报标题；长正文另配字体。Narrow rounded geometric display for bold, friendly short titles.",
+      "pairWith": [
+        "noto-sans-sc-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "zcool-kuaile-regular",
+      "category": "display",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "playful",
+        "handwritten",
+        "童趣",
+        "活泼",
+        "手绘"
+      ],
+      "summary": "不规则、活泼的手绘标题字，仅在童趣或轻松表达明确需要时选用。Playful irregular lettering; use for a deliberate childlike or informal voice.",
+      "pairWith": [
+        "noto-sans-sc-regular"
+      ],
+      "common": false
+    },
+    {
+      "id": "inter-regular",
+      "category": "sans",
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "modern",
+        "clear",
+        "neutral"
+      ],
+      "summary": "A clean, modern humanist sans serif for contemporary layouts and supporting information. Its suitability for an art poster depends on the piece.",
+      "pairWith": [
+        "lora-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "lora-regular",
+      "category": "serif",
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "warm",
+        "literary",
+        "natural",
+        "editorial"
+      ],
+      "summary": "A soft serif with a calligraphic rhythm. It suits editorial titles and warm, literary, or nature-themed work.",
+      "pairWith": [
+        "inter-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "libre-baskerville-regular",
+      "category": "serif",
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "classic",
+        "formal",
+        "literary",
+        "quiet",
+        "restrained"
+      ],
+      "summary": "A steady, traditional book serif for cultural work, publishing, and restrained formal headlines.",
+      "pairWith": [
+        "inter-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "caveat-regular",
+      "category": "handwriting",
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "warm",
+        "informal",
+        "handwritten",
+        "personal",
+        "natural"
+      ],
+      "summary": "Relaxed, natural Latin handwriting for personal invitations, notes, and short phrases. Pair it with a clearly legible face for small labels.",
+      "pairWith": [
+        "inter-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "bebas-neue-regular",
+      "category": "display",
+      "languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredLanguages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "caption"
+      ],
+      "preferredRoles": [
+        "title"
+      ],
+      "tags": [
+        "bold",
+        "condensed",
+        "uppercase",
+        "graphic",
+        "eye-catching"
+      ],
+      "summary": "A tall, condensed all-caps display face with a strong rhythm for short, striking headlines. Use another face when the design needs upper- and lowercase contrast or long body text.",
+      "pairWith": [
+        "inter-regular"
+      ],
+      "common": true
+    },
+    {
+      "id": "ma-shan-zheng-regular",
+      "category": "handwriting",
+      "languages": [
+        "zh-Hans",
+        "en"
+      ],
+      "roles": [
+        "title",
+        "signage"
+      ],
+      "tags": [
+        "简体中文",
+        "毛笔",
+        "楷书",
+        "bookish",
+        "brush",
+        "calligraphy"
+      ],
+      "summary": "带毛笔起收的简中楷书标题。Simplified Chinese brush lettering for short headlines.",
+      "pairWith": [
+        "noto-sans-sc-regular",
+        "noto-serif-sc-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "zh-Hans"
+      ],
+      "preferredRoles": [
+        "title"
+      ]
+    },
+    {
+      "id": "shippori-mincho-regular",
+      "category": "serif",
+      "languages": [
+        "ja",
+        "en",
+        "es"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Japanese",
+        "Mincho",
+        "literary",
+        "editorial"
+      ],
+      "summary": "A Japanese Mincho face with clear stroke details for literary headlines and passages.",
+      "pairWith": [
+        "noto-sans-jp-regular",
+        "shippori-mincho-bold"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ja"
+      ],
+      "preferredRoles": [
+        "body",
+        "title"
+      ]
+    },
+    {
+      "id": "shippori-mincho-bold",
+      "category": "serif",
+      "languages": [
+        "ja",
+        "en",
+        "es"
+      ],
+      "roles": [
+        "title",
+        "signage"
+      ],
+      "tags": [
+        "Japanese",
+        "Mincho",
+        "bold",
+        "literary",
+        "editorial"
+      ],
+      "summary": "A heavier Japanese Mincho weight for editorial headlines.",
+      "pairWith": [
+        "shippori-mincho-regular",
+        "noto-sans-jp-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ja"
+      ],
+      "preferredRoles": [
+        "title"
+      ]
+    },
+    {
+      "id": "zen-maru-gothic-regular",
+      "category": "rounded",
+      "languages": [
+        "ja",
+        "en",
+        "es",
+        "fr",
+        "ru"
+      ],
+      "roles": [
+        "title",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Japanese",
+        "rounded sans serif",
+        "relaxed",
+        "rounded",
+        "friendly"
+      ],
+      "summary": "A Japanese sans serif with rounded stroke ends for relaxed, friendly headings and signs.",
+      "pairWith": [
+        "shippori-mincho-regular",
+        "noto-sans-jp-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ja"
+      ],
+      "preferredRoles": [
+        "title",
+        "signage"
+      ]
+    },
+    {
+      "id": "gowun-batang-regular",
+      "category": "serif",
+      "languages": [
+        "ko",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Korean",
+        "serif",
+        "literary",
+        "gentle",
+        "editorial"
+      ],
+      "summary": "A Korean serif with gentle strokes for body text and literary headlines.",
+      "pairWith": [
+        "gowun-dodum-regular",
+        "noto-sans-kr-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ko"
+      ],
+      "preferredRoles": [
+        "body",
+        "title"
+      ]
+    },
+    {
+      "id": "gowun-dodum-regular",
+      "category": "sans",
+      "languages": [
+        "ko",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "Korean",
+        "sans serif",
+        "friendly",
+        "caption"
+      ],
+      "summary": "A friendly Korean sans serif for short headings and annotations.",
+      "pairWith": [
+        "gowun-batang-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ko"
+      ],
+      "preferredRoles": [
+        "title",
+        "caption"
+      ]
+    },
+    {
+      "id": "amiri-regular",
+      "category": "serif",
+      "languages": [
+        "ar",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption"
+      ],
+      "tags": [
+        "Arabic",
+        "naskh",
+        "book",
+        "literary"
+      ],
+      "summary": "An Arabic Naskh face for running text and literary headlines.",
+      "pairWith": [
+        "amiri-bold",
+        "noto-sans-arabic-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ar"
+      ],
+      "preferredRoles": [
+        "body",
+        "title"
+      ]
+    },
+    {
+      "id": "amiri-bold",
+      "category": "serif",
+      "languages": [
+        "ar",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body"
+      ],
+      "tags": [
+        "Arabic",
+        "naskh",
+        "bold"
+      ],
+      "summary": "A bold Arabic Naskh weight. Pair it with Amiri Regular to establish hierarchy.",
+      "pairWith": [
+        "amiri-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ar"
+      ],
+      "preferredRoles": [
+        "title"
+      ]
+    },
+    {
+      "id": "lalezar-regular",
+      "category": "display",
+      "languages": [
+        "ar",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "signage"
+      ],
+      "tags": [
+        "Arabic",
+        "display",
+        "eye-catching",
+        "signage"
+      ],
+      "summary": "A heavy-stroked Arabic display face for short headings and signage.",
+      "pairWith": [
+        "amiri-regular",
+        "noto-sans-arabic-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ar"
+      ],
+      "preferredRoles": [
+        "title",
+        "signage"
+      ]
+    },
+    {
+      "id": "golos-text-variable",
+      "category": "sans",
+      "languages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption",
+        "signage"
+      ],
+      "tags": [
+        "cyrillic",
+        "Russian",
+        "sans serif",
+        "modern",
+        "neutral"
+      ],
+      "summary": "A clean, contemporary Cyrillic sans serif for body text and labels.",
+      "pairWith": [
+        "pt-serif-regular"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredRoles": [
+        "body",
+        "caption",
+        "signage"
+      ]
+    },
+    {
+      "id": "pt-serif-regular",
+      "category": "serif",
+      "languages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "body",
+        "caption"
+      ],
+      "tags": [
+        "cyrillic",
+        "Russian",
+        "serif",
+        "editorial typography",
+        "editorial",
+        "book"
+      ],
+      "summary": "A Cyrillic serif for editorial typography and body text.",
+      "pairWith": [
+        "pt-serif-bold",
+        "golos-text-variable"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredRoles": [
+        "body",
+        "title"
+      ]
+    },
+    {
+      "id": "pt-serif-bold",
+      "category": "serif",
+      "languages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "roles": [
+        "title",
+        "signage"
+      ],
+      "tags": [
+        "cyrillic",
+        "Russian",
+        "serif",
+        "bold",
+        "editorial"
+      ],
+      "summary": "A heavier Cyrillic serif weight for editorial headlines.",
+      "pairWith": [
+        "pt-serif-regular",
+        "golos-text-variable"
+      ],
+      "common": true,
+      "preferredLanguages": [
+        "ru",
+        "en",
+        "es",
+        "fr"
+      ],
+      "preferredRoles": [
+        "title"
+      ]
+    }
+  ]
+}

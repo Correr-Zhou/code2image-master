@@ -1,0 +1,3 @@
+Draw an original pixel-art scene of a maintenance tram passing quietly through a snowbound switching yard before dawn. Let warm cabin pixels cross a cold field of tracks, wires and piled snow, with their placement carrying the feeling of a place just waking. Give the important silhouettes expressive pixel clusters and a controlled palette. Preserve the logical pixel grid through integer nearest-neighbor enlargement. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

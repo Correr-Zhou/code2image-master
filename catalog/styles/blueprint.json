@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "blueprint",
+  "name": "Engineering blueprint",
+  "aliases": [
+    "Engineering blueprint",
+    "Engineering drawing",
+    "Orthographic engineering drawing"
+  ],
+  "summary": "Use aligned orthographic views, line types, and extension lines to show the shape of a single object and how it fits.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "orthogonal projection",
+      "dimension chains",
+      "line types",
+      "orthographic projection"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/blueprint/STYLE.md",
+    "techniques": "../styles/blueprint/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "freecad",
+          "role": "primary",
+          "purpose": "Use a parametric solid to generate front, side, and top TechDraw projections at the same scale. Assign line types to outer contours, hidden edges, and centerlines. Deliver the FCStd file, build script, and dimensioned vector drawing."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "In the target FreeCAD version, change one hole spacing and rebuild. Check the projection alignment across views, the dimension units, and the endpoints of the extension lines."
+      ]
+    },
+    {
+      "id": "the-lamp-that-folds-flat",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw parametric orthographic geometry, the axonometric assembly, line types and clearance dimensions."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable SVG and bundled fonts to the verified canvas."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-lamp-that-folds-flat/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-lamp-that-folds-flat/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

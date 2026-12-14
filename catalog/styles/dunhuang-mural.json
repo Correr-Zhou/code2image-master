@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "dunhuang-mural",
+  "name": "Dunhuang mural painting",
+  "aliases": [
+    "Dunhuang mural painting",
+    "Mogao murals",
+    "Murals of the Mogao Caves"
+  ],
+  "summary": "Use a documented cave wall and period to compose the scenes. For a surviving-wall interpretation, build muted mineral color, altered pigment, abrasion and exposed plaster as distinct conditions.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "wall divisions",
+      "narrative segmentation",
+      "outlining and color application",
+      "wall scale",
+      "localized mineral-pigment loss"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/dunhuang-mural/STYLE.md",
+    "techniques": "../styles/dunhuang-mural/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Choose a cave and a wall whose purpose is documented in your sources. Divide the wall into panels along architectural boundaries and group the successive scenes, figure outlines, and large areas of color. Deliver an SVG with the wall orientation, section IDs, and a record of the references."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the sequence of scenes and the architectural boundaries against sources for the same cave. Then check the narrative action and the relationship between line and color at both whole-wall and detail scales.",
+        "Check that pigment, altered paint and visible support remain distinguishable."
+      ]
+    },
+    {
+      "id": "before-the-deer-crosses",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the deer, rock groups, banks and water as editable paths."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the SVG at the publication size."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Calculate localized abrasion, residual pigment and ground variation."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Resample condition maps, draw fine fissures and write the finished PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/before-the-deer-crosses/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/before-the-deer-crosses/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

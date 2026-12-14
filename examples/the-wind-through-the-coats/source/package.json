@@ -1,0 +1,14 @@
+{
+  "name": "wind-through-the-jacket",
+  "private": true,
+  "description": "《风从衣服里经过》原创、确定性马克笔矢量插画",
+  "scripts": {
+    "render": "node draw.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

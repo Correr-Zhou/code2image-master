@@ -1,0 +1,3 @@
+Create a standalone wood-marquetry picture titled “The House Above the Ravine.” A small house stands above a steep valley and its steps disappear into a fold of the terrain. Let the directional grain and natural values of inlaid flush-cut veneers distinguish house, stairs, valley and distant ridge. The inlaid picture fills the frame as a continuous landscape, outside any box, backing board or mockup. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

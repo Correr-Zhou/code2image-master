@@ -1,0 +1,2 @@
+Draw a graphite sketch titled “Borrowed Hands.” After closing time at a natural history museum, a conservator stands on a step stool, supporting a freshly detached whale bone with both hands. The conservator is about to pass it to a colleague below, whose hands are open to receive it. The enormous whale skeleton still hangs in the gallery. Convey the weight and care of that instant as the pair hold something far older than either of them.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

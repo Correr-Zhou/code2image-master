@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "p5js",
+  "name": "p5.js",
+  "aliases": [
+    "p5js",
+    "p5",
+    "creative coding in JS"
+  ],
+  "kind": "library",
+  "summary": "Uses setup and draw in a browser sketch to build procedural patterns and select a still frame.",
+  "tags": [
+    "creative coding",
+    "canvas",
+    "animation",
+    "creative programming",
+    "frame selection",
+    "generated patterns",
+    "noise flow field",
+    "generative pattern",
+    "still frame"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript source",
+    "parameters"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "source",
+    "parameters"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "The environment’s p5 2.4.0 self-check covers creating a canvas, drawing a rectangle and reading back pixels.",
+    "To export a still frame, choose the drawing step and retain the original sketch and parameters."
+  ],
+  "sources": [
+    "https://p5js.org/tutorials/get-started/"
+  ],
+  "reference": "references/p5js.md",
+  "evidence": [
+    {
+      "path": "../scripts/conda/probe.mjs",
+      "scope": "Environment self-check code that draws a rectangle on a 64 × 48 canvas and checks a pixel with p.get."
+    }
+  ]
+}

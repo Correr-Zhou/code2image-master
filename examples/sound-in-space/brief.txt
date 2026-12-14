@@ -1,0 +1,3 @@
+Design a flat Bauhaus exhibition poster about sound in rooms. Make a simple relationship of shape, scale, rhythm and type communicate how a single sound travels and is heard again. The whole layout should work as a legible announcement at a glance. Include exactly “SOUND IN SPACE”, “AN EXHIBITION ON ACOUSTICS” and “06–20 MARCH” with line breaks of your choice.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

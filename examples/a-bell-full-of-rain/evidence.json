@@ -1,0 +1,67 @@
+{
+  "styleId": "oil-impasto",
+  "artwork": "showcase.jpg",
+  "sha256": "10780181b0e5f72011b9f972dfcdded58e95416e7cba257f84133f05e2f0014b",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Build the direction, coverage and paint load of the oil strokes."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Composite the authored shapes and output the painting."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "paint.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "7a3ac973a05c86d545f36224715d8ca6ad7cbbac0b13751ab160b6d2d517da11"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "ae6805d72abe7d311f3fb297f56b69fbd5f8e4cb4dd0c3e7bcbeb3e690ac507a"
+    },
+    {
+      "path": "source/oil.py",
+      "sha256": "27f32656c9a76945d3d150d1ddaae3397a429779b6c1c32c0637de9b728c8a6e"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "d572e6fe86639df5564f7c42941df2df02ac2186211fd110e0ea99f4e3c53201"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "f73a73e80d6fe26b7ffb7409f6308f053a4c2b0668861517ef6dafc8a8eab146"
+    },
+    {
+      "path": "source/pigment.py",
+      "sha256": "2fab30113b758a0e5082fe4233bcecd9f9f229dbd42a9ee69cbaf2d7db914b27"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "ba97a66052658e6c06139d1eaf0b14ed7e809595be538dff59f411b79a552800"
+    }
+  ]
+}

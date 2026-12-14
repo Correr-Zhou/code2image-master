@@ -1,0 +1,9 @@
+{
+  "title": "The Sail Comes Down",
+  "camera": {"az": -25, "el": 10, "s": 129, "ox": 675, "oy": 609},
+  "windPressure": 1,
+  "waterChop": 1,
+  "cutSeed": 81597,
+  "ink": "#131410",
+  "paper": "#f5edd9"
+}

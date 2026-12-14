@@ -1,0 +1,98 @@
+{
+  "styleId": "tibetan-thangka",
+  "artwork": "showcase.jpg",
+  "sha256": "d53f985da2c82a57c256f1fe7576b8633fb42cb924c8572ed45043e7feaa87c0",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original central figure, lotus supports, ornament and painted-cloth landscape."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Render the editable linework and pigment fields."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c86f803eb7e156b6fe771efd08e375850169de4abf57b04a348428d4447390ba"
+    },
+    {
+      "path": "source/construction.py",
+      "sha256": "f2c01432ff7a05a4a01dfe8beb95a38e8aba5453bc87fe9df380a87f8d023eae"
+    },
+    {
+      "path": "source/figure.py",
+      "sha256": "b9f882f19a6b21bb2f1edd43070e11d922359a13b6f7f3388a06fd84c2b822f6"
+    },
+    {
+      "path": "source/garden.py",
+      "sha256": "cce7353504db5dee93e32668c2d241fafe4385ecb93417cac97442852e4c9883"
+    },
+    {
+      "path": "source/landscape.py",
+      "sha256": "21d1aca23e16278a43033a4671235f57bc213a06033a9314fae2f321c17df185"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "81a373104f72ebd25c1e8bec763c07dbb86d7054d1f1079d9a2d36d739e373f2"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "3429a9145e01549dd106df534a51b07f0cbecc319feba2b416bad9ac8c1f5ff5"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "03a5c66866b223b9bb1d1ac51ca023f4a10fa378774a2a76d0a922e41ae6e71e"
+    },
+    {
+      "path": "source/pen.py",
+      "sha256": "444339fcd746568ddefe4f7b29980ded6512aef4fee356d7b2e41cdaf9ff9a12"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "432b8029a2096325a628e0e5f157a148701cb2661ae6d74bd9aba261aecf6027"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "972dcd7a5812f922040e589202aac7e3827952351e1985f8c36f8fae632c3ef6"
+    },
+    {
+      "path": "source/treasury.py",
+      "sha256": "b96eec64db5902f03ece8898c96fcc1dfe9d4b99ed99fc65d6fe4c9cda1ca061"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B render.py rendered.png"
+    ],
+    "files": [
+      {
+        "path": "painting.svg",
+        "sha256": "ccd7da8f9ee077ae254e64d61189ef13a48c4d84dbda42b9dbec9aaa3fa6439e"
+      }
+    ]
+  }
+}

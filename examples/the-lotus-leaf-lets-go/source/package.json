@@ -1,0 +1,9 @@
+{
+  "name": "the-lotus-leaf-lets-go",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original procedural gongbi painting",
+  "type": "commonjs",
+  "engines": { "node": "22.22.3" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

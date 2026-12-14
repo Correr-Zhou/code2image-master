@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "etching",
+  "name": "Etching",
+  "aliases": [
+    "Etching",
+    "Copperplate etching",
+    "Line etching"
+  ],
+  "summary": "Grooves bitten to different depths in the plate hold ink and print as dark lines. Relatively uniform line widths and groups of lines running in different directions build a scale of grays.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "intaglio",
+      "bitten lines",
+      "plate tone"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/etching/STYLE.md",
+    "techniques": "../styles/etching/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Model the grooves from different biting stages as separate path groups. Organize ink values with single lines following the form, crosshatching, and deeper lines at overlaps. Save the grouped SVG and the line spacing and width parameters for each group."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At the intended print size, check the slivers of white paper at the densest crossings and the distinction between lightly and deeply bitten lines. The effects of biting and ink transfer from a physical plate still need to be checked with a proof."
+      ]
+    },
+    {
+      "id": "the-winter-conservatory",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build the line etching and local hatching as editable paths."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the etched linework."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Apply the ink impression and paper finish."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-winter-conservatory/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-winter-conservatory/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

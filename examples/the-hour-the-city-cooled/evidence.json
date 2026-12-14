@@ -1,0 +1,91 @@
+{
+  "styleId": "data-story",
+  "artwork": "showcase.jpg",
+  "sha256": "fd7265f175e693d1f3f624e2710ec72c69a1a1e1bd371fe3ba8dafdc51fbb723",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Plot the documented samples and exact labels on aligned axes and the original native layout."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/DATA.md",
+      "sha256": "ba4f9b473a26fa7a0b91ab72eb2b27be73fc92c4fd653242423678f8259ad1e2"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "3073806da80e5b339e558583ef81cf3b34602a9061955d06c76bb4dad1aba5ff"
+    },
+    {
+      "path": "source/evening.csv",
+      "sha256": "88d07aa0de828a5d07bf7444a683de324588057a0e6379cb3b5e34d5671ba045"
+    },
+    {
+      "path": "source/font_assets.py",
+      "sha256": "43405a0f02b06fbc7bbafd7f44f18ec52251f728d88cd3febe2d9951e8126470"
+    },
+    {
+      "path": "source/fonts/LICENSE.txt",
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "source/fonts/README.md",
+      "sha256": "ec705109f04dd7b0729f563335ed4b3f5ed99ae74e75ab202343e7d7d2d9e750"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "45f9d5ae356592394eddd3b1bc9b400205e9efbbbdde388925458488b98f0e3a"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "f74f16a4fd48b4f9fb4a01e5af4d1d1bbea85fd29d3c8780f040b8cb3b059c20"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "65eeaf46c99ca7d330f96a0e4ffd9b81785b3a45f1cffde4a933dad8465b856c"
+    }
+  ],
+  "sharedFonts": [
+    {
+      "path": "source/fonts/LiberationMono-Regular.ttf",
+      "asset": "runtime/workbench-fonts/liberation-mono-regular/font.ttf",
+      "sha256": "395fa5ab8d40c8eba390ced528744ea75a7f69aabf3e68b6f925ca0e39a27370"
+    },
+    {
+      "path": "source/fonts/LiberationSans-Bold.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Bold.ttf",
+      "sha256": "3973aa5054fb467dd5627245d3dc82e37bf16fe075756156a570455871351582"
+    },
+    {
+      "path": "source/fonts/LiberationSans-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Regular.ttf",
+      "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144"
+    },
+    {
+      "path": "source/fonts/LiberationSerif-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-Regular.ttf",
+      "sha256": "705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Design a flat typographic poster for a listening piece titled “Breath Between Bells.” Make the first strike, the held silence and the second strike legible entirely through the scale, spacing, counters or placement of the actual letterforms. Preserve a readable phrase and give the silent interval weight. Use only the words “BREATH BETWEEN BELLS”, each once, with line breaks of your choice.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

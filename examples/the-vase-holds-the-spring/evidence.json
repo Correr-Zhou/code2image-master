@@ -1,0 +1,86 @@
+{
+  "styleId": "korean-minhwa",
+  "artwork": "showcase.jpg",
+  "sha256": "13f314f4ebe8eaacfeba9021bce02d3edd2f2c01310cb1fc554a6386bcb97fae",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the peony foliage and petal contours, paired birds, vase, rock and six folded screen panels as grouped editable vector geometry."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native SVG painting."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Apply an independently modeled silk weave and localized pigment fading and export the final PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "201595179b1836e3c026fc029c17ed0b76fa0ba83b8dc8f3b57845bcdc66cfe5"
+    },
+    {
+      "path": "source/finish.py",
+      "sha256": "e7e40f9d0250b8c5e55404339b36df5e2c85b96cad42555484e469f222106af5"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "d7411b15a3c3f276817f1e53ea97b05cc18a402c41ccd3a5e6d6e6b899313d78"
+    },
+    {
+      "path": "source/painting.py",
+      "sha256": "81eca17412db7fbd024cb52f86fb02851d17457133bac998a6d2f8c4b44a8220"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "66bfdf9c009853ffea5fa3738cdb022b610551dc4c8c4b0451bf856472edcbb7"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "79fea1933f6c82e4a64607a2ed1bebd4a8e3abbd420975a408aa0f55b1db1406"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "3b62e699e682068a4d0130111a47d3f2a03477fbb36fdf4920a1a489816a4387"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python render.py vector.png --rebuild-svg"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "0947b8102353ec3d97fccf6e7be2df3776c0319c7307b542b2ef22ff29c727f5"
+      }
+    ]
+  }
+}

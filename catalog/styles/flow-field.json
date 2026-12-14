@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "flow-field",
+  "name": "Generative flow-field art",
+  "aliases": [
+    "Flow-field art",
+    "Flow field art",
+    "Streamline art",
+    "Generative streamline graphics"
+  ],
+  "summary": "Integrate a single continuous direction field to produce bundles of curves. Use turns, convergence, divergence, and open space to organize the composition.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "vector field",
+      "streamline integration",
+      "seed spacing",
+      "streamlines"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/flow-field/STYLE.md",
+    "techniques": "../styles/flow-field/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "canvas2d",
+          "role": "primary",
+          "purpose": "Starting from a set of seeds, step through a continuous direction field with the midpoint method. Stop at a boundary or an existing bundle of lines. Draw with Canvas and export a PNG. Also deliver the vector field function, initial seeds, and line spacing parameters."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "With the same seeds, halve the step size and check whether the swirls and the passages between line bundles remain stable. Check the narrowest open space at the target size."
+      ]
+    },
+    {
+      "id": "where-the-currents-almost-meet",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Encode sampled streamlines, layers and open-space composition in editable native vector geometry."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the exact procedural vector artwork at release resolution."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/where-the-currents-almost-meet/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/where-the-currents-almost-meet/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,15 @@
+{
+  "width_px": 2560,
+  "camera": {
+    "frame_size": [1280, 720],
+    "principal_point": [678, 338],
+    "focal": 1550
+  },
+  "seed": 281017,
+  "paper_rgb": [245, 234, 211],
+  "charcoal_rgb": [21, 20, 20],
+  "tooth": 1.0,
+  "curtain_gap_cm": 22.0,
+  "afterlight": 1.0,
+  "working_light_xyz": [118.0, -153.0, 258.0]
+}

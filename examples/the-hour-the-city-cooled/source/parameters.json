@@ -1,0 +1,13 @@
+{
+  "size": [2560, 1440],
+  "threshold_C": 30.0,
+  "temperature_range_C": [26, 35],
+  "tick_step_C": 2,
+  "headline": "After sunset, the square stayed hot",
+  "deck": "Air temperatures at a riverside promenade and an inland square on a fictional heatwave evening.",
+  "palette": {
+    "paper": "#14202C", "type": "#F5EFDF", "secondary": "#B4C0C9",
+    "riverside": "#84DCCE", "inland": "#F7AB76", "grid": "#394855",
+    "band": "#22343E", "guide": "#819298", "threshold": "#94A4A4"
+  }
+}

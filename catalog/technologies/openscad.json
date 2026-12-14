@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "openscad",
+  "name": "OpenSCAD",
+  "aliases": [
+    "Open SCAD"
+  ],
+  "kind": "application",
+  "summary": "Use parameters, modules and Boolean operations to construct solids with explicit dimensions, then export the geometry for the section or projection you need.",
+  "tags": [
+    "parametric solid geometry",
+    "parametric solid modeling",
+    "Boolean difference",
+    "section plane",
+    "part projection",
+    "parametric solids"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "SCAD source",
+    "dimensional parameters and section position"
+  ],
+  "outputs": [
+    "meshes in STL and other formats",
+    "2D outlines in SVG/DXF (2D geometry)"
+  ],
+  "editable": [
+    "modules",
+    "dimensions and transformations",
+    "Boolean construction history"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The corresponding OpenSCAD version must be installed. Surface tessellation and Boolean tolerances affect the final geometry."
+  ],
+  "sources": [
+    "https://openscad.org/",
+    "https://openscad.org/documentation.html"
+  ],
+  "reference": "references/openscad.md",
+  "evidence": []
+}

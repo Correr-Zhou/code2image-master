@@ -1,0 +1,81 @@
+{
+  "styleId": "wordless-sequential-art",
+  "artwork": "showcase.jpg",
+  "sha256": "3552e8e7c785b9ff4c023968d75bea68c835899c5301b72085d956928a651bd2",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the consistent café set, original character gestures and chair contacts, and the panel-to-panel light relationships."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "1ee4a52aa39f4c5145df79c55f06815e272bb20c82bd16775fd8f7fb9f555499"
+    },
+    {
+      "path": "source/cafe.py",
+      "sha256": "7a07d9adb4ab6979aa98c36e127927b7f77248f20a224e490775791a1f06e251"
+    },
+    {
+      "path": "source/compose.py",
+      "sha256": "e6326be11ef0f63b3e60cd852a87eeb0a00f2baf0d14a4e5353045a64e059d9f"
+    },
+    {
+      "path": "source/drawing.py",
+      "sha256": "90518a576fe84905d34b3bb230527a2a63ce700487d5db2de4748bc6f69cdf6d"
+    },
+    {
+      "path": "source/figures.py",
+      "sha256": "61fae6dde55a0ad3200adeec6f119b62d61b49b70ac3c08149d9559633bffda4"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "4004f7bde1fb08da1bc5583f193f2bc0944195ea122eb17b163fcb65b07ddea5"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "c7cce1d78897377027eda07f6123259a1c4b597cfb16f186cb00787fa36bf701"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "1f277505ac132a05ec0ceadce70446a2a9d83070edce7b9ce61d69cd5b57fa1b"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs final.png"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "4de64d20293952c3decca39fc4ac7767ce1014814de1da9e074ce08d41fb6a25"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "A Garden on Three Levels",
+  "width": 2560,
+  "seed": 723,
+  "camera": [
+    1,
+    1,
+    1
+  ],
+  "sun": [
+    -0.78,
+    0.5,
+    1.68
+  ],
+  "heights": {
+    "upper": 3.45,
+    "court": 1.95,
+    "kitchen": 0.45,
+    "base": -1.08
+  },
+  "fit_width": 0.9,
+  "fit_height": 0.89,
+  "supersample": 1.5,
+  "ink": 0.24,
+  "paper": "f9f3e3",
+  "colors": {
+    "stucco": "e6b291",
+    "sandstone": "f4dcb3",
+    "coping": "fae8c6",
+    "glaze": "366b87",
+    "water": "70c8bf"
+  }
+}

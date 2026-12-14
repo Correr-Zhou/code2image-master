@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "pixijs",
+  "name": "PixiJS",
+  "aliases": [
+    "sprite rendering"
+  ],
+  "kind": "library",
+  "summary": "Use Container, Sprite and texture atlases to organize large numbers of 2D sprites. You can extract a canvas snapshot at a specified frame.",
+  "tags": [
+    "2D GPU scenes",
+    "sprite atlas",
+    "texture atlas",
+    "GPU sprites",
+    "sprite sheets",
+    "2D sprites",
+    "texture reuse",
+    "scene containers"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "PixiJS application source",
+    "images, texture atlases and frame names",
+    "container tree, camera-like transforms and animation parameters"
+  ],
+  "outputs": [
+    "GPU-rendered canvas",
+    "HTMLCanvasElement or PNG (using the renderer’s extraction feature)"
+  ],
+  "editable": [
+    "scene construction code, container hierarchy and transforms",
+    "textures, atlas metadata and animation state"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "In v8, Application initialization is asynchronous. Texture readiness, the rendering backend and the extraction extension depend on the runtime environment."
+  ],
+  "sources": [
+    "https://pixijs.com/",
+    "https://pixijs.com/8.x/guides/components/application",
+    "https://pixijs.com/8.x/guides/components/scene-objects/sprite",
+    "https://pixijs.download/release/docs/rendering.ExtractSystem.html"
+  ],
+  "reference": "references/pixijs.md",
+  "evidence": []
+}

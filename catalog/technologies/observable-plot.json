@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "observable-plot",
+  "name": "Observable Plot",
+  "aliases": [
+    "Observable charts"
+  ],
+  "kind": "library",
+  "summary": "Use composable marks and facets to make explanatory data graphics and directly control the order in which readers see points, lines, intervals and text.",
+  "tags": [
+    "data plotting",
+    "data annotation",
+    "faceted plots",
+    "binning",
+    "narrative charts",
+    "exploratory data graphics"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript source",
+    "array of objects",
+    "fields or channel accessors"
+  ],
+  "outputs": [
+    "SVG or an HTML figure with a legend or caption, depending on the configuration"
+  ],
+  "editable": [
+    "marks and transforms",
+    "data",
+    "channel and scale configuration"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "The host DOM, fonts and external resources affect layout. Exporting the inner SVG alone may omit the HTML legend."
+  ],
+  "sources": [
+    "https://observablehq.com/plot/",
+    "https://observablehq.com/plot/features/marks"
+  ],
+  "reference": "references/observable-plot.md",
+  "evidence": []
+}

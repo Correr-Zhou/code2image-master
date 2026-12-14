@@ -1,0 +1,20 @@
+{
+  "title": "Where the Dunes Keep the Day",
+  "seed": 28641,
+  "size": [2560, 1440],
+  "camera": {"x": 2, "z": -1.2, "eye": 1.85, "yaw": -6, "focal": 0.93, "horizon": 0.41},
+  "fox": {"x": -0.95, "z": 7.66, "metres_per_unit": 0.0074},
+  "grass_density": 1.0,
+  "pastel_pressure": 1.0,
+  "paper_tooth": 1.0,
+  "palette": {
+    "sky_high": "#809bb2",
+    "sky_low": "#ffdbaf",
+    "near_shadow": "#686780",
+    "far_shadow": "#9999af",
+    "sand_warm": "#eab082",
+    "grass_shadow": "#383e51",
+    "grass_light": "#d8b38d",
+    "fox_coat": "#bd704b"
+  }
+}

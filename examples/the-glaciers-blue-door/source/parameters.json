@@ -1,0 +1,12 @@
+{
+  "title": "The Glacier’s Blue Door",
+  "canvas": [2560, 1440],
+  "supersampling": 1.5,
+  "scene_seed": 321,
+  "camera": {"eye": [8.8, -26, 2.55], "target": [3.4, 0, 7.0], "horizontal_field_of_view": 82},
+  "sun_direction": [-0.78, -0.67, 0.94],
+  "ice_shadow": "#185f9b",
+  "ice_light": "#c6eee7",
+  "deep_vault": "#102e50",
+  "stream_shade": "#135077"
+}

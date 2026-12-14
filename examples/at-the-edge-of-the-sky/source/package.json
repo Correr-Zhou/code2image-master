@@ -1,0 +1,9 @@
+{
+  "name": "meridian-planetarium-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original drawn lettering and vector artwork for the Meridian Planetarium",
+  "scripts": { "render": "node render.cjs" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" },
+  "engines": { "node": ">=18" }
+}

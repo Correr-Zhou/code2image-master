@@ -1,0 +1,85 @@
+{
+  "title": "Where the Current Splits",
+  "seed": 29341,
+  "camera": "perch",
+  "layout": "confluence",
+  "rock": [
+    535,
+    279,
+    83,
+    64
+  ],
+  "grout": 0.92,
+  "fish": [
+    {
+      "name": "Copper trout",
+      "spine": [
+        [
+          185,
+          226
+        ],
+        [
+          268,
+          235
+        ],
+        [
+          350,
+          219
+        ],
+        [
+          415,
+          171
+        ],
+        [
+          493,
+          116
+        ],
+        [
+          579,
+          90
+        ]
+      ],
+      "half_width": 32.5,
+      "height": 25,
+      "color": "copper",
+      "tail_angle": 0.31
+    },
+    {
+      "name": "Olive trout",
+      "spine": [
+        [
+          218,
+          288
+        ],
+        [
+          285,
+          274
+        ],
+        [
+          353,
+          287
+        ],
+        [
+          420,
+          330
+        ],
+        [
+          515,
+          398
+        ],
+        [
+          602,
+          423
+        ],
+        [
+          681,
+          415
+        ]
+      ],
+      "half_width": 29,
+      "height": 17,
+      "color": "olive",
+      "tail_angle": 0.08
+    }
+  ]
+}

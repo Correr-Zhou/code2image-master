@@ -1,0 +1,15 @@
+{
+  "title": "借来的手",
+  "width": 2560,
+  "height": 1440,
+  "mount_at_neck": [598, 155],
+  "mount_scale": 1.15,
+  "handoff_at_bone": [974, 386],
+  "cabinet_front_left": [77, 585],
+  "cart_top_front": [1270, 699],
+  "seed": 60417,
+  "paper_grain": 0.82,
+  "pencil_pressure": 1.0,
+  "paper_rgb": [246, 242, 231],
+  "light_position": [280, -200, 580]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "the-last-turn-of-the-carousel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable native drawing and PNG renderer for The Last Turn of the Carousel",
+  "engines": { "node": "22.22.3" },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "pngjs": "7.0.0"
+  }
+}

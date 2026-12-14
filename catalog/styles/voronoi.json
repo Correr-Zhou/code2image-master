@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "voronoi",
+  "name": "Procedural tessellation",
+  "aliases": [
+    "Interlocking tiles",
+    "Aperiodic tiling",
+    "Penrose tiling",
+    "Voronoi tessellation",
+    "Voronoi diagram",
+    "Voronoi partition",
+    "Thiessen polygons"
+  ],
+  "summary": "Tile a plane with shared boundaries using matched profiles, substitution rules or distance-based Voronoi cells.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "edge matching",
+      "substitution tiling",
+      "lattice repeat",
+      "seed points",
+      "Voronoi cells"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/voronoi/STYLE.md",
+    "techniques": "../styles/voronoi/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "d3",
+          "role": "primary",
+          "purpose": "Generate a patch by applying edge-matched tile transforms or subdivision rules. For a nearest-seed partition, compute clipped Voronoi cells from Delaunay neighbors. Bind tile IDs to SVG faces and render each shared outline once."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Inspect shared vertices and cut edges for gaps or doubled outlines. Tile a periodic export across both seams. For an aperiodic patch, check matching rules and local adjacency."
+      ]
+    },
+    {
+      "id": "on-either-side-of-the-tide",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Rasterize canonical shared curved edges, clip the procedural inlays and export the native image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/on-either-side-of-the-tide/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/on-either-side-of-the-tide/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

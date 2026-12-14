@@ -1,0 +1,74 @@
+{
+  "styleId": "op-art",
+  "artwork": "showcase.jpg",
+  "sha256": "cd1dcf468bcfee36fb5e377b48ccc45b1fbc1de360ee542eb1129911a3081ca0",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the regular strip field and calculate the original local curvature and gaps."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "55bc053c5736957dbf038c56566aef8b4aaa5135ac89a824a78b1d04f57e9d8b"
+    },
+    {
+      "path": "source/draw.cjs",
+      "sha256": "da6efb55c5b38321af3b6362265c9a27b1e247e227af26b2298870c217e0a49b"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "40cf22a84ee35ee5b1b48df536da177ac9e9c125e2500a691af576b198ced1d5"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "a54adc0a3ad66e2d780db44d8d9c7fae6368b4dad04d1969787d0eca916ce08b"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "fe2c20c78d2b3352817f2770eba4b4d47665290449617b5c9620d9e5daf97e8e"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "89232fb8453f99502baa6463e2ad214a3589feda2b783483acbdf423a2d565d3"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node draw.cjs > still-point.svg",
+      "node render.cjs vector.png still-point.svg"
+    ],
+    "files": [
+      {
+        "path": "still-point.svg",
+        "sha256": "8f732f023b2afa1a9509323ca0154f9765af2da867df9171a43cd64016b85be7"
+      }
+    ]
+  }
+}

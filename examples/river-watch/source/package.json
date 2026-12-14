@@ -1,0 +1,10 @@
+{
+  "name": "river-watch-exercise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable vector drawing of the 18 October river exercise",
+  "main": "render.cjs",
+  "scripts": { "render": "node render.cjs" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

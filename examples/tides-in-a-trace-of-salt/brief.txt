@@ -1,0 +1,2 @@
+Draw a silverpoint study titled “Tides in a Trace of Salt.” On a workbench in a natural history conservation room, a thin, notched section of a nautilus shell rests at an angle against a rolled old drawing. A piece of dried seaweed winds out from between the shell chambers. Give the structure enough precision to reward close inspection and the still life the quiet of time passing. The shell is empty, and the drawing contains no legible writing.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

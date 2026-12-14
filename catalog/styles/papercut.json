@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "papercut",
+  "name": "Paper cutting",
+  "aliases": [
+    "Paper cutting",
+    "Papercut",
+    "Openwork paper cutting"
+  ],
+  "summary": "Use bridges to keep the subject connected within the sheet. The turns in the boundary between the cutouts and the solid paper convey the action and pattern.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "negative and positive cutting",
+      "paper bridges",
+      "positive and negative shapes",
+      "compound paths"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/papercut/STYLE.md",
+    "techniques": "../styles/papercut/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "paperjs",
+          "role": "primary",
+          "purpose": "Subtract the cutouts from the sheet with a Boolean difference and join the narrow bridges and outer frame with a union. Retain the original paths used in the Boolean operations. Deliver the Paper.js source code, an SVG with closed cutting paths, and the width of the narrowest bridge marked at finished size."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Verify that the subject connects to the frame and that the inner and outer contours are closed. A test cut is needed to determine whether the bridges will hold with the actual paper and tool at the intended cutting size."
+      ]
+    },
+    {
+      "id": "the-hares-between-the-rows",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Carry the editable connected cut path and its apertures."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the original SVG on the release canvas."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-hares-between-the-rows/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-hares-between-the-rows/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

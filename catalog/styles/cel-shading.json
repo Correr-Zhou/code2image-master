@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "cel-shading",
+  "name": "Chibi cel shading",
+  "aliases": [
+    "Chibi cel shading",
+    "Chibi toon rendering",
+    "Super-deformed cel shading",
+    "Chibi animation character"
+  ],
+  "summary": "Draw a large-headed chibi character with readable short-limb poses, clear contact and a few hard-edged cel-shadow shapes.",
+  "tags": {
+    "domain": [
+      "digital"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "chibi proportions",
+      "short-limb articulation",
+      "readable key poses",
+      "hard-edged shadow bands",
+      "contact masks"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/cel-shading/STYLE.md",
+    "techniques": "../styles/cel-shading/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build a chibi character with editable proportions, short-limb articulation, local colors and closed cel-shadow groups. Clip contact and cast shadows to their receiving forms."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the silhouette at reduced size, then verify the projected hand and foot contacts and the continuity of the joint from close up."
+      ]
+    },
+    {
+      "id": "the-dandelion-takes-off",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable paths for the ghost, its expression and grasp, the wind-bent grass and the seed clock."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterizes the native SVG into the publication PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-dandelion-takes-off/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-dandelion-takes-off/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

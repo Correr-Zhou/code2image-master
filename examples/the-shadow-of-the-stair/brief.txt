@@ -1,0 +1,3 @@
+Draw a pen-and-wash illustration titled “The Shadow of the Stair.” In a small courtyard after a brief sun shower, an outdoor stone staircase throws a single shadow down the wall and across the paving. Beneath it, a caretaker sweeps wet blossoms toward an old drain. Make the same passing shadow readable over its different receiving surfaces, and let the small motion of sweeping answer the stillness of the architecture.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

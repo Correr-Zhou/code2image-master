@@ -1,0 +1,100 @@
+{
+  "styleId": "fresco",
+  "artwork": "showcase.jpg",
+  "sha256": "e22905c3dc4de17d7e9ca8fd7eef78891cb5d2d54678be4cca45be4acb6763d3",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable contours for figures, orchard, distant settlement and basket."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Projects the shared scene, solves limb positions, and varies absorption across the plaster."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterizes the native pigment shapes."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Resamples the mineral ground and encodes the finished RGB PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "40e7db88e5ef425d1ce562cf63b7c2ca63505c476194b7359b08a9dda9eec37b"
+    },
+    {
+      "path": "source/fresco.py",
+      "sha256": "2644b9f9eb8838874e13dda613ed9b0a1db4d282fe76449a8ed376a54a25df25"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "e0f292a606313980367bb3ffc25be5b0a14108b90d9c0c511de89aade7fcb4b1"
+    },
+    {
+      "path": "source/painting.py",
+      "sha256": "32aea616695ecb3c7c426fae15a359f2b6aff3d7f9b7e222e31376c1448a69bc"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "433922a6eb8294b93c393e6093697e47b603aeffb93958cee5f4f5b15efacc96"
+    },
+    {
+      "path": "source/plaster.py",
+      "sha256": "0ae57dbdd113ecc0e88a940b6fd9fad9308ec054eac9c789e224c699d777680b"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "c199f49ecc765a6b11c24d57b24e6b485e0bd13fc934ea64f6bf31d725ee3625"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "40e48b22e71800e5dedefbcd50651f8296cb3905075b08a5cebd1b7c15085114"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "12300fbf8138b8dea9fab0d07d8b9a7f48d67b7a1721fa8e3ba112f759cb5396"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 render.py --output vector.png --svg orchard.svg"
+    ],
+    "files": [
+      {
+        "path": "orchard.svg",
+        "sha256": "900b232bf2c41eb9a3a08b644d56547740a31f32e5a9777c9d71b99cd8646637"
+      }
+    ]
+  }
+}

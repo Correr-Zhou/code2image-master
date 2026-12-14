@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "id": "gouache",
+  "name": "Gouache",
+  "aliases": [
+    "Gouache",
+    "Gouache painting"
+  ],
+  "summary": "Use opaque blocks of color and visible edges to establish simple relationships of value and color.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "opaque overpainting",
+      "matte color planes"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/gouache/STYLE.md",
+    "techniques": "../styles/gouache/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Start with large, matte, opaque areas of color. Add overlying strokes where the form turns in the light, leaving a few breaks that reveal the color underneath. Deliver a compositing script with independent controls to toggle the base color and the overlying strokes, along with the stroke parameters and a PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check volume and overlap in the whole painting. Examine one overlying stroke to see whether the color beneath shows through only in the chosen places and whether the hard and broken edges describe the turn of the form."
+      ]
+    },
+    {
+      "id": "before-the-whiteout",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Draw opaque gouache shapes, spruce boughs, shoreline and broken dry-brush passages."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Project shared terrain and mirrored crowns, calculate atmospheric attenuation and seed the pigment texture."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/before-the-whiteout/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/before-the-whiteout/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

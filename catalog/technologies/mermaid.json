@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mermaid",
+  "name": "Mermaid",
+  "aliases": [
+    "Mermaid diagrams"
+  ],
+  "kind": "library",
+  "summary": "Describe flows, sequences, or state transitions in short text definitions so the relationships in a diagram can be maintained alongside its documentation.",
+  "tags": [
+    "text diagrams",
+    "flowcharts",
+    "state diagrams",
+    "in-document diagrams",
+    "sequence diagram"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "Mermaid text",
+    "rendering configuration and fonts"
+  ],
+  "outputs": [
+    "SVG",
+    "HTML embedded by the host"
+  ],
+  "editable": [
+    "diagram definition",
+    "node identifiers, labels, and theme"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Markdown hosts differ in the Mermaid versions they bundle and the configuration they allow."
+  ],
+  "sources": [
+    "https://mermaid.js.org/",
+    "https://mermaid.js.org/config/usage.html"
+  ],
+  "reference": "references/mermaid.md",
+  "evidence": []
+}

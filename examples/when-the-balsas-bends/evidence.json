@@ -1,0 +1,66 @@
+{
+  "styleId": "amate-painting",
+  "artwork": "showcase.jpg",
+  "sha256": "a7b2459ccd4f0ea2caa509532ed364836d251dc9583040f8ddbb98f3ab590ec8",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Paint the original river, hills, terraces, boulders and plants, draw crossing bark fibers, and encode the final PNG."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Project the shared terrain, calculate curved brush contours and build correlated paper and pigment fields."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "3c13bf43e8350da18584493c7527ce5a34255bbaa8edddcac8fef928020aeea9"
+    },
+    {
+      "path": "source/land.py",
+      "sha256": "abd544203a25d77019056ea5d7322bfbeee69bf7e0233f0ec29e90f5c81ad78d"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "d710ad5b9b6867502affeb88450048030915a7f11eee09d7c7afd936fd6f38f9"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "4e85c4b297feebe1abc73fdc3b6283da4c691be1989a7926b3b860d14406e0b0"
+    },
+    {
+      "path": "source/plants.py",
+      "sha256": "6301a19735db960a542c463a9fb435d91c5f6ac65edf80c84e9280796a24c3e4"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "798a5a1c950f9b49c54dcc89f2081472420002ef47775046f4826703c36e78f2"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

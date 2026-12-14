@@ -1,0 +1,71 @@
+{
+  "styleId": "monotype",
+  "artwork": "showcase.jpg",
+  "sha256": "8a26eb4a15af92583a06eddb85bc67c2b4771ce4a075b88742695ba76079d416",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Compute shared shore relief, directional ink wiping and pressure-dependent transfer."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Create the composited impression and PNG output."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "print.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "563c8ccff10b25c51096b45cafbafa7e2cd5ff8346e86c6449acdc77be54add8"
+    },
+    {
+      "path": "source/coast.py",
+      "sha256": "de280b7ae7e46097c2e23225fb213c503168ffd0cb86534e0a6aee60c22a728a"
+    },
+    {
+      "path": "source/marks.py",
+      "sha256": "9759256f9c3f48e68c1c7e8e4853b199bd3c32418254553e1b13b7655188a757"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "05d22857fc0d433fee2cca61f838fd8b3a5676fa0001a79d68d6d1e4030eb1fd"
+    },
+    {
+      "path": "source/print.py",
+      "sha256": "44cf1b3ca0d76b1e75c5e38011dc406694c747fa5591508153b2ce4bdc8a26ed"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "fa46276c0989905a92bd3c89ffcb013d9b6d7c70645fdbbdae6df2697e5481e9"
+    },
+    {
+      "path": "source/surface.py",
+      "sha256": "a7b0f9785b1b49e3ecdcbcd36a5782c6e91ec7d58c4a29b8d91e37ef9e6d2acf"
+    }
+  ]
+}

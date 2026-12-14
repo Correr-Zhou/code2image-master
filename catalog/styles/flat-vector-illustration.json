@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "flat-vector-illustration",
+  "name": "Flat vector illustration",
+  "aliases": [
+    "Flat vector illustration",
+    "Geometric flat illustration",
+    "Flat vector artwork"
+  ],
+  "summary": "Build forms with editable closed curves and flat areas of color. Let shared boundaries, overlaps, and negative shapes convey the action directly.",
+  "tags": {
+    "domain": [
+      "digital"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "Bézier contours",
+      "Boolean operations",
+      "flat fills",
+      "path masks",
+      "shared boundaries"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/flat-vector-illustration/STYLE.md",
+    "techniques": "../styles/flat-vector-illustration/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Construct the subject with closed Bézier paths, reuse the common boundary of adjacent shapes, and extend the lower layer beneath the upper one where they overlap. Deliver an SVG that retains editable control points, stacking order, and the color palette."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "After dragging a handle at a point crucial to the action, check the seams and negative shapes. Then reduce the image to see whether the flat color shapes convey which forms are in front and which are behind."
+      ]
+    },
+    {
+      "id": "an-island-for-two",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the editable flat shapes, the leash and purposeful silhouettes, and the broken reflection planes."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/an-island-for-two/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/an-island-for-two/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

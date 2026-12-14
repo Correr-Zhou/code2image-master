@@ -1,0 +1,11 @@
+{
+  "name": "the-still-point",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Parametric Op art drawing and PNG renderer",
+  "engines": {"node": ">=22"},
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "pngjs": "7.0.0"
+  }
+}

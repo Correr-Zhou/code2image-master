@@ -1,0 +1,3 @@
+Make a clay stop-motion-style image titled “The Jar Won’t Budge.” A small raccoon puppet stands squarely on a kitchen workbench, trying to twist the lid off a jam jar almost as broad as its body. Make the two grips, counterforce, and balance legible enough that a viewer can anticipate the next frame. Let the clay carry fingerprints and compressed seams where the pose puts pressure on it. Give the room the soft, practical light of a handmade set. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

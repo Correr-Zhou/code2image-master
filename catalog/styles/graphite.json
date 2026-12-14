@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "graphite",
+  "name": "Graphite drawing",
+  "aliases": [
+    "Graphite drawing",
+    "Pencil drawing",
+    "Graphite pencil"
+  ],
+  "summary": "Build a range of grays with light hatching. Lay in tone with the side of the lead and lift out the lights while preserving the fine tracks of the graphite strokes.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "contour hatching",
+      "lifting highlights",
+      "graphite tones"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/graphite/STYLE.md",
+    "techniques": "../styles/graphite/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "p5-brush",
+          "role": "primary",
+          "purpose": "Use the 2B strokes in the standalone version of p5.brush to follow the planes as they turn in the light. Layer groups of short strokes in the core shadow. Gradually space the groups farther apart on the lit side and reserve a band for the highlight. Deliver the stroke control points, brush and seed settings, source code and PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Render the finished image in a browser set up for WebGL2. Check the tones produced by overlapping 2B hatching, the contact shadows and the reserved white of the paper. Confirm that the brush has flushed its strokes."
+      ]
+    },
+    {
+      "id": "borrowed-hands",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Raster drawing and layered graphite masks."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Seeded paper grain, tone and projection."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/borrowed-hands/evidence.json",
+          "scope": "Original graphite gallery scene, including an independently reviewed weighted handoff and layered graphite values."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/borrowed-hands/evidence.json",
+      "scope": "Original graphite gallery scene, including an independently reviewed weighted handoff and layered graphite values."
+    }
+  ],
+  "limitations": []
+}

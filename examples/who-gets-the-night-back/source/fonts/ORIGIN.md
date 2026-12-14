@@ -1,0 +1,1 @@
+Unmodified Liberation Sans Regular, Liberation Sans Bold and Liberation Serif Italic from the Liberation Fonts project. The distro package's full OFL 1.1 license and attribution are in LICENSE.txt. Font files are loaded by explicit relative path, with system font discovery disabled. Project homepage: https://github.com/liberationfonts/liberation-fonts

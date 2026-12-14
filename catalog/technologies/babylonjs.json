@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "babylonjs",
+  "name": "Babylon.js",
+  "aliases": [
+    "BabylonJS"
+  ],
+  "kind": "library",
+  "summary": "Uses a Scene, cameras and PBR materials in the browser to organize interactive 3D scenes. Supported models and animations can be exported as GLB.",
+  "tags": [
+    "web 3D scenes",
+    "PBRMaterial",
+    "ArcRotateCamera",
+    "glTF export",
+    "web 3D",
+    "orbit camera",
+    "PBR materials",
+    "model export",
+    "interactive 3D",
+    "large instance counts",
+    "thin instances",
+    "GPU instancing"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript/TypeScript scene code",
+    "geometry or external models, lights, materials and textures",
+    "camera and animation parameters"
+  ],
+  "outputs": [
+    "still frame of the rendered canvas (host screenshot)",
+    "model/gltf-binary (via the Babylon.js glTF serializer)"
+  ],
+  "editable": [
+    "scene hierarchy, cameras and behaviors in the host code",
+    "exporter-supported meshes, materials, bones and animations in the GLB"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "The glTF serializer is a separate component. Custom shaders, program behavior and some Babylon materials or extensions require a separate handoff or baking."
+  ],
+  "sources": [
+    "https://www.babylonjs.com/",
+    "https://doc.babylonjs.com/features/featuresDeepDive/Exporters/glTFExporter",
+    "https://doc.babylonjs.com/features/featuresDeepDive/materials/using/introToPBR",
+    "https://doc.babylonjs.com/features/featuresDeepDive/mesh/copies/thinInstances",
+    "https://github.com/BabylonJS/Babylon.js/blob/master/packages/dev/serializers/src/glTF/2.0/glTFSerializer.ts"
+  ],
+  "reference": "references/babylonjs.md",
+  "evidence": []
+}

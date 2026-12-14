@@ -1,0 +1,66 @@
+{
+  "styleId": "impossible-geometry",
+  "artwork": "showcase.jpg",
+  "sha256": "56bde1a4a6c66320f34b41bb6e5fc246fd11d3b8bd978957e17134aabb6bdeb0",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project the editable geometry, place stair treads at each joint and calculate visibility and shadow."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Export the supersampled original scene as a 2560 × 1440 RGB PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "391bb8fadb37130b3f41d9f17fe60312419bc5e4dddbac861e2eaf569a6fcd47"
+    },
+    {
+      "path": "source/architecture.py",
+      "sha256": "28d8db2042bdf683acf4b141e6d2c31207accf85968a14c758dbde05c650fa4e"
+    },
+    {
+      "path": "source/fittings.py",
+      "sha256": "20aafda16d86e27b3b36fd626cb6162c32682e33221ccc4bb86ce89bf3b3ad3f"
+    },
+    {
+      "path": "source/illumination.py",
+      "sha256": "adf42380c7fd6493a88c9cdcf26f0ff53afc0b7ce7a354852b45b93ff3673bc0"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "c0cd4c9b4847da49f889f1b8eaf5385a0d7c292bde40a49a1f91435e3b23780e"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "1415b6c927755c287a379d6b5dcaf1fde6c72be10cf4b358a80d9cdb778c35f1"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

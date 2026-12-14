@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "profiles": {
+    "node": {
+      "technologies": [
+        "roughjs",
+        "resvg"
+      ],
+      "runtime": "node",
+      "npm": {
+        "packageJson": "node/package.json",
+        "lockFile": "node/package-lock.json"
+      }
+    },
+    "browser": {
+      "technologies": [
+        "p5js",
+        "p5-brush",
+        "threejs",
+        "svg",
+        "html-css",
+        "canvas2d"
+      ],
+      "runtime": "browser",
+      "npm": {
+        "packageJson": "package.json",
+        "lockFile": "package-lock.json"
+      }
+    },
+    "python": {
+      "technologies": [
+        "pillow",
+        "numpy",
+        "matplotlib"
+      ],
+      "runtime": "python",
+      "python": {
+        "requirements": "requirements.txt"
+      }
+    }
+  },
+  "nodes": {}
+}

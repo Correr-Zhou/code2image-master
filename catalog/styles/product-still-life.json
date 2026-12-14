@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "product-still-life",
+  "name": "Photorealistic product still life",
+  "aliases": [
+    "Photorealistic product still life",
+    "Product photography rendering",
+    "Studio product rendering",
+    "Realistic still life"
+  ],
+  "summary": "Use modeled bevels, the materials’ response to light, bands of reflected light from diffusion panels, and contact shadows to make packaging or products read as physical objects in a studio.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "studio lighting",
+      "reflector cards",
+      "strip light",
+      "micro-bevels",
+      "material roughness"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/product-still-life/STYLE.md",
+    "techniques": "../styles/product-still-life/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Model the packaging and micro-bevels and position the label at actual scale. Control bands of highlights with movable area lights or reflector cards. Deliver the finished image and a scene that retains the materials, light and camera positions, and original label artwork."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Move a reflector card to verify the bright band along the edge, then check label legibility, contact shadows, and product proportions at delivery size."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-after-hours-radio/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

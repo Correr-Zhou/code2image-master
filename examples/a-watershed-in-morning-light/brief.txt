@@ -1,0 +1,3 @@
+Draw an atlas-quality shaded relief map of an invented alpine watershed shaped by two glaciers. Follow meltwater from competing headwater basins to their confluence and a narrow final gorge. Let a single morning light make the dividing ridge feel almost tangible. Use one coherent elevation surface for relief and drainage, with believable continuous downhill paths and a legible visual hierarchy. Identify the terrain as illustrative and retain the elevation-generation code.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

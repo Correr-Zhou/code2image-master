@@ -1,0 +1,88 @@
+{
+  "styleId": "isometric",
+  "artwork": "showcase.jpg",
+  "sha256": "54ea4f85a275fea2a6fd63fb61f99db6371a535d9c72bd15b984d2d3f0c69d08",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Build the metric isometric scene and project its equally foreshortened axes."
+    },
+    {
+      "id": "cpp",
+      "role": "support",
+      "purpose": "Resolve visible faces and calculated cast shadows."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Composite and export the final scene."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "draw.py",
+      "--output",
+      "garden.png"
+    ],
+    "cwd": "source",
+    "output": "garden.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "b70c5bf4a786d3bf79265c176a4834f9bd56f69b0b642ba499970708f1152859"
+    },
+    {
+      "path": "source/architecture.py",
+      "sha256": "4b8a68c0c025a99a5b621692ea24459ed2f9bd818bd353e63c0b35e8ee2469df"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "cea15d6fddfaad0ccc85426e1147b09f6e439ca5f9f006ca72cdc19b05f59efb"
+    },
+    {
+      "path": "source/gardeners.py",
+      "sha256": "e3371f3165ba170cd5b4e63b951f269ebbf34d246b34d8dbfdf9c532aae316a5"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "65d0b4e7b4b97b4a5f3873b73e8c202873e76a77bedc6233928f73c3c1134c79"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "d6687c3832d4473d93abc2273c4a2b1d3a60477cf377e8ea10dab62940b760e8"
+    },
+    {
+      "path": "source/planting.py",
+      "sha256": "7885e3b2e6020d93cee84dff401643db71d97585f65bd30f774aa8a59f19c1c5"
+    },
+    {
+      "path": "source/raster.cpp",
+      "sha256": "20e686a31d324bb2b5b397117937baea99853072699b466324d4236411fa32ad"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "7eabcaf54b44e438ee9b29770c51275951a9ea4418a446c576b1eff33380bb8f"
+    },
+    {
+      "path": "source/waterworks.py",
+      "sha256": "0e4a51e50e6bf8fd566849255575a736c8095aac789509dfdd3e2cd67ebb2950"
+    }
+  ]
+}

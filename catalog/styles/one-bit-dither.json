@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "one-bit-dither",
+  "name": "1-bit dithering",
+  "aliases": [
+    "One-bit dithering",
+    "1-bit dithering",
+    "Binary dithering",
+    "Two-color dithering"
+  ],
+  "summary": "On a grid with only two pixel colors, vary the proportion of dots of each color to produce apparent shades of gray.",
+  "tags": {
+    "domain": [
+      "digital"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "ordered dithering",
+      "error diffusion",
+      "binary pixels",
+      "dithering"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/one-bit-dither/STYLE.md",
+    "techniques": "../styles/one-bit-dither/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "At a fixed logical resolution, compare lightness values against a threshold matrix held at the same phase throughout. Reserve solid areas for small type and edges, and write the PNG directly in mode 1. Deliver the threshold matrix, grid dimensions, script, and image at native size."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Tally the pixel values in the finished image and check the phase across adjacent blocks of color. Preview with nearest-neighbor scaling at an integer multiple to verify the order of the gray levels and the edges."
+      ]
+    },
+    {
+      "id": "a-light-beyond-the-breakers",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Draw original graphic silhouettes, ordered pixel marks and nearest-neighbor output."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Calculate projected wave and lantern relationships and the ordered two-ink screen."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-light-beyond-the-breakers/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-light-beyond-the-breakers/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

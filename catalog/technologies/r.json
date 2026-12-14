@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "r",
+  "name": "R",
+  "aliases": [
+    "R language"
+  ],
+  "kind": "language",
+  "summary": "Use R’s statistical functions and base graphics devices to generate axes, marks and legends for lightweight, reproducible scientific plots.",
+  "tags": [
+    "statistical programming",
+    "base statistical graphics",
+    "data summarization",
+    "axis labeling",
+    "base R graphics"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "R script",
+    "numeric vectors, factors or data frames"
+  ],
+  "outputs": [
+    "PDF, SVG or PNG from the selected R graphics device"
+  ],
+  "editable": [
+    "R source",
+    "data and definitions used to calculate statistics",
+    "device parameters"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Available devices depend on the R build and platform. Listing the language alone does not establish that third-party extensions are installed."
+  ],
+  "sources": [
+    "https://www.r-project.org/",
+    "https://stat.ethz.ch/R-manual/R-devel/library/graphics/html/plot.default.html"
+  ],
+  "reference": "references/r.md",
+  "evidence": []
+}

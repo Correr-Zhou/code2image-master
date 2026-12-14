@@ -1,0 +1,324 @@
+{
+  "stem": [
+    [
+      104,
+      364,
+      1,
+      4.1
+    ],
+    [
+      150,
+      358,
+      1.9,
+      3.8
+    ],
+    [
+      193,
+      355,
+      2,
+      3.6
+    ],
+    [
+      263,
+      333,
+      1.1,
+      3.25
+    ],
+    [
+      309,
+      322,
+      1.2,
+      3.1
+    ],
+    [
+      350,
+      306,
+      1.7,
+      3.0
+    ],
+    [
+      410,
+      300,
+      3,
+      2.7
+    ],
+    [
+      464,
+      285,
+      3.1,
+      2.6
+    ],
+    [
+      510,
+      263,
+      2.4,
+      2.4
+    ],
+    [
+      566,
+      245,
+      2,
+      2.15
+    ],
+    [
+      619,
+      236,
+      1.9,
+      1.8
+    ],
+    [
+      672,
+      214,
+      2,
+      1.4
+    ],
+    [
+      729,
+      196,
+      1.3,
+      1
+    ]
+  ],
+  "leaves": [
+    {
+      "name": "castaway",
+      "anchor": [
+        234,
+        384,
+        0.21
+      ],
+      "base": [
+        209,
+        400
+      ],
+      "angle": 151,
+      "length": 82,
+      "span": 139,
+      "trans": 0.19,
+      "seed": 43,
+      "torn": true,
+      "cleft": 0.09,
+      "arch": 0.25,
+      "bow": -4
+    },
+    {
+      "name": "left fan",
+      "anchor": [
+        350,
+        306,
+        1.7
+      ],
+      "base": [
+        320,
+        262
+      ],
+      "angle": -127,
+      "length": 120,
+      "span": 143,
+      "trans": 0.36,
+      "seed": 32,
+      "bow": -9,
+      "sweep": -0.16,
+      "cleft": 0.11
+    },
+    {
+      "name": "high fan",
+      "anchor": [
+        350,
+        306,
+        1.7
+      ],
+      "base": [
+        386,
+        253
+      ],
+      "angle": -82,
+      "length": 147,
+      "span": 150,
+      "trans": 0.21,
+      "seed": 84,
+      "bow": -11,
+      "arch": 1.5,
+      "cleft": 0.18
+    },
+    {
+      "name": "hanging blade",
+      "anchor": [
+        350,
+        306,
+        1.7
+      ],
+      "base": [
+        413,
+        356
+      ],
+      "angle": 38,
+      "length": 84,
+      "span": 129,
+      "trans": 0.38,
+      "seed": 122,
+      "bow": -12,
+      "cleft": 0.06,
+      "arch": 1.7
+    },
+    {
+      "name": "rolled wing",
+      "anchor": [
+        566,
+        245,
+        2
+      ],
+      "base": [
+        549,
+        323
+      ],
+      "angle": 71,
+      "length": 126,
+      "span": 159,
+      "trans": 0.38,
+      "seed": 273,
+      "bow": 16,
+      "curl": 1.25,
+      "cleft": 0.17,
+      "fold": true,
+      "turn": 2.8,
+      "sweep": -0.17
+    },
+    {
+      "name": "small upturned fan",
+      "anchor": [
+        566,
+        245,
+        2
+      ],
+      "base": [
+        538,
+        202
+      ],
+      "angle": -124,
+      "length": 87,
+      "span": 129,
+      "trans": 0.45,
+      "seed": 174,
+      "bow": -6,
+      "arch": 3,
+      "cleft": 0.07
+    },
+    {
+      "name": "inner wing",
+      "anchor": [
+        566,
+        245,
+        2
+      ],
+      "base": [
+        619,
+        299
+      ],
+      "angle": 58,
+      "length": 96,
+      "span": 127,
+      "trans": 0.33,
+      "seed": 202,
+      "bow": -13,
+      "cleft": 0.12
+    },
+    {
+      "name": "outer low fan",
+      "anchor": [
+        729,
+        196,
+        1.3
+      ],
+      "base": [
+        779,
+        229
+      ],
+      "angle": 28,
+      "length": 94,
+      "span": 119,
+      "trans": 0.38,
+      "seed": 30,
+      "bow": 4,
+      "cleft": 0.09
+    },
+    {
+      "name": "terminal large fan",
+      "anchor": [
+        729,
+        196,
+        1.3
+      ],
+      "base": [
+        766,
+        160
+      ],
+      "angle": -51,
+      "length": 108,
+      "span": 150,
+      "trans": 0.25,
+      "seed": 85,
+      "bow": 7,
+      "cleft": 0.21
+    },
+    {
+      "name": "terminal small fan",
+      "anchor": [
+        729,
+        196,
+        1.3
+      ],
+      "base": [
+        718,
+        149
+      ],
+      "angle": -126,
+      "length": 91,
+      "span": 118,
+      "trans": 0.39,
+      "seed": 66,
+      "bow": -7,
+      "cleft": 0.06
+    }
+  ],
+  "field": [
+    23,
+    20,
+    977,
+    502
+  ],
+  "title": "The Garden in Negative",
+  "species": "Ginkgo biloba",
+  "light": [
+    0.17,
+    0.29
+  ],
+  "camera": {
+    "roll": 0,
+    "tilt": 0,
+    "scale": 1.0,
+    "pan": [
+      0,
+      0
+    ]
+  },
+  "paper": [
+    243,
+    242,
+    230
+  ],
+  "blue": [
+    12,
+    46,
+    94
+  ],
+  "seed": 72531,
+  "penumbra": 0.119,
+  "coating_strength": 0.98,
+  "vein_strength": 1.0,
+  "caption": {
+    "baseline": 541,
+    "title_size": 19.5,
+    "species_size": 12.2
+  }
+}

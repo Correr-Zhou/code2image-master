@@ -1,0 +1,11 @@
+{
+  "camera": [9, 9, 130, 3.79, 2.12],
+  "stairs": {"start": 1.62, "count":14, "run":0.305, "rise":0.173},
+  "palette": {
+    "ink":"#293839", "wall":"#f4e3c4", "dado":"#a9c5b4",
+    "door":"#739e97", "iron":"#415b5b", "oak":"#b88960",
+    "parcel":"#e64636", "parcel_top":"#f3694c", "parcel_side":"#b9332e",
+    "courier_jacket":"#e9b54f", "cardigan":"#568d8c"
+  },
+  "sun_ray": [0.56, 0.4, -1]
+}

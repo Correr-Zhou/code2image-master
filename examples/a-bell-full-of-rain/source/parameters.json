@@ -1,0 +1,15 @@
+{
+  "title": "A Bell Full of Rain",
+  "width": 2560,
+  "height": 1440,
+  "seed": 36481,
+  "camera": [[0.16, -3.62, 4.25], [-1.27, 0.52, 2.34], 0.51],
+  "bell_tilt_deg": 24,
+  "water_level_m": 1.64,
+  "profile_height_scale": 0.88,
+  "oxide_rgb": [75, 119, 101],
+  "sky_glint_rgb": [248, 233, 202],
+  "dawn_rgb": [183, 154, 140],
+  "stroke_scale": 1.0,
+  "relief": 1.0
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "freecad",
+  "name": "FreeCAD",
+  "aliases": [
+    "Free CAD"
+  ],
+  "kind": "application",
+  "summary": "Builds mechanical structures from parametric features and dimensioned solids, making it suitable for assemblies and engineering drawings in which you need to trace a part back to its original model.",
+  "tags": [
+    "parametric CAD",
+    "assembly geometry",
+    "parametric modeling",
+    "engineering projections",
+    "sectional views of parts",
+    "solid modeling"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "FreeCAD document or Python macro",
+    "dimensional constraints and part positions"
+  ],
+  "outputs": [
+    "FCStd",
+    "STEP and other geometry exchange formats",
+    "TechDraw drawing pages (depending on the workbench)"
+  ],
+  "editable": [
+    "native feature tree",
+    "sketch constraints",
+    "part Placement"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The FreeCAD Python host and the combination of workbenches depend on the installation. STEP omits the native feature tree."
+  ],
+  "sources": [
+    "https://www.freecad.org/",
+    "https://www.freecad.org/manual/"
+  ],
+  "reference": "references/freecad.md",
+  "evidence": []
+}

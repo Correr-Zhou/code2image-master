@@ -1,0 +1,22 @@
+{
+  "title": "The Rice Fields Hold the Sky",
+  "width": 2560,
+  "height": 1440,
+  "seed": 73691,
+  "camera": [0, 8.8, -16, 0, 9.5, 58],
+  "terrace_step_m": 0.59,
+  "takeoff_xz_m": [4.25, 12.3],
+  "egret_scale": 1.24,
+  "ripple_age_seconds": 0.8,
+  "mist_density": 0.83,
+  "palette": {
+    "paper": [249, 244, 230],
+    "sky_blue": [139, 177, 194],
+    "dawn": [251, 215, 164],
+    "cloud_shadow": [187, 159, 171],
+    "far_ridge": [159, 149, 170],
+    "forest": [64, 98, 100],
+    "earth": [89, 86, 70],
+    "grass": [144, 150, 94]
+  }
+}

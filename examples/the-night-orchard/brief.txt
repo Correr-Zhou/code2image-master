@@ -1,0 +1,3 @@
+Design an Art Nouveau poster for a twilight exhibition of night-blooming orchard plants. The picture and title should share a sweeping contour or opening. Let one observed blossom and the weight of its curving stem set the rhythm of the whole flat poster. Use stylized botany and a clearly readable title. Include exactly “THE NIGHT ORCHARD”, “A TWILIGHT BOTANICAL EXHIBITION” and “18–29 OCTOBER” with line breaks of your choice.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

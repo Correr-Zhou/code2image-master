@@ -1,0 +1,54 @@
+{
+  "styleId": "mosaic",
+  "artwork": "showcase.jpg",
+  "sha256": "3adf50eea7af1a23cd4e6843c079bc2fb061dbba66046d076f1e4406e2634b80",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Calculate the streamfunction, offset tessera courses, fish geometry, camera projection and seeded mineral surface."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Rasterize each cut polygon, calculate the projected receiver shadow and write the full-size mosaic."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "render.png"
+    ],
+    "output": "render.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c641b9766512c451475b3630dd2f04039b4f45dbcaef82e7beae5f51a57126be"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "3751aa6faf9bb541c06966036eb6782cfe2494251615719448642b299a173cab"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "d9689efdfe4935c71d3083bbf395dbae265fc83df23fd7a9f5ae23c9d9aef793"
+    },
+    {
+      "path": "source/settings.json",
+      "sha256": "f03d299992fad126404de576d1549667216600fbec90a9617ef7d400d4daa9c6"
+    }
+  ]
+}

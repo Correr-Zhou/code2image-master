@@ -1,0 +1,11 @@
+{
+  "name": "spring-under-the-span",
+  "private": true,
+  "description": "Native SVG pen drawing for 桥腹里的春天",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

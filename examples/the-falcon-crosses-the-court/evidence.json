@@ -1,0 +1,105 @@
+{
+  "styleId": "persian-miniature",
+  "artwork": "showcase.jpg",
+  "sha256": "be17c06d899232e2f515023815be3871da0b4c15f0a03b98fec15b255b909398",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original layered courtyard, patterned faces, flight and figures."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Render the complete editable manuscript-style image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "paint.py"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "29a126f0ffeec7a99ece7fc3a7a806a1696ef926aea5aa6e83c4201f5d815147"
+    },
+    {
+      "path": "source/court.py",
+      "sha256": "fef2f82bb24ca2a8fa5ba3a2bcc76552fd7239d53c134bb5e66d1ce0480b94f7"
+    },
+    {
+      "path": "source/drawing.py",
+      "sha256": "bd4f58d1ce3f9b9d7f1bc5b1e6037aa8e24354ff1cf4eb67add8028d73374327"
+    },
+    {
+      "path": "source/falcon.py",
+      "sha256": "94c08a6f08403b94b92a15e4690a1cdd69d1b6a889d9939c14932ded284542ac"
+    },
+    {
+      "path": "source/figures.py",
+      "sha256": "47265ac3787a846698567d1a16708df4775359d3216297af98c919fbe34cf6d5"
+    },
+    {
+      "path": "source/garden.py",
+      "sha256": "dd4baab7eb3379f9c91cc31ea32af0498c099319dea94501c3cfb4034562e32f"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "0f02dd93bc0f5e345d1d7f4fa8e87b085e159475d1e2a9636ff9867f90ef0df6"
+    },
+    {
+      "path": "source/objects.py",
+      "sha256": "86713d574b2e971fa1eba16fb3e69f57d95b4a27f320ee46a6df7d1aedb31a5c"
+    },
+    {
+      "path": "source/ornament.py",
+      "sha256": "4ba2af69dc6226e087c9b76dabc26e6cd095544862ff41d87d17d162d0696116"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "1aecb4e8e8fe64ce82dc58eaa8a825bdac289c60506d17c67a52d025dd1e57cf"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "e0da5150d72fc5ade80778c0dc4559dcc78133b018b6a3bd218ce6ff4e5e2bf9"
+    },
+    {
+      "path": "source/palace.py",
+      "sha256": "32761b1f317f1560b96e2b6d776dcd797c5d8587697c10797bcd2b2ba877ff7a"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "57876efe8dbadebbd59685d603f6e4480c84e0f69fa49dcebc43dc8608f779b1"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "b8e506cc80613dda8469f7bce4a64396273394e9a8c7bb1fd47d64a4f3d83ed5"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B paint.py final.png court.svg"
+    ],
+    "files": [
+      {
+        "path": "court.svg",
+        "sha256": "aa78c5c66abf461e6b4b7cdb60fa1ac7fd1692e93fa6038f90bd0fe17611b7c1"
+      }
+    ]
+  }
+}

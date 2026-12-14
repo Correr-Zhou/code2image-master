@@ -1,0 +1,3 @@
+Draw a soft pastel landscape titled “Where the Dunes Keep the Day.” The sun has gone down at the coast, but one inland-facing dune still holds a little of the day's warmth. A fox pauses where low dune grass gives way to open sand. Make the fox feel briefly present within a landscape whose colors and temperature are changing faster than the eye can name them. Give the soundless gaps between the grasses as much care as the fox.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

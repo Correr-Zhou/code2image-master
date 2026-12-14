@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "cutaway-diagram",
+  "name": "Cutaway diagram",
+  "aliases": [
+    "Cutaway illustration",
+    "Section diagram",
+    "Cross-sectional diagram"
+  ],
+  "summary": "Use a clearly defined cutting plane to remove the shell. Show the interior through the cut faces, cavities and structures still visible on the far side.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "cutting plane",
+      "section hatching",
+      "wall thickness",
+      "cutaway"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/cutaway-diagram/STYLE.md",
+    "techniques": "../styles/cutaway-diagram/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "freecad",
+          "role": "primary",
+          "purpose": "Save the cutting plane in the same solid model. Project the exposed far-side structures from the cut model and hatch the solid material intersected by the plane. Deliver an FCStd file containing the original part, the plane and the section-view sheet, along with a legible drawing."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Move the cutting plane and rebuild to check wall thickness and how the cavities connect. Follow the cut edge to verify that hatching covers only solid material."
+      ]
+    },
+    {
+      "id": "inside-the-last-lifeboat",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the projected cutaway, internal fittings, cut surfaces, and painted wave marks."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native SVG and bundled lettering to the final canvas."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/inside-the-last-lifeboat/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/inside-the-last-lifeboat/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

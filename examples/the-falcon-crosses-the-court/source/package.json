@@ -1,0 +1,11 @@
+{
+  "name": "the-falcon-crosses-the-court",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "22.22.3"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

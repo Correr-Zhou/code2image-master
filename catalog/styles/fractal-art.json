@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "fractal-art",
+  "name": "Fractal graphics",
+  "aliases": [
+    "Fractal art",
+    "Recursive fractal"
+  ],
+  "summary": "Use recursive transformations or iterated fields to create recognizable relationships across scales and a visual hierarchy you can control.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "hierarchy of scales",
+      "recursive replacement",
+      "pixel-based stopping criterion",
+      "self-similarity"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/fractal-art/STYLE.md",
+    "techniques": "../styles/fractal-art/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Choose geometric recursion. In a script, define the scale, rotation, and translation of child shapes for one parent shape, and stop subdivision according to the output size. Deliver the table of transformations, the stopping threshold, and an SVG with the generations numbered."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Hide the final generation, compare the outlines of parent and child shapes for resemblance, and examine the gaps they leave. Check the smallest unit at target size. This approach covers geometric recursive fractals."
+      ]
+    },
+    {
+      "id": "the-coast-at-every-scale",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Generate and project recursive coastal geometry and surface shading."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Compose and export the procedural scene at QHD resolution."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-coast-at-every-scale/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-coast-at-every-scale/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

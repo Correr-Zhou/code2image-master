@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "pillow",
+  "name": "Pillow",
+  "aliases": [
+    "PIL",
+    "Python Imaging Library",
+    "Python image processing"
+  ],
+  "kind": "library",
+  "summary": "Draws pixel clusters and authored masks, composites image layers and encodes the output PNG.",
+  "tags": [
+    "raster",
+    "mask",
+    "composite",
+    "texture",
+    "masking",
+    "pigment masking",
+    "layer compositing",
+    "pixel art",
+    "pigment mask",
+    "alpha compositing",
+    "wet-on-wet painting"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Python source",
+    "arrays",
+    "image/png"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "source",
+    "parameters"
+  ],
+  "preparation": "python",
+  "status": "verified",
+  "limitations": [
+    "Use each work’s dependencies and rerun instructions to reproduce its output.",
+    "Keep the source program, parameters and upstream geometry to edit individual masks, marks and layers."
+  ],
+  "sources": [
+    "https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html"
+  ],
+  "reference": "references/pillow.md",
+  "evidence": [
+    {
+      "path": "../examples/the-last-tram-beneath-the-snow/evidence.json",
+      "scope": "Before the First Shift. Pillow draws on a 320 × 180 grid and enlarges it eightfold with nearest-neighbor sampling."
+    },
+    {
+      "path": "../examples/a-blue-the-sea-sent/evidence.json",
+      "scope": "A Blue the Sea Sent. Pillow draws colored pencil marks and masks and layers the raster composition."
+    },
+    {
+      "path": "../examples/the-clouds-leave-a-passage/evidence.json",
+      "scope": "The Clouds Leave a Passage. Pillow draws controlled ink marks and composites the wash layers."
+    },
+    {
+      "path": "../examples/the-rice-fields-hold-the-sky/evidence.json",
+      "scope": "The Rice Fields Hold the Sky. Pillow writes the titled 2560 × 1440 PNG."
+    }
+  ]
+}

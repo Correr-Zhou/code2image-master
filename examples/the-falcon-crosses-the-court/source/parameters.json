@@ -1,0 +1,49 @@
+{
+  "title": "The Falcon Crosses the Court",
+  "canvas": [
+    2560,
+    1440
+  ],
+  "camera": [
+    -0.63,
+    0.42,
+    395,
+    0.96
+  ],
+  "anchors": {
+    "keeper": [
+      345,
+      260,
+      0
+    ],
+    "bird": [
+      636,
+      119,
+      273
+    ],
+    "witness": [
+      941,
+      7,
+      147
+    ],
+    "pool": [
+      440,
+      118,
+      996,
+      495
+    ],
+    "gallery": 840
+  },
+  "falcon_scale": 0.92,
+  "seed": 1527,
+  "palette": {
+    "sky": "#e8c786",
+    "paving": "#ead1ae",
+    "water": "#338f94",
+    "keeper": "#aa3f3d",
+    "witness": "#d79a42",
+    "gallery": "#265487",
+    "parapet": "#cf9d8a",
+    "garden": "#869777"
+  }
+}

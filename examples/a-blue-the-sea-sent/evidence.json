@@ -1,0 +1,70 @@
+{
+  "styleId": "colored-pencil",
+  "artwork": "showcase.jpg",
+  "sha256": "f75fb2fd1148225961cc73519d08f0ac37af6b614c2a5af220548000b87fac19",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Colored pencil marks, masks and raster layering."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Pigment and paper fields, projection and refraction."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/minerals.py",
+      "sha256": "94a88ab4b89b3eb5706b6ecb6693ee31d45e96294895dca0d2a96be2525e67f9"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "64ad3c59571289242eb40e5722481f8ee5615998253ef12fd73fc09ef22bf6d2"
+    },
+    {
+      "path": "source/pencil.py",
+      "sha256": "c554285bbe57410f669ea557a2076cf2d80fcccd0e3ec756ebfa0e73da7a6794"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "b769349a9a8a97592e39dae6f4c8144892d7c657b12344d974b8dd0e2270b630"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "88a1ff285d419e8d666a875ccc89e5d56496e8cc2cc5e8c723ae61158a179b7b"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "05c0bbdc9191755388855e88048cf2d00c8eca5c77067ef2fc726178fcdada61"
+    },
+    {
+      "path": "source/shorelife.py",
+      "sha256": "32a387348bcec606143341cbea9cdb22c4f7b31c372745c675d45e5292260ae7"
+    },
+    {
+      "path": "source/tidepool.py",
+      "sha256": "67d982c5f8f6374cd602843471d806a71a7bc46da2be9875b31addcc27f02bdb"
+    }
+  ]
+}

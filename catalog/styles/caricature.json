@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "caricature",
+  "name": "Satirical cartoon",
+  "aliases": [
+    "Editorial cartoon",
+    "Political cartoon",
+    "Caricature",
+    "Satirical drawing",
+    "Cartoon satire"
+  ],
+  "summary": "Concentrate expressive distortion in recognizable features and acting. Let exaggerated form and its visible consequence carry a pointed satire.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "exaggerated proportions",
+      "portrait caricature",
+      "caricature",
+      "irony through gesture",
+      "visual gag",
+      "concentrated silhouette exaggeration"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/caricature/STYLE.md",
+    "techniques": "../styles/caricature/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw adjustable contours using head-to-body proportions that make the figure recognizable. Stage the gag through gestures, props and the consequences of the action. Group the facial landmarks, both hands and the props. Keep the proportion parameters from before and after exaggeration in the SVG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Reduce the drawing to publication size to check the identifying features and where the hands meet the props. Then cover the explanatory text and see whether the action conveys the irony.",
+        "Cover the prop or words briefly: the major distortion should still express a disposition such as vanity, greed or overconfidence."
+      ]
+    },
+    {
+      "id": "public-consultation",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Native editable paths, occlusion groups and projected chamber geometry."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the vector drawing at publication dimensions."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/public-consultation/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/public-consultation/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

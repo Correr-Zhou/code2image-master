@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "pen-wash",
+  "name": "Pen and wash",
+  "aliases": [
+    "Pen and wash",
+    "Pen and watercolor",
+    "Ink and wash sketch",
+    "Line and wash"
+  ],
+  "summary": "A few pen lines at junctions establish what lies in front of what. A transparent wash crosses local contours to connect a single area of light or shadow.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "transparent washes",
+      "reserving white with breaks in the line",
+      "continuous color washes"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/pen-wash/STYLE.md",
+    "techniques": "../styles/pen-wash/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use a few pen paths to mark the junctions where forms overlap and the places where architectural planes turn. Overlay transparent washes on the line drawing within a common picture frame. Deliver a composite SVG that retains the ink-line group, a separate wash layer, and the frame coordinates."
+        },
+        {
+          "id": "p5-brush",
+          "role": "support",
+          "purpose": "Use the same coordinates as the line drawing to paint shadow shapes that extend across several objects in a light wash. Fix the brush seed, then export a transparent PNG once painting is complete and deliver it with the source code for the brushwork."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "In the target browser, check the origin and transparency of the wash layer and the point at which it finishes rendering. At gaps in the ink lines, check whether you can follow the structure through the wash."
+      ]
+    },
+    {
+      "id": "the-shadow-of-the-stair",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Build and composite directed washes and variable pen marks using OpenCV rasterization."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-shadow-of-the-stair/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-shadow-of-the-stair/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

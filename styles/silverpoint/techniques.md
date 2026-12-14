@@ -1,0 +1,7 @@
+# Arranging silverpoint lines within a limited value range
+
+Start with a fairly narrow range of values between the paper ground and the line. A fine line leaves a mark on first contact with the prepared ground, and a change in pressure has limited effect on its width. You can explore the outline with light, even strokes, then layer short marks where a darker value is really needed, such as at the wing of the nose or the line between the lips. When drawing with paths, you can keep the line width nearly constant and fade only the end of each stroke slightly.
+
+Lay down one set of hatching that follows the form. Change the angle only where the plane turns. Confine the second set to a smaller area of shadow so that each stroke can still be followed. Use fewer strokes in the lights, letting the hatching come to a natural end. On a warm ground, a little white is an option for local highlights. First check what the light ground itself contributes.
+
+If the drawing has dwindled to a pale outline, gradually close up the hatching on the shadow side. Make the stretch where the jaw overlaps the base of the neck half a value step darker than the cheek. If the result looks like heavy pencil, narrow the darkest strokes and rebuild the passage with two sets of light lines. At the intended viewing size, the eye socket and the base of the neck should read distinctly, and the lit side should still be close to the ground color.

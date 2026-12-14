@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sksl",
+  "name": "SkSL",
+  "aliases": [
+    "Skia shader"
+  ],
+  "kind": "language",
+  "summary": "Embeds runtime shaders in the Skia drawing tree, using local coordinates, child shaders and uniforms to build materials or pixel effects.",
+  "tags": [
+    "Skia shader language",
+    "SkRuntimeEffect",
+    "runtime shader",
+    "child shader",
+    "Skia shader",
+    "procedural materials",
+    "premultiplied alpha"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "SkSL function source code",
+    "Skia host, uniforms and child shaders",
+    "geometry to draw, local coordinates and output surface"
+  ],
+  "outputs": [
+    "SkShader (runtime shader instance)",
+    "drawing on the host SkSurface (the host handles encoding)"
+  ],
+  "editable": [
+    "SkSL source code, uniforms and child shader graph",
+    "geometry and color space in the Skia host"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "The effect type determines the main function signature and output color conventions for a runtime effect. The Skia host provides the coordinates, surface and encoding."
+  ],
+  "sources": [
+    "https://skia.org/docs/user/sksl/",
+    "https://api.skia.org/classSkRuntimeEffect.html"
+  ],
+  "reference": "references/sksl.md",
+  "evidence": []
+}

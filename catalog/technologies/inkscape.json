@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "inkscape",
+  "name": "Inkscape",
+  "aliases": [
+    "Ink Landscape",
+    "vector graphics application"
+  ],
+  "kind": "application",
+  "summary": "Use Inkscape to edit SVG files or export them in batches. It suits posters and diagrams that need to retain paths, text, and object IDs.",
+  "tags": [
+    "SVG document editing/export",
+    "SVG editing",
+    "export by object ID",
+    "vector layout",
+    "editable paths",
+    "SVG authoring"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "SVG document",
+    "CLI arguments or extension scripts",
+    "fonts"
+  ],
+  "outputs": [
+    "SVG",
+    "PDF or a PNG exported to the bounds of an object"
+  ],
+  "editable": [
+    "SVG paths, text, and object groups",
+    "source scripts"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The version, fonts, and filter support affect the output. Consult the local help for the command-line options that apply."
+  ],
+  "sources": [
+    "https://inkscape.org/",
+    "https://inkscape.org/doc/inkscape-man.html"
+  ],
+  "reference": "references/inkscape.md",
+  "evidence": []
+}

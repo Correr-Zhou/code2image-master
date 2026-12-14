@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "oil-pastel",
+  "name": "Oil pastel",
+  "aliases": [
+    "Oil pastel",
+    "Oil-based pastel",
+    "Oil pastels"
+  ],
+  "summary": "Layer pigment bound in oil and wax with broad sticks. Push and drag the colors together to mix them, then scratch through the top layer in selected places to reveal the color laid down first.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "heavy-pressure blending",
+      "scratching back to the ground color",
+      "thick, buttery strokes"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/oil-pastel/STYLE.md",
+    "techniques": "../styles/oil-pastel/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Keep the base color layer. In the upper layer, sample the existing colors along the path of the side of the stick and drag them into the next stretch of the stroke. Then remove the upper pigment with fine scratches. Deliver the color-drag paths, scratch mask, base color and PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Trace a single drag mark from clean color to the point where it picks up another color. Hide the upper layer to verify that the scratches actually reveal the corresponding base color."
+      ]
+    },
+    {
+      "id": "the-windfall",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Generate material fields and drive the custom C++ rasterization and pastel stroke passes."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Create drawing masks and assemble the PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-windfall/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-windfall/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

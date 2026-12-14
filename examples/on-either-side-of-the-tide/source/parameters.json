@@ -1,0 +1,9 @@
+{
+  "width": 2560,
+  "supersample": 2,
+  "seed": 29,
+  "lattice": {"scale_x": 1.04, "scale_y": 0.97, "shear": 0.29, "offset_x": -63, "offset_y": -22, "bend": 65},
+  "tide": {"bank_y": 620, "slope": -0.44, "bend": 72, "transition_width": 240},
+  "bird_colors": [[0,"a64f30"],[0.26,"984a30"],[0.47,"aa5939"],[0.61,"e8be87"],[0.76,"b4d2b9"],[1,"94c2b0"]],
+  "fish_colors": [[0,"f2dfb8"],[0.32,"efdbb6"],[0.51,"ebc78a"],[0.67,"62958c"],[0.76,"386f77"],[1,"1c5968"]]
+}

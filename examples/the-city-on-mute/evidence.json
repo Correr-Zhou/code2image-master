@@ -1,0 +1,74 @@
+{
+  "styleId": "editorial-metaphor",
+  "artwork": "showcase.jpg",
+  "sha256": "f8cd6b2012b02c1dd6d6a2dd252659f0e4fb2be3bd1d2840e3f6a643e6e92ba4",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw and retain the key, bell, load contacts, broken masonry and architectural forms as editable paths."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native vector master at publication size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "render.png"
+    ],
+    "output": "render.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "e38abeedd52ad93a3d7edf6ba104424a5e67120fd329b06769a98763917ab35b"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "d7cbc94e8a2906109dc2b2adc95097a8331abe3b2f4b351e5982ea9414c81aeb"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "a1a00cc4fd8d1f8d19c8ab03c1bb5d2ec2a38968181c6416e3c63d96542dd501"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "9816e43935fce1995c5cba41939a25b7d4ca6aa98139cebe827e89861dbf3b32"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "f263bf28af8bdf7583964bd4cde04d2206b782685bffa666b4adbe750c4daef5"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "28fe2680fdc85efd78747600fa63f08f3bbb78c8e687f242f80904cde5755580"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 draw.py",
+      "node render.cjs render.png"
+    ],
+    "files": [
+      {
+        "path": "city.svg",
+        "sha256": "763f913f66aaa06fbdcd16056a155debf0e46d034c59790136fe449dc08bf982"
+      }
+    ]
+  }
+}

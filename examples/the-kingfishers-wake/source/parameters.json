@@ -1,0 +1,11 @@
+{
+  "title": "The Kingfisher’s Wake",
+  "canvas": [2560, 1440],
+  "seed": 81219,
+  "camera": {"yaw": 4, "elev": 17, "scale": 1.25, "dx": 25, "dy": 12},
+  "linen": "#1b333f",
+  "floss_spacing": 1.02,
+  "floss_lustre": 1.0,
+  "water_spread": 1.0,
+  "water_center": [363,397]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "The Cold Ledger",
+  "organisation": "Fruit-storage cooperative",
+  "period": "Winter quarter",
+  "metric": "Operating profit",
+  "illustrative": true,
+  "currency": "GBP",
+  "unit": "thousands",
+  "budget": -80,
+  "actual": 60,
+  "drivers": [
+    {"name":"Spot fruit sales","delta":90},
+    {"name":"Contract storage","delta":55},
+    {"name":"Electricity","delta":-30},
+    {"name":"Reduced spoilage","delta":25}
+  ]
+}

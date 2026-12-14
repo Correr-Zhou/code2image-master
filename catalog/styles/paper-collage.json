@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "paper-collage",
+  "name": "Paper collage",
+  "aliases": [
+    "Paper collage",
+    "Cut-paper collage",
+    "Torn-paper collage"
+  ],
+  "summary": "Build the subject from the cut and torn contours of the pieces, the order in which they overlap, and the surfaces of the papers themselves.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "overlapping seams",
+      "torn edges",
+      "occlusion by paper shapes",
+      "colored paper selection"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/paper-collage/STYLE.md",
+    "techniques": "../styles/paper-collage/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Clip each paper swatch you made to its own mask, stack the pieces in order, and generate pale fibers along the edges of the designated tears. Deliver the paper swatches, a mask for each piece, a list giving the layer order, and the composite PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Zoom in where three pieces meet to check the T-junctions and the exposed paper textures. Zoom out to check whether the shapes of the pieces and their overlaps still convey the main action."
+      ]
+    },
+    {
+      "id": "the-lost-mitten",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Draw and composite the editable cut-paper shapes."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Compute the scene projection, paper stocks and fiber variation."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-lost-mitten/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-lost-mitten/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

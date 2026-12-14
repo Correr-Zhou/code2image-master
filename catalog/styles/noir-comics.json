@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "noir-comics",
+  "name": "Film noir comics",
+  "aliases": [
+    "Film noir comics",
+    "Noir comics",
+    "Noir detective comics",
+    "Film noir–style comics"
+  ],
+  "summary": "Stage suspense in black and white with large ink masses, identifiable light and isolated visual clues. Use neutral midtone sparingly where the spatial hierarchy requires it.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "light–dark contrast",
+      "chiaroscuro",
+      "hard cast shadows",
+      "light edges in negative space",
+      "solid black",
+      "monochrome ink and selective halftone"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/noir-comics/STYLE.md",
+    "techniques": "../styles/noir-comics/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "From the light position in the scene, draw hard shadows that turn across walls, the floor or a figure. Merge the main areas of black, leaving small, recognizable light shapes on faces, hands and clues. Deliver a composition study showing the light position and a grouped SVG that preserves the black areas and light shapes."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At the size at which a panel will be read, verify that the cast shadows come from a light whose position can be identified. Check whether faces, hands and clues are recognizable where they meet the black areas.",
+        "Keep display color neutral for a strictly black-and-white commission."
+      ]
+    },
+    {
+      "id": "someone-left-the-light-running",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable pen shapes, projected streetcar and depot surfaces, light boundaries and wet tracks."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the original grouped SVG before its one-bit PNG export."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Threshold raster coverage and encode the strictly black-and-white one-bit PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/someone-left-the-light-running/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/someone-left-the-light-running/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "p5-brush",
+  "name": "p5.brush",
+  "aliases": [
+    "p5-brush",
+    "p5brush",
+    "procedural brushes",
+    "watercolor brushes"
+  ],
+  "kind": "library",
+  "summary": "Uses standalone WebGL2 brushes to draw watercolor washes, hatching and pencil-like strokes.",
+  "tags": [
+    "brush",
+    "watercolor",
+    "WebGL2",
+    "watercolor painting",
+    "brushstrokes",
+    "transparent glazing",
+    "wet edges",
+    "watercolor brushstrokes",
+    "watercolor wash",
+    "pigment bleed",
+    "wet-on-wet painting"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript source",
+    "seed",
+    "parameters"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "source",
+    "seed",
+    "parameters"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "The standalone 3.x module uses WebGL2. Check the installed version before calling its brush API.",
+    "After drawing, call brush.render() and confirm the frame is ready before reading pixels.",
+    "Retain the source, seed and brush parameters. Pixel output may vary across GPUs or browsers."
+  ],
+  "sources": [
+    "https://github.com/acamposuribe/p5.brush"
+  ],
+  "reference": "references/p5-brush.md",
+  "evidence": []
+}

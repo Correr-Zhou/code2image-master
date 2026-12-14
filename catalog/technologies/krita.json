@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "krita",
+  "name": "Krita",
+  "aliases": [
+    "Krita"
+  ],
+  "kind": "application",
+  "summary": "Use a layered painting document to manage paint layers and their composite projection in raster artwork that needs to remain editable by hand.",
+  "tags": [
+    "raster painting/application automation",
+    "digital painting",
+    "KRA layers",
+    "painting document automation",
+    "paint layers"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "KRA project",
+    "Krita Python plug-in",
+    "canvas and color space settings"
+  ],
+  "outputs": [
+    "KRA",
+    "PNG and other flattened outputs"
+  ],
+  "editable": [
+    "layer tree and layer masks",
+    "native document and plug-in source code"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The Python API runs inside the Krita plug-in host. The painting operations available to scripts vary by version."
+  ],
+  "sources": [
+    "https://krita.org/",
+    "https://docs.krita.org/en/user_manual/python_scripting/introduction_to_python_scripting.html"
+  ],
+  "reference": "references/krita.md",
+  "evidence": []
+}

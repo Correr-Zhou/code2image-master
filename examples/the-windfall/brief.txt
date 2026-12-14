@@ -1,0 +1,3 @@
+Draw an oil pastel piece titled “The Windfall.” The side of a fruit crate has split and blood oranges are rolling down an uneven cobbled slope. One has broken open against a stone. A sheet of thin packing paper has caught under the crate and is lifting in the breeze. Give the fruit enough weight to make the motion convincing, and make the sudden color feel as surprising as the small accident.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "string-art",
+  "name": "String art",
+  "aliases": [
+    "Pin and thread art",
+    "Nail and thread art",
+    "One-thread drawing",
+    "Curve stitching",
+    "Pin-and-string art"
+  ],
+  "summary": "Build curves and tonal masses from straight spans between fixed pins, with an ordered winding that can be replayed.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "chord density",
+      "pin sequence",
+      "continuous winding",
+      "line envelope",
+      "thread art"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/string-art/STYLE.md",
+    "techniques": "../styles/string-art/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Store stable pin IDs, board coordinates and an ordered winding. Draw a straight segment between each consecutive pair with the chosen thread width and opacity. Export the vector drawing with its winding data."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Render from the saved pin sequence and verify continuity and the empty regions at delivery size. For light thread on a dark board, check the accumulated highlights."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-bridge-under-moonlight/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

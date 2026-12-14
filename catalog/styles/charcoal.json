@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "charcoal",
+  "name": "Charcoal",
+  "aliases": [
+    "Charcoal drawing",
+    "Charcoal sketch",
+    "Compressed charcoal sticks",
+    "Charcoal"
+  ],
+  "summary": "Sweep the side of the charcoal across the form to join the dark masses. Lift lights out of the charcoal dust, then press with the point to define the places where forms meet.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "charcoal dust",
+      "blocking in dark masses",
+      "lifting light planes by rubbing"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/charcoal/STYLE.md",
+    "techniques": "../styles/charcoal/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "On a single charcoal-density mask, sweep the side of the stick along the form to join the darks into a mass. Use an erasure mask to lift light planes out of the existing darks. Finish by tightening the points of contact with short strokes of the tip. Save the masks for laying down and lifting charcoal, the script and the PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Hide the final layer of pointed strokes. Check that the charcoal dust and the white of the paper still establish the main volumes, and verify that lifting affects only the existing darks."
+      ]
+    },
+    {
+      "id": "after-the-curtain",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Charcoal marks, masks, contrasts and final raster composition."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Paper grain, pigment density and projection calculations."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/after-the-curtain/evidence.json",
+          "scope": "Original charcoal theatre scene, with independent review of the hand lifting the flower, structural depth and the visual hierarchy."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/after-the-curtain/evidence.json",
+      "scope": "Original charcoal theatre scene, with independent review of the hand lifting the flower, structural depth and the visual hierarchy."
+    }
+  ],
+  "limitations": []
+}

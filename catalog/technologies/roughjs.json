@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "roughjs",
+  "name": "Rough.js",
+  "aliases": [
+    "roughjs",
+    "Rough",
+    "hand-drawn geometry",
+    "rough lines"
+  ],
+  "kind": "library",
+  "summary": "Controls sketch lines and hatching density for each shape and provides editable vector paths.",
+  "tags": [
+    "geometry",
+    "sketch",
+    "paths",
+    "hand drawing",
+    "hatching",
+    "hand-drawn geometry",
+    "parallel hatching",
+    "sketched linework",
+    "hachure fill",
+    "sketch outlines"
+  ],
+  "backends": [
+    "node",
+    "browser"
+  ],
+  "inputs": [
+    "native JavaScript",
+    "seed",
+    "parameters"
+  ],
+  "outputs": [
+    "image/svg+xml (generator paths)",
+    "image/png via rasterization"
+  ],
+  "editable": [
+    "source",
+    "paths",
+    "color",
+    "seed"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Keep per-shape options and seeds in the source. Check reproducibility for the chosen fill mode and installed version.",
+    "Export original paths separately when delivering a raster image."
+  ],
+  "sources": [
+    "https://roughjs.com/",
+    "https://github.com/rough-stuff/rough/wiki"
+  ],
+  "reference": "references/roughjs.md",
+  "evidence": []
+}

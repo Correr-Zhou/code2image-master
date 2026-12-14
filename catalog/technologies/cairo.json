@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cairo",
+  "name": "Cairo",
+  "aliases": [
+    "Cairo drawing"
+  ],
+  "kind": "library",
+  "summary": "Uses the same path, clipping and compositing commands to draw to PNG, SVG or PDF, making it suitable for fixed layouts and multiple output sizes.",
+  "tags": [
+    "2D vector/raster surface",
+    "Pycairo",
+    "vector surface",
+    "compositing",
+    "Bézier curves",
+    "vector layout",
+    "clipping",
+    "alpha compositing",
+    "PDF pages"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Cairo drawing commands (in C or through bindings such as Pycairo)",
+    "path coordinates, affine transformations and source patterns",
+    "page dimensions or pixel dimensions"
+  ],
+  "outputs": [
+    "image/png（ImageSurface）",
+    "image/svg+xml（SVGSurface）",
+    "application/pdf（PDFSurface）"
+  ],
+  "editable": [
+    "drawing script, coordinates, colors and drawing order",
+    "paths and text outlines retained by the vector surface, with structure depending on the output"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "PDF/SVG surfaces fall back to raster rendering for some operations. Availability of the required surface backends and Python bindings depends on the local build."
+  ],
+  "sources": [
+    "https://www.cairographics.org/",
+    "https://www.cairographics.org/manual/cairo-cairo-t.html",
+    "https://www.cairographics.org/manual/cairo-Image-Surfaces.html",
+    "https://pycairo.readthedocs.io/en/latest/reference/surfaces.html"
+  ],
+  "reference": "references/cairo.md",
+  "evidence": []
+}

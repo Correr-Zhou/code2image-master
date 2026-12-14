@@ -1,0 +1,7 @@
+# Calculate area coverage from the target gray value
+
+In a continuous-tone study, first establish the value groupings in a face, a cast shadow or the background. Extend a single screen across the image with a fixed origin and screen angle. For each cell, take the target ink area fraction from the corresponding region. When round dots represent light to middle tones, the radius varies with the square root of the area fraction. Where the round dots meet in the shadows, you should switch to shrinking white holes of the corresponding area, or use a screen threshold that makes the transition continuous. Run the screen across object boundaries without restarting it for individual faces or garments.
+
+The same tonal step can sometimes appear darker because of display scaling or dot gain in print. Check the grayscale strip at finished size. If necessary, first enlarge the smallest white holes that can be retained, or reduce coverage slightly in the darker midtones. For multiple colors, preview each plate separately. Consider interference between screen angles only where multiple plates actually overprint.
+
+If the dots swallow the eye sockets when the image is reduced, you should first widen the light areas along the edges in the study or use a finer screen that can still be reproduced. Then remake the grayscale strip. In the finished image, the turns from light to shadow on the face should read clearly, and a close look should reveal continuous rows of dots running in the same direction.

@@ -1,0 +1,3 @@
+Create a still image of a simulated dusk flock that parts around a solitary clock tower and rejoins beyond it. The gap should make the tower feel momentarily hollowed out of the sky. Use locally interacting particles with an obstacle, and let the still frame communicate both the shared motion and individual trajectories. Choose the moment of the split or reunion through the study. Preserve the seed and chosen simulation time. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

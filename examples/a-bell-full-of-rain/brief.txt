@@ -1,0 +1,3 @@
+Paint an oil and impasto piece titled “A Bell Full of Rain.” At dawn in a foundry yard, an old bronze bell lies mouth upward in a timber cradle, holding a shallow pool from the night's rain. The bell has a worn rim and compact areas of patina. The glint of reflected sky in the bell should feel unexpectedly light against the weight of the metal and the wet timber. Let the different materials shape how the paint is handled.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,3 @@
+Draw a moonlit stone bridge and its water reflection from one continuous light thread drawn as straight spans between fixed pins on a dark ground. Let the arch and its reflection enclose an almost complete circle of darkness, with the far bank carried by just enough thread to put the water in space. The bright curves and shadows must come from the winding itself. Include the pin coordinates and the complete ordered pin sequence so the artwork can be reconstructed from a single thread. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

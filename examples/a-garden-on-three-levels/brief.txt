@@ -1,0 +1,3 @@
+Create an original isometric illustration titled “A Garden on Three Levels.” A small communal roof garden climbs three terraces around a single cistern. Steps and a visible water path connect the levels so the viewer can trace how the people, plants and water move through the small place. Use consistent isometric construction and let the repeated beds, shifts in level, and selected open spaces give the garden a graceful rhythm. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

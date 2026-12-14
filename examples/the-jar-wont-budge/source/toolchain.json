@@ -1,0 +1,6 @@
+{
+  "python": "3.12.3",
+  "compiler": {"executable":"g++","name":"GCC","version":"13.3.0","standard":"C++17","parallel_runtime":"libgomp"},
+  "python_dependencies":{"numpy":"1.26.4","Pillow":"11.1.0"},
+  "verified_platform":"Linux x86_64 little-endian"
+}

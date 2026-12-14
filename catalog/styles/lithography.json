@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "lithography",
+  "name": "Lithography",
+  "aliases": [
+    "Lithography",
+    "Stone lithograph",
+    "Stone lithography"
+  ],
+  "summary": "A greasy lithographic crayon deposits a mottled tone on the grain of the stone. The same flat stone prints both the liquid tusche strokes and the solid areas of ink.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "planography",
+      "greasy lithographic crayon",
+      "lithographic tusche"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/lithography/STYLE.md",
+    "techniques": "../styles/lithography/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Use one consistent stone grain and vary the grainy ink marks with the crayon's path and pressure. Draw the solid areas separately in liquid tusche, then combine the two sets of marks in the ink color of the plate. Deliver the grain seed, crayon paths, liquid tusche mask and a PNG of the transfer."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Zoom in to check the grain where the crayon grazed the stone and the solid blacks where it was pressed down. Then reduce the image and confirm that the grays and solids work together to describe the subject."
+      ]
+    },
+    {
+      "id": "the-field-before-snow",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Construct lithographic drawing masks and assemble the print."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Model pressure-dependent stone grain and ink tone."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-field-before-snow/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-field-before-snow/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

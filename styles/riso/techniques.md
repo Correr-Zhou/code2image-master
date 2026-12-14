@@ -1,0 +1,7 @@
+# Get four color relationships from two inks
+
+Suppose the inks are blue and orange. On the chosen paper color, lay out bare paper, blue, orange, and blue over orange, then try two or three lighter levels of ink coverage. Use the overprint color from the trial to establish light and shade on the subject. You should be able to view the grayscale content of each separation independently. The blue plate can carry the contours and middle shadow values. The orange plate can carry the large lit areas and join the blue in the cast shadows. Give the overprinted area a shape of its own.
+
+When you need a screen texture, choose dots or grain for a particular plate and control their density with that plate’s coverage. Composite the colors according to the way each transparent spot ink prints over the paper and the other inks. To show misregistration, shift the entire plate or a region that could plausibly shift together as the paper feeds. You can keep small type and the eyes on a single plate to avoid double images.
+
+If the result looks like a color image with the same colored ghosting applied everywhere, view each plate separately. Decide again which areas will carry a single ink and which are specifically for mixing. Inspect the junctions of the two colors at delivery size. A few shapes of spot color and an overprint color with a clear purpose should define the subject, with the white of the paper still forming intact shapes of its own.

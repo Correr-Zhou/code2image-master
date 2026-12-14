@@ -1,0 +1,14 @@
+{
+  "selected_budget": 4,
+  "width": 2560,
+  "height": 1440,
+  "layout": {"split_x": 834, "body_bottom": 820, "curve_left": 136, "curve_right": 737, "curve_top": 464, "curve_bottom": 702},
+  "palette": {
+    "paper": "#e8eff0", "ink": "#132f3b", "muted": "#465d69", "rule": "#a8bac0",
+    "dark": "#193b46", "dark_rule": "#43616d", "highlight": "#2c525b",
+    "white": "#eff7f4", "keyword_dark": "#bdd0e1", "rerank_dark": "#74e0c4",
+    "keyword": "#5b728b", "rerank": "#006d66", "cause_colors": ["#36677d", "#b16b47", "#839894"]
+  },
+  "title_lines": ["Reranking finds", "evidence sooner"],
+  "fonts": {"sans": "DejaVuSans.ttf", "bold": "DejaVuSans-Bold.ttf", "serif": "DejaVuSerif.ttf"}
+}

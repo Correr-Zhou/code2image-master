@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "stock": "#F4E8CD", "cream": "#FFE9BC", "ink": "#102E3D",
+    "night": "#142D43", "deepBlue": "#193C51", "blue": "#284D63",
+    "sea": "#316071", "slate": "#497D85", "jade": "#7BA5A2",
+    "mint": "#BDCFB7", "paleMint": "#D8DCC0", "bronze": "#BE855A",
+    "gold": "#E7B77D", "orange": "#EB9769", "copper": "#BB6F54"
+  },
+  "sky": {
+    "origin": [640, 426],
+    "fanLeft": [55, 176],
+    "rimRadius": 831,
+    "outerScale": { "middleY": 44, "edgeY": 250, "divisions": 110 },
+    "planet": { "x": 795, "y": 153, "radius": 30, "tilt": -23.5 }
+  },
+  "inscriptions": {
+    "title": "AT THE EDGE OF THE SKY",
+    "institution": "THE MERIDIAN PLANETARIUM",
+    "event": "OPENING NIGHT · 21 NOVEMBER",
+    "titleTop": 531, "titleWidth": 1115, "titleHeight": 68,
+    "titleTracking": 11, "footerTracking": 25
+  }
+}

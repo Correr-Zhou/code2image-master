@@ -1,0 +1,113 @@
+{
+  "styleId": "riso",
+  "artwork": "showcase.jpg",
+  "sha256": "d9a1c728a95d1483f092daf1a57c494c8e8470092507489c39f9579f6628f0bd",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Keep the two spot-color separations and title paths editable."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the independent ink-density plates."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "print.mjs",
+      "night-garden.png"
+    ],
+    "cwd": "source",
+    "output": "night-garden.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "ef685f5abcef629b38e2369b1b5519a49d388fc9db6d10cd6449c4b93a6026a4"
+    },
+    {
+      "path": "source/botany.mjs",
+      "sha256": "6bfe5efc56e206f97f23a42839e168d28aa8e0bb8ae742e1f17e7bf98b465702"
+    },
+    {
+      "path": "source/compose.mjs",
+      "sha256": "c4160e4211af266054456859f5365511f148b58a9805e387e7734f0849f10dcf"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "86ed141b529964c1750a4ad8e0c97476a5c6c360d5df4cdf8b588a472894dfb2"
+    },
+    {
+      "path": "source/font-origin.json",
+      "sha256": "c5e9445f3790873f9d98ef36d23ed9e3009236e3efd2c7df6fcd8f8ffd0d98e3"
+    },
+    {
+      "path": "source/lettering.mjs",
+      "sha256": "6c1ca39b58cdbf096e4a238fef64776ce2b1b275075dc00044cb1ec72c246d27"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "1386ab4eae1e7eafbf402238c09aae71db8ebc3903809caf350b8f0707211183"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "098e841920a23705f006ed035226bf2a98fa1e72284144eb210ca3dd8cccddc9"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "bc42ade6573a2377c1b9def21ecdff4e683b7e0aa03ff93ea33cfedafb434382"
+    },
+    {
+      "path": "source/print.mjs",
+      "sha256": "f201b31ebde188df585764e0ac3e3ab8d9a4f895fe0e17994a6a1d7b0f2a29db"
+    },
+    {
+      "path": "source/shapes.mjs",
+      "sha256": "371b6582a471989e21856ea91367843c405803784e7d38e6a51cd44a4c5368f9"
+    },
+    {
+      "path": "source/visitors.mjs",
+      "sha256": "0b2f39a87e573ad7fd38a6c99647aebd51af9fba350e43d09de0740678844193"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node compose.mjs",
+      "node print.mjs night-garden.png"
+    ],
+    "files": [
+      {
+        "path": "garden.svg",
+        "sha256": "c242c023dcf933801a42f165a2a28fcff6c9800f5870fcc0d4e346e9cf787b39"
+      },
+      {
+        "path": "visitors.svg",
+        "sha256": "1fb4e51cd24adf34aee36be513457178cc8d7c63f5378fd512468dd11e1eb3df"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+  ]
+}

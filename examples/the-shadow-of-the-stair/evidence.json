@@ -1,0 +1,69 @@
+{
+  "styleId": "pen-wash",
+  "artwork": "showcase.jpg",
+  "sha256": "4748b1a9b91afab7fd17b165b1bc598e36b22439efebd2ffb8c5203af1339074",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Build and composite directed washes and variable pen marks using OpenCV rasterization."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "9a5dddc9fa0aef6fefae8328043c74fb031711a6373d227ca5935e3e69329c31"
+    },
+    {
+      "path": "source/caretaker.py",
+      "sha256": "c450ea72bf4371c9f032cc2ee9ab87fa759b6859b6ac0f73a36ac9a9fef75232"
+    },
+    {
+      "path": "source/courtyard.py",
+      "sha256": "d9cd0d81d190131051a059e984ba541e352618d6ea3948f932d99db5dceb7050"
+    },
+    {
+      "path": "source/garden.py",
+      "sha256": "72643a6c6881fe2a1fb6b01f3d13e90b0f758d408a24cd9833aef3b1510557b6"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "3d51f61a2e6e7865768e6c8a9d61636fa6204133432b7982d1a473ae5cb1fd59"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "1abbfc47305f2fccda7044830b62d5de7ba266e077d1b47c740391d7e621acde"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "1d51fd5a0932b4cc4b59e19d03b4d6180e7a0edb32d86c1604df355e736a2e7f"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "d9e294ac15c74a13e910185d28cb29733ba32d24ac52102f453e702439a8ab22"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "600c49212722099a49a37c203dd0c906f8e08dbdaa88728c4274f608f9df66f2"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "fabricjs",
+  "name": "Fabric.js",
+  "aliases": [
+    "object canvas"
+  ],
+  "kind": "library",
+  "summary": "Uses Fabric objects and selection controls to build a canvas editor with draggable objects, save the scene as JSON and export SVG or a bitmap as needed.",
+  "tags": [
+    "canvas object editing",
+    "object controls",
+    "canvas editor",
+    "scene JSON",
+    "object selection",
+    "dragging and scaling",
+    "editable canvas",
+    "object serialization"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "browser JavaScript/TypeScript",
+    "Fabric objects or serialized JSON",
+    "image URLs or local assets, fonts"
+  ],
+  "outputs": [
+    "Fabric JSON",
+    "image/svg+xml (SVG for supported objects)",
+    "image/png (canvas snapshot)"
+  ],
+  "editable": [
+    "object properties, stacking order and transforms in Fabric JSON",
+    "events, controls, custom objects and asset resolution in the source code"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Custom properties and events need separate handling. Cross-origin images and fonts with missing glyphs can affect pixel export or reloading."
+  ],
+  "sources": [
+    "https://fabricjs.com/",
+    "https://fabricjs.com/docs/core-concepts/",
+    "https://fabricjs.com/docs/using-custom-properties/",
+    "https://fabricjs.com/docs/upgrading/upgrading-to-fabric-60/"
+  ],
+  "reference": "references/fabricjs.md",
+  "evidence": []
+}

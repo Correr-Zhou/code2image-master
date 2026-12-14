@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "numpy",
+  "name": "NumPy",
+  "aliases": [
+    "numpy",
+    "numeric arrays",
+    "array computing"
+  ],
+  "kind": "library",
+  "summary": "Computes seeded paper and pigment fields, geometric projections and image masks as numerical arrays.",
+  "tags": [
+    "arrays",
+    "random",
+    "procedural",
+    "texture",
+    "randomness",
+    "pigment concentration",
+    "paper grain",
+    "ink loss",
+    "numerical field",
+    "pigment density",
+    "noise field"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "arrays",
+    "seed",
+    "parameters"
+  ],
+  "outputs": [
+    "numeric arrays",
+    "image/png via Pillow"
+  ],
+  "editable": [
+    "source",
+    "parameters"
+  ],
+  "preparation": "python",
+  "status": "verified",
+  "limitations": [
+    "The work records document seeded rendering in each artwork’s declared environment. Random generation and floating-point calculations can vary across versions.",
+    "The documented artwork routes pass image arrays to Pillow for raster output."
+  ],
+  "sources": [
+    "https://numpy.org/doc/1.26/reference/random/generator.html"
+  ],
+  "reference": "references/numpy.md",
+  "evidence": [
+    {
+      "path": "../examples/the-rice-fields-hold-the-sky/evidence.json",
+      "scope": "The Rice Fields Hold the Sky. NumPy composes transparent pigment fields, terrace reflections and ripples."
+    },
+    {
+      "path": "../examples/the-clouds-leave-a-passage/evidence.json",
+      "scope": "The Clouds Leave a Passage. NumPy calculates the projected terrain and wet ink and paper response."
+    },
+    {
+      "path": "../examples/a-bell-full-of-rain/evidence.json",
+      "scope": "A Bell Full of Rain. NumPy builds direction, coverage and paint load for the oil strokes."
+    },
+    {
+      "path": "../examples/a-watershed-in-morning-light/evidence.json",
+      "scope": "A Watershed in Morning Light. NumPy constructs the editable elevation model, lighting, drainage and projection."
+    }
+  ]
+}

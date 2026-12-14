@@ -1,0 +1,89 @@
+{
+  "styleId": "memphis-design",
+  "artwork": "showcase.jpg",
+  "sha256": "97568bd27d53bc899b0fed01462a774d0a93137e60ed08ab4a5b72bb859eb6d7",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the record’s changing planar silhouettes, the graphic patterns, and the native lettering."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "--out",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "a37c1e5e8ec4d95b57484420946039b801c25f9a65df145def808e2473045f02"
+    },
+    {
+      "path": "source/assets/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/assets/source.json",
+      "sha256": "c5e9445f3790873f9d98ef36d23ed9e3009236e3efd2c7df6fcd8f8ffd0d98e3"
+    },
+    {
+      "path": "source/draw.cjs",
+      "sha256": "8a109138655de84bda647664cbbaea3b1efd0f5190a741d496157ba24526a064"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "7c40c15eac12f2e04c12d9e7706b4576aae4bd33bf5c56b558a71cd2489c8948"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "06669947e125e014db79cebd3e9edd67ae332f7ed108eed9b56f4181767ed735"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "f67ad75baf5e7902a2dc0065009d62c031b6c2a200c95ba6dc9f31434d31e010"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "07163783b12c76c4d37f107cc08ee619c11058a4c490eab8bd5d6392a5708171"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs --svg poster.svg --out rendered.png"
+    ],
+    "files": [
+      {
+        "path": "poster.svg",
+        "sha256": "814df9b65aa76bf8c3904132b00626062c1beac0770a40817d998185810e9a43"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/assets/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+  ]
+}

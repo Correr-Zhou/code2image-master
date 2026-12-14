@@ -1,0 +1,26 @@
+{
+  "canvas_pixels": [
+    2560,
+    1440
+  ],
+  "font_file": "fonts/LiberationMono-Bold.ttf",
+  "font_size_px": 37,
+  "row_pitch_px": 36.5,
+  "new_cell_ink": "i",
+  "monochrome_ink": "#d2d7d4",
+  "palette": {
+    " ": "#0b1723",
+    "s": "#455e73",
+    "r": "#738e9e",
+    "g": "#354f66",
+    "h": "#5f7e8b",
+    "c": "#91a9ad",
+    "d": "#58717e",
+    "w": "#daa776",
+    "l": "#ffda96",
+    "i": "#d6ded1",
+    "t": "#a2b9b8",
+    "b": "#ff8261",
+    "p": "#736f6c"
+  }
+}

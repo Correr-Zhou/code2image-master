@@ -1,0 +1,9 @@
+{
+  "name": "the-third-dancer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original wordless silhouette illustration",
+  "main": "render.cjs",
+  "engines": { "node": ">=22" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

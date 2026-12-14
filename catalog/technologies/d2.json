@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "d2",
+  "name": "D2",
+  "aliases": [
+    "D2 diagrams"
+  ],
+  "kind": "application",
+  "summary": "Describes system architecture diagrams with named containers, endpoints and labels. Each relationship can be revised in the text.",
+  "tags": [
+    "declarative diagrams",
+    "container relationships",
+    "component diagrams",
+    "cluster boundaries",
+    "architecture diagram"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "D2 source code",
+    "layout and style settings"
+  ],
+  "outputs": [
+    "SVG and other formats (depending on the D2 version and export environment)"
+  ],
+  "editable": [
+    "hierarchical D2 keys",
+    "connections",
+    "layout settings"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Layout engines and certain export features vary by installation. The project should record the choices made and the versions used."
+  ],
+  "sources": [
+    "https://d2lang.com/",
+    "https://d2lang.com/tour/intro/"
+  ],
+  "reference": "references/d2.md",
+  "evidence": []
+}

@@ -1,0 +1,9 @@
+{
+  "title": "The Lotus Leaf Lets Go",
+  "camera": {"az": -23, "el": 62, "zoom": 1.04, "dx": 2, "dy": -17},
+  "pigments": {"water": "#e7dfc6", "malachite": "#568b73", "azurite": "#255e60", "greenEarth": "#a4ac7b", "cinnabar": "#bb492d", "reverse": "#b8b384", "ink": "#384e44"},
+  "beadRadius": 10,
+  "wingTransparency": 0.50,
+  "grainStrength": 0.135,
+  "seed": 16117
+}

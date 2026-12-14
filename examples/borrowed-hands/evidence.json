@@ -1,0 +1,70 @@
+{
+  "styleId": "graphite",
+  "artwork": "showcase.jpg",
+  "sha256": "47def45bee6e394bd135853917b399fa7fe6b80b6c834b77f13c40497cfc613f",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Raster drawing and layered graphite masks."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Seeded paper grain, tone and projection."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/drawing.py",
+      "sha256": "d7fccbbad7ea1d29e25b857162fab680b775896ada6253c67e8e6bc4a08ff6f8"
+    },
+    {
+      "path": "source/figures.py",
+      "sha256": "c25e4e60387147cc3cf6c8c479c39e6e9a1a61821e842ed7d618faa93d7214fa"
+    },
+    {
+      "path": "source/gallery.py",
+      "sha256": "60ee24ffd2089e98342fdcd12a08f08292b17ecc798844e7c28d6aec714bc34e"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "ab257520d6e6850a74fa771613a42d4769433ef2d94177fa7cd4e8787b628b9d"
+    },
+    {
+      "path": "source/pencil.py",
+      "sha256": "07f3fcca5b1b98b4237ff0777249353a734f029e894a9357d15bf6af28f91d91"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "e0ff0a2c56b8c5337d941a4f5dbdb4dcba251753802481aef44ec949eb7010a9"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "993af220cff05b0cdaf6b141bb908a6b4a592c40ee3980f570dcff1081c533bc"
+    },
+    {
+      "path": "source/specimen.py",
+      "sha256": "703fcb0bd7dabcee2073fca05a6917727a652a58650c9496e7c629b546de2be0"
+    }
+  ]
+}

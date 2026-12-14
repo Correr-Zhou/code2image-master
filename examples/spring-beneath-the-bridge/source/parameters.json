@@ -1,0 +1,13 @@
+{
+  "output_width": 3840,
+  "camera": {
+    "s": 10, "y": 1.1, "z": -12, "a": 0.5, "f": 920,
+    "h": 630, "c": 756
+  },
+  "seed": 74219,
+  "paper": "#f6f2e7",
+  "ink": "#242824",
+  "mud": "#997752",
+  "hatch_density": 1.0,
+  "water_mark_density": 1.0
+}

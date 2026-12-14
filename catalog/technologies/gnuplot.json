@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "gnuplot",
+  "name": "Gnuplot",
+  "aliases": [
+    "command-line plotting"
+  ],
+  "kind": "application",
+  "summary": "Use a script to tie data columns, axis ranges, and terminal dimensions together for repeatable plots of functions and measurements.",
+  "tags": [
+    "scientific plotting",
+    "function curves",
+    "scientific curve plots",
+    "plotting data columns",
+    "terminal export",
+    "parametric plotting"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "gnuplot script",
+    "columnar data file or function"
+  ],
+  "outputs": [
+    "SVG, PDF, or PNG, depending on the terminals compiled into the installation"
+  ],
+  "editable": [
+    "script",
+    "data columns",
+    "ranges, sampling, and terminal configuration"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Terminal types, font support, and the ability to run headless depend on the installed version."
+  ],
+  "sources": [
+    "https://www.gnuplot.info/",
+    "https://www.gnuplot.info/documentation.html"
+  ],
+  "reference": "references/gnuplot.md",
+  "evidence": []
+}

@@ -1,0 +1,86 @@
+{
+  "styleId": "chinese-ink",
+  "artwork": "showcase.jpg",
+  "sha256": "f3085dcefc1483834a26445bb91e26e0129a327179739224523406a395d72ab5",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Compute projected terrain and the wet ink and paper response."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw the controlled marks and composite the original wash layers."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "paint.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "69617a877c4859bd34342aa68a3efbcb3eaf6614ccdea2a301005892ffff36d9"
+    },
+    {
+      "path": "source/geography.json",
+      "sha256": "1d923493f7b2fc24e27e2b4b14828537b6bddab330fc84f7fece0dcd5b1b7307"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "714f17db74f7ab37a4bc4822c85786efde4b9640ad2fd5caf758f54b8974238c"
+    },
+    {
+      "path": "source/ink.py",
+      "sha256": "5bbdf37e04a42a60f166a88f03c6996e2b260f634cb1f3a0deda1ac6e98f96f2"
+    },
+    {
+      "path": "source/outcrops.py",
+      "sha256": "152a234301621430f9c95f0361427328da899c786a2cb56546708d08adab7ee1"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "915c7025a537a00924c4452c38155686191f6ebfe15bb60a6a906d35773739bf"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "823a09989bbd0e9bd33d09a02a4100102eeebe09d7ca52af036354389a1747f4"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/river.py",
+      "sha256": "b6784380222cf1dd9e6935f4e24c7e0e5f8db7f27bf45f5774230a20e43cb65e"
+    },
+    {
+      "path": "source/stone.py",
+      "sha256": "8a492f147d6839e5a96223e32f277af6d2bf8f28402c50f8eb062ea3f627b338"
+    },
+    {
+      "path": "source/trees.py",
+      "sha256": "ff674d8ed8fe73608b2d8dab8c67f4b50030b6f98431be4e468d7e4a7aac5194"
+    }
+  ]
+}

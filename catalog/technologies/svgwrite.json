@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "svgwrite",
+  "name": "svgwrite",
+  "aliases": [
+    "Python SVG",
+    "SVG writing"
+  ],
+  "kind": "library",
+  "summary": "Builds SVG documents from Python data, preserving paths, symbol definitions and text as XML that can be inspected.",
+  "tags": [
+    "Python SVG construction",
+    "SVG writer",
+    "defs",
+    "SVG profile",
+    "vector graphics in Python",
+    "vector documents",
+    "symbol definitions",
+    "structured SVG"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Python program and geometry data",
+    "SVG attributes, styles and path data"
+  ],
+  "outputs": [
+    "image/svg+xml (Drawing.save or tostring)"
+  ],
+  "editable": [
+    "SVG elements, paths and definitions",
+    "data, size constraints and repetition rules in the generating program"
+  ],
+  "preparation": "python",
+  "status": "documented",
+  "limitations": [
+    "The upstream project is in maintenance mode. The library writes SVG. General-purpose import, layout and rasterization of existing SVGs require other tools."
+  ],
+  "sources": [
+    "https://svgwrite.readthedocs.io/",
+    "https://svgwrite.readthedocs.io/en/latest/classes/drawing.html",
+    "https://github.com/mozman/svgwrite"
+  ],
+  "reference": "references/svgwrite.md",
+  "evidence": []
+}

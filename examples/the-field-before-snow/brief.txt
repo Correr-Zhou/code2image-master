@@ -1,0 +1,3 @@
+Make a lithograph titled “The Field Before Snow.” Three horses turn toward a gap in a dry-stone wall as the first snow approaches across the moor. One has stopped, another is still walking, and the third has already put its head through the opening. Let the changing gestures move the eye across a field that otherwise seems to be holding still. Give the grasses and cold distance enough grain and air to feel different from the strong shapes of the horses.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

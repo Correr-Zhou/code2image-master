@@ -1,0 +1,19 @@
+{
+  "paper": "#f3eedf",
+  "ink": "#3246a1",
+  "mark": {
+    "left": 373,
+    "top": 245,
+    "scale": 1.04,
+    "opening": 26
+  },
+  "title": {
+    "words": "ROOM FOR A PAUSE",
+    "interval": 151.56,
+    "topFromMark": 59.5,
+    "capHeight": 15.5,
+    "tracking": 2.9,
+    "wordSpace": 5.85,
+    "stroke": 1.0
+  }
+}

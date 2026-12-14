@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "egg-tempera",
+  "name": "Egg tempera",
+  "aliases": [
+    "Egg tempera",
+    "Egg-yolk tempera"
+  ],
+  "summary": "On a light ground, build up thin, fast-drying color in adjoining fine strokes, weaving subtle turns of form and clear contours layer by layer.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "hatching in thin layers",
+      "overlapping fine strokes",
+      "light ground"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/egg-tempera/STYLE.md",
+    "techniques": "../styles/egg-tempera/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Generate groups of short, fine strokes on a light ground following the turns of the form. Overlap thin layers of color in different directions, keeping the strokes within the contour. Deliver an SVG with individually switchable layers and parameters for stroke spacing and row direction."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At finished size, check the brightness of the exposed ground, the gaps between fine strokes, and the changes of stroke direction in the shadows. Check that the contour remains clear after the strokes overlap."
+      ]
+    },
+    {
+      "id": "the-falcons-hood",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Generate grouped contours and clipped tempera strokes."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the painted SVG for the final panel finish."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-falcons-hood/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-falcons-hood/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

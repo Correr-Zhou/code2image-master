@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "typst",
+  "name": "Typst",
+  "aliases": [
+    "Typst typesetting"
+  ],
+  "kind": "application",
+  "summary": "Lays out text, illustrations, equations and captions across multiple pages from .typ source files. Exports the whole document as a PDF or individual pages as SVG or PNG.",
+  "tags": [
+    "publication/typesetting",
+    "multipage typesetting",
+    "mathematical formulas",
+    "layout with text and illustrations",
+    "PDF for publication",
+    "multipage layout",
+    "math typesetting",
+    "publication typesetting"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    ".typ source",
+    "fonts",
+    "local figures and other referenced resources"
+  ],
+  "outputs": [
+    "application/pdf",
+    "image/svg+xml (one page per file)",
+    "image/png (one page per file)"
+  ],
+  "editable": [
+    ".typ text and equations",
+    "page dimensions and grid layout",
+    "source figure files and captions"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Based on the official Typst documentation for layout and export.",
+    "Reproducing the layout depends on having the same fonts, page dimensions and referenced assets. Multipage SVG and PNG exports need a filename for each page. The pixel dimensions of a PNG depend on the page size and PPI."
+  ],
+  "sources": [
+    "https://typst.app/",
+    "https://typst.app/docs/reference/layout/page/",
+    "https://typst.app/docs/reference/layout/grid/",
+    "https://typst.app/docs/reference/pdf/",
+    "https://typst.app/docs/reference/svg/",
+    "https://typst.app/docs/reference/png/"
+  ],
+  "reference": "references/typst.md",
+  "evidence": []
+}

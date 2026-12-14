@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "minimalist-graphic-design",
+  "name": "Minimalist graphic design",
+  "aliases": [
+    "Minimalist graphic design",
+    "Minimal graphic design",
+    "Minimalist graphics"
+  ],
+  "summary": "Convey the content with as few shapes and words as possible and one clear contrast. Let the empty space determine how far apart the elements sit and how they group together.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "active negative space",
+      "single contrast",
+      "optical placement",
+      "contrast between the largest and smallest areas"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/minimalist-graphic-design/STYLE.md",
+    "techniques": "../styles/minimalist-graphic-design/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build the layout with the actual text and one primary contrast. Make the clear distances between elements and the positions used for optical alignment adjustable parameters. Deliver an SVG with editable text, colored shapes and page edges, along with a font list."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Read through the layout at its intended page size. Then use the longest actual copy to check baselines, clearance and the order of information."
+      ]
+    },
+    {
+      "id": "room-for-a-pause",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the two original contours, profile-shaped counterform and restrained hand-drawn capitals."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/room-for-a-pause/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/room-for-a-pause/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "mother-of-pearl-lacquer",
+  "name": "Mother-of-pearl inlay in lacquer",
+  "aliases": [
+    "Mother-of-pearl lacquer inlay",
+    "Nacre inlay",
+    "Lacquerware inlaid with mother-of-pearl"
+  ],
+  "summary": "Let the shapes of the shell pieces, the iridescence within them and the mirrorlike lacquer ground share the work of describing form and reflected light.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "shell inlay edges",
+      "iridescent bands",
+      "reserved black lacquer ground",
+      "shell-fragment inlay"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/mother-of-pearl-lacquer/STYLE.md",
+    "techniques": "../styles/mother-of-pearl-lacquer/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Use separate masks to inlay shell pieces flush with the dark lacquer material. Vary the iridescent bands with the orientation of each piece, then add a continuous lacquer reflection across the whole object. Deliver the scene with piece numbers, material nodes, light positions and camera position, along with a still image."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Move the reflection card to check whether the lacquer highlight crosses the inlay edges. Then compare the color bands inside pieces set at different angles, along with the dark lacquer ground left exposed around them."
+      ]
+    },
+    {
+      "id": "magnolia-at-midnight",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculates curved shell-piece geometry, lamellar color, fine growth markings and polished surface reflection."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Rasterizes cut contours, branch fragments, buds and carpels, composites the plates and writes the PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/magnolia-at-midnight/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/magnolia-at-midnight/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "editorial-metaphor",
+  "name": "Editorial metaphor illustration",
+  "aliases": [
+    "Editorial metaphor illustration",
+    "Conceptual editorial illustration",
+    "Visual metaphor"
+  ],
+  "summary": "Translate an argument into a visible cause-and-effect relationship or a double reading involving two everyday things. Let the point where they meet convey the idea.",
+  "tags": {
+    "domain": [
+      "illustration"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "graphic substitution",
+      "visual metaphor",
+      "contours with two readings",
+      "cause and effect",
+      "shared shapes"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/editorial-metaphor/STYLE.md",
+    "techniques": "../styles/editorial-metaphor/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Join two everyday objects at a contour that can belong to both. Show the direction of the applied force on one side of the shared edge and the part it affects on the other. Deliver an SVG with editable control points at the join and an editable silhouette for the subject."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At publication size, cover the title and check that both objects are recognizable and that their junction conveys the action in the argument."
+      ]
+    },
+    {
+      "id": "the-city-on-mute",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw and retain the key, bell, load contacts, broken masonry and architectural forms as editable paths."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native vector master at publication size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-city-on-mute/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-city-on-mute/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

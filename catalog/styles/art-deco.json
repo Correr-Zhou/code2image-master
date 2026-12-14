@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "art-deco",
+  "name": "Art Deco",
+  "aliases": [
+    "Art Déco",
+    "Art Deco graphic design",
+    "Art Deco style",
+    "Art Deco movement"
+  ],
+  "summary": "Use steps, concentric arcs, or radiating axes to organize the subject’s geometric silhouette. Give the title and the outline a common scale.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "stepped setbacks",
+      "concentric arcs",
+      "axial alignment",
+      "geometric text frames"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/art-deco/STYLE.md",
+    "techniques": "../styles/art-deco/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Construct the stepped silhouette, concentric arcs, and title frame on a common centerline using the same modular unit. Generate paired elements by symmetry transformations. Keep the axis, grouped areas of color, and editable title in the SVG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "After inserting the actual title, check the clearance inside its frame. Then view the design at delivery size to see whether the gaps between the curved bands and the steps are still discernible."
+      ]
+    },
+    {
+      "id": "at-the-edge-of-the-sky",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the geometric hall, radial star field, and original letterforms."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/at-the-edge-of-the-sky/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/at-the-edge-of-the-sky/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

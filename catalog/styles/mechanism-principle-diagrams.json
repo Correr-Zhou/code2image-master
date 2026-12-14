@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "mechanism-principle-diagrams",
+  "name": "Mechanism and principle diagrams",
+  "aliases": [
+    "Mechanism diagram",
+    "Principle diagram",
+    "Operating principle",
+    "Causal mechanism",
+    "Feedback diagram"
+  ],
+  "summary": "Trace an input through the physical contacts or signals that transmit it to an observable response.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "causal chain",
+      "pivot and linkage",
+      "state comparison",
+      "feedback loop",
+      "flow path"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/mechanism-principle-diagrams/STYLE.md",
+    "techniques": "../styles/mechanism-principle-diagrams/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Group components by stable ID in aligned states. Place motion arcs at the pivots, flow arrows inside the passages and labels beside the interface where a change is transmitted. Keep the component geometry and annotations editable."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Trace a specified input change all the way to the output. Check the direction of motion, feedback sign when present, and whether flow can pass through the state depicted."
+      ]
+    },
+    {
+      "id": "the-cistern-knows-when",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable vector cutaways, projected valve geometry, typography and callouts."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the original SVG with the bundled typefaces."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-cistern-knows-when/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-cistern-knows-when/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,3 @@
+Draw a two-color 1-bit image of a lone coastal beacon seen through a night squall from the shore. Let the light become visible through changes of dot pattern and density while breakers cut across it as hard shapes. Keep the beacon and ocean readable from across the room and let the dithering reveal another scale up close. The delivered image must contain exactly two colors with no antialiased third tone. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

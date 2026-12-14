@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "surreal-illustration",
+  "name": "Surreal illustration",
+  "aliases": [
+    "Surreal illustration",
+    "Surrealist illustration",
+    "Illustration in the Surrealist tradition"
+  ],
+  "summary": "Introduce one impossible change in scale, identity, or a spatial relationship, and support it with continuity of perspective, materials, and lighting.",
+  "tags": {
+    "domain": [
+      "illustration"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "incongruous scale",
+      "transformation of form",
+      "metamorphosis",
+      "double imagery",
+      "impossible space"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/surreal-illustration/STYLE.md",
+    "techniques": "../styles/surreal-illustration/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Choose an object at an anomalous scale and keep recognizable scale cues and a supporting surface in view. Use the same camera and lighting to calculate how it and the surrounding objects occlude one another and cast shadows. Deliver the true-scale reference, the transform applied to the out-of-scale object, and the editable scene."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Temporarily restore the object to its usual size to check the camera and the scale of the ground plane. Then inspect the anomalous object’s points of contact, the direction of its cast shadow, and the narrative focus."
+      ]
+    },
+    {
+      "id": "the-room-that-holds-the-tide",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project the room, build the wave field and compute the localized reflected light."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Paint the surfaces, ocean marks and full-resolution image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-room-that-holds-the-tide/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-room-that-holds-the-tide/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

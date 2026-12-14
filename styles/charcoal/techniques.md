@@ -1,0 +1,7 @@
+# Find the lit planes in a charcoal ground
+
+1. Lay the charcoal stick on its side. Sweep the cast shadow and the shadow side of the object into a single mass wherever they meet. In a digital drawing you can build up the powder with broad strokes that leave some paper exposed. Vary the orientation of the stick’s broad side so a fringe of uniform width does not grow all around the contour.
+2. Smudge a section that should recede, dragging charcoal dust from the dark into the midtone. Stop at a decisive corner to preserve the original knife-edged mark left by the end of the stick. Compressed charcoal is suited to heavy pressure in a few of the deepest darks, such as an eye socket, the underside of a foot or a seam where layers of clothing overlap.
+3. Knead an eraser flat and lift one broad mark along the lit plane. Then use its edge to lift lightly over a bony prominence. When simulating pigment removal, subtract from the existing powder layer to reveal the paper’s original color and grain in that same spot. Let the lifted mark taper off toward the interior of the form.
+
+Reduce the image to display size. If all the folds look like smooth gray tubes, join the dark folds close to the body into a mass, let one edge disappear, then lift the lit plane of a fold back out of that mass in a single pass. The gesture of the sleeve should read even when you can no longer make out the paper grain.

@@ -1,0 +1,21 @@
+{
+  "paper": [248, 239, 213],
+  "vermilion": [248, 99, 77],
+  "indigo": [44, 49, 129],
+  "print": {
+    "width": 2560,
+    "height": 1440,
+    "seed": 2919,
+    "grain": 0.78,
+    "indigoOffset": [0.45, -0.25]
+  },
+  "type": {
+    "title": ["NIGHT", "GARDEN"],
+    "titleBoxes": [[49, 131, 391, 138], [94, 285, 505, 138]],
+    "subtitle": "FLOWERS AFTER DARK",
+    "date": "12–19 SEPTEMBER"
+  },
+  "heroFlower": [752, 487, 28, 1.34],
+  "feedingMoth": [884, 279, 3, 1.73],
+  "smallMoth": [560, 493, 63, 0.46]
+}

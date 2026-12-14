@@ -1,0 +1,32 @@
+{
+  "title": "The Waystation Above the Cloudline",
+  "width": 2560,
+  "height": 1440,
+  "camera": {
+    "eye": [
+      -22,
+      6.5,
+      19.8
+    ],
+    "aim": [
+      -0.7,
+      1.8,
+      0
+    ],
+    "fov": 38
+  },
+  "sunDirection": [
+    0.39,
+    0.012,
+    -1
+  ],
+  "cloudHeightOffset": -0.5,
+  "antialiasScale": 1.32,
+  "cloudRasterWidth": 1576,
+  "colors": {
+    "roof": "a84b32",
+    "warmMetal": "b49764",
+    "deck": "81908d",
+    "paint": "708e8d"
+  }
+}

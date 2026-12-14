@@ -1,0 +1,10 @@
+{
+  "layout": "sweep",
+  "angle": -8,
+  "elevation": -5,
+  "cameraScale": 1.02,
+  "seed": 2710,
+  "age": 0.91,
+  "wind": 1.0,
+  "width": 2560
+}

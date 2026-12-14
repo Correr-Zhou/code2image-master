@@ -1,0 +1,3 @@
+Design a flat brutalist poster for an oral-history exhibition about the last shift in a closed factory. A forceful contrast in scale and at least one hard cut in the layout should make the announcement feel abruptly interrupted. Keep the actual information direct and readable from a distance. Use original graphic elements. Include exactly “AFTER THE FACTORY”, “VOICES FROM THE LAST SHIFT”, “07–28 JUNE” and “HALL 4” with line breaks of your choice.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

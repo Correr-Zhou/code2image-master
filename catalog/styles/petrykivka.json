@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "petrykivka",
+  "name": "Petrykivka decorative painting",
+  "aliases": [
+    "Petrykivka painting",
+    "Petrykivka folk art",
+    "Ukrainian Petrykivka painting"
+  ],
+  "summary": "Build branching floral and bird compositions from pressure-tapered petals, paired leaves, feather sweeps and round berry dabs.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "pressure-shaped strokes",
+      "two-color brush loading",
+      "branching ornament",
+      "bird feather marks",
+      "berry dabs"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/petrykivka/STYLE.md",
+    "techniques": "../styles/petrykivka/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build brush silhouettes from curved, variable-width paths. Group leaves, blossoms, berries and feather marks along the branch, with localized color variation inside the strokes."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At overview size check the branching rhythm. At close range check that the marks forming the motifs retain clear pressure, taper and direction."
+      ]
+    },
+    {
+      "id": "the-first-ripe-berry",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable native shapes for pressure-tapered brushwork, branching flowers, bird plumage and fruit."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterizes the original SVG at the publication dimensions."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-first-ripe-berry/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-first-ripe-berry/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Consult documented examples for motif and stroke conventions. Materials, palettes and the supports used vary."
+  ]
+}

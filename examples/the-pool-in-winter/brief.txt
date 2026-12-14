@@ -1,0 +1,3 @@
+Paint an acrylic scene titled “The Pool in Winter.” The municipal swimming pool has been drained. Two caretakers at different levels of the empty basin are gathering a red lane divider before the first freeze. A strip of old pool markings shows above stains left by the waterline. Let the painting feel like a once-familiar room made strange by what is missing, with the shared work giving it a human scale.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,26 @@
+{
+  "width": 2560,
+  "height": 1440,
+  "samples": 6,
+  "scene": {
+    "fill": 1.155,
+    "wall_thickness": 0.06,
+    "glass_index": 1.51,
+    "water_index": 1.333,
+    "bar_origin": -0.298,
+    "bar_spacing": 0.835,
+    "sun_x": -0.78,
+    "sun_y": 1.65,
+    "sun_z": -1.38,
+    "window_z": -1.35,
+    "reveal_x": -4.31,
+    "eye_x": 0.87,
+    "eye_y": 2.43,
+    "eye_z": 6.03,
+    "look_x": -0.48,
+    "look_y": 1.01,
+    "look_z": 0.0,
+    "fov": 28.7,
+    "reveal_right": 1.03
+  }
+}

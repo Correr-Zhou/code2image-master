@@ -1,0 +1,1 @@
+Liberation Serif Regular, Liberation Sans Regular and Bold, and Liberation Mono Regular from the Debian package fonts-liberation. See LICENSE.txt for copyrights and terms. The renderer opens these individual TrueType faces directly with Pillow/FreeType.

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "plotly",
+  "name": "Plotly",
+  "aliases": [
+    "interactive charts"
+  ],
+  "kind": "library",
+  "summary": "Use traces and layout to organize interactive data plots for zooming, reading values on hover and working with multiple panels.",
+  "tags": [
+    "interactive data plots",
+    "interactive line charts",
+    "hover tooltips",
+    "facet axes",
+    "interactive scientific plots",
+    "interactive traces"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "Plotly.js traces and layout",
+    "series data and configuration"
+  ],
+  "outputs": [
+    "interactive HTML",
+    "static SVG or PNG where supported"
+  ],
+  "editable": [
+    "traces",
+    "layout",
+    "data and event handling"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "This page uses Plotly.js. Static export in Python has separate dependencies. WebGL primitives have limited editability as vectors."
+  ],
+  "sources": [
+    "https://plotly.com/",
+    "https://plotly.com/javascript/plotlyjs-function-reference/"
+  ],
+  "reference": "references/plotly.md",
+  "evidence": []
+}

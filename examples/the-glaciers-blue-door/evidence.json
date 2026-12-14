@@ -1,0 +1,77 @@
+{
+  "styleId": "low-poly",
+  "artwork": "showcase.jpg",
+  "sha256": "95cf9190326a309c6c4f8a2705bcbe907e19cb3495977326f6d907195aab3a45",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Construct and project the faceted ice and calculate its light and water reflections."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Assemble the editable scene into the final full-resolution render."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "03aa2c014671a1ab9baf888dd748e0cba297c1ee49af644b3a7cbfe41a1e8e6b"
+    },
+    {
+      "path": "source/materials.py",
+      "sha256": "039fe2fb4fbef512e330508fa2d61b47ee57091543ae39108ac572f0e1644733"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "3ab4d2ef4e216f301bccd97f086f1f1997ba1924b04cbad580e80e0d2087147f"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "87bfbb0f5e14f66ad7cbc152cdd711535d3514771d1c1c1451838a3e788bf303"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "ee3ced0f6e4053f6b6df38268f5051bdb1b8e8580e8900395746dcd83f78853b"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "78ea8bd596ab791aff71c1bf291ab3de4b1f55bd656195f8df3969ee377f26bf"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "668d8a81432382aac62c32396395bacf95f7e27253e2be74f709772787814fde"
+    },
+    {
+      "path": "source/sun.py",
+      "sha256": "3d1560ee2a216652495a29f80edb4697a6071f3f4a37fc6184b966ca9d48e035"
+    },
+    {
+      "path": "source/terrain.py",
+      "sha256": "f4bc2db686b746546a39e53bfd25adc7c7fff4d85d3a2aad7696e129ca587178"
+    }
+  ]
+}

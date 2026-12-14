@@ -1,0 +1,7 @@
+# Babylon.js
+
+When the deliverable needs to support rotating the view, changing cameras or exchanging models, you can set up a render loop with `Engine` and `Scene` and either build geometry with `MeshBuilder` or load an existing model. Add an `ArcRotateCamera` and a light source, then bind `PBRMaterial` to the mesh. Record the camera position, lighting, metallic and roughness values, and environment texture separately so the still frame can be reproduced.
+
+When many instances share geometry and a material, you can submit all their transformation matrices at once with `mesh.thinInstanceSetBuffer("matrix", matrices, 16)`. Each group of 16 floats represents one matrix. Once the scene is ready, select a specific camera and animation time, then capture the canvas. To deliver a 3D asset, include the glTF serializer that matches the Babylon.js version and call `GLTF2Export.GLBAsync(scene, name)`. The GLB retains supported scene data. Events, control logic and custom GPU programs depend on the source project and must be handed over separately with the model.
+
+If a model loads successfully but remains invisible, check `scene.activeCamera`, whether the mesh is enabled, the bounding box, the `minZ` / `maxZ` clipping planes, and whether the textures are ready. After export, you can use a glTF validator to check asset references, material extensions and animation channels to locate properties lost in the handoff.

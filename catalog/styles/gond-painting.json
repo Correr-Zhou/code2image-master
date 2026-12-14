@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "gond-painting",
+  "name": "Indian Gond painting",
+  "aliases": [
+    "Gond painting",
+    "Contemporary Gond art",
+    "Gond art"
+  ],
+  "summary": "Work from specific examples of contemporary Gond painting. Depict living forms through silhouette, directional lines and dots within each shape, and the rhythm of color areas.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "patterns within forms",
+      "rows of lines following the form",
+      "changes in density to describe turning planes",
+      "negative spaces in the silhouette"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/gond-painting/STYLE.md",
+    "techniques": "../styles/gond-painting/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Study how forms are built in contemporary Gond paintings with documented sources. Draw the silhouette and body axis of an original subject, then arrange rows of dots or short lines inside the silhouette, following the direction of each part. Deliver a grouped SVG, the pattern parameters and a record of the references."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the subject, the artist and the context of the reference. At joints or forks, check whether the rows turn with the form and whether the gaps in the silhouette read clearly."
+      ]
+    },
+    {
+      "id": "the-river-remembers-the-rain",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original fish silhouettes and form-following families of marks."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable shapes and intervals."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-river-remembers-the-rain/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-river-remembers-the-rain/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

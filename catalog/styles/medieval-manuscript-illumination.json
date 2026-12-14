@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "id": "medieval-manuscript-illumination",
+  "name": "Western medieval manuscript illumination",
+  "aliases": [
+    "Gothic manuscript illumination",
+    "Illuminated bestiary",
+    "Medieval illuminated manuscript",
+    "Historiated initial"
+  ],
+  "summary": "Use ruled page zones, decorated initials, opaque pigment, leaf gold and inhabited margins to organize a Western European manuscript image.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "page ruling",
+      "historiated initials",
+      "gilding",
+      "inhabited margins",
+      "bestiary figures"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/medieval-manuscript-illumination/STYLE.md",
+    "techniques": "../styles/medieval-manuscript-illumination/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Build editable groups for the leaf, ruling, ornamental initial, opaque pigments, leaf gold shapes and marginal figures."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the page hierarchy and shape of the initial at reading scale. Verify that fine ornament and gilding refine the larger grouping."
+      ]
+    },
+    {
+      "id": "the-hare-that-stole-the-moon",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original pen alphabet, miniature, hare, ornaments and gold leaf as editable paths."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native manuscript geometry at the publication size."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Generate seeded variation in vellum, mineral pigment and worn outer edges."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Composite the parchment and pigment surface, then encode the final PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-hare-that-stole-the-moon/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-hare-that-stole-the-moon/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Select a documented leaf or spread for the intended region, period and purpose. Page ruling, page ornament and gold coverage vary across manuscripts."
+  ]
+}

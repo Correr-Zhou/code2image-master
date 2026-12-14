@@ -1,0 +1,40 @@
+{
+  "title": [
+    "The night",
+    "shift."
+  ],
+  "town": "Bellwether",
+  "intro": [
+    "A town turns its streetlights",
+    "toward the ground."
+  ],
+  "streetlightsPerDistrict": 120,
+  "streetlightsPerSymbol": 10,
+  "neighborhoods": [
+    {
+      "name": "North Hill",
+      "converted": 100
+    },
+    {
+      "name": "East Works",
+      "converted": 60
+    },
+    {
+      "name": "Low Quay",
+      "converted": 80
+    }
+  ],
+  "palette": {
+    "ground": "#201f33",
+    "paper": "#faf1db",
+    "shield": "#baedd0",
+    "beam": "#809e96",
+    "unshielded": "#ffa16e",
+    "secondary": "#c9c7d1",
+    "line": "#494657",
+    "far": "#323047",
+    "middle": "#474357",
+    "shore": "#655d70",
+    "water": "#7c7789"
+  }
+}

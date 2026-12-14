@@ -1,0 +1,17 @@
+width 2560
+grid 5
+az 32
+el 7
+distance 400
+frame 239
+target_x 3
+target_z 41
+exposure 1.06
+enamel_r 0.017
+enamel_g 0.043
+enamel_b 0.046
+strip_height 40
+strip_power 5.4
+station 0.57
+knurl_count 124
+hole_pitch 2.12

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "isotype",
+  "name": "ISOTYPE pictorial statistics",
+  "aliases": [
+    "Isotype pictogram chart",
+    "Pictorial statistics chart",
+    "Pictographic statistical chart"
+  ],
+  "summary": "Fix the quantity each pictogram represents. Compare totals by repeating pictograms of equal size, aligning them and arranging them in groups.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "pictogram units",
+      "counting by repetition",
+      "unit scale legend",
+      "pictogram chart"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/isotype/STYLE.md",
+    "techniques": "../styles/isotype/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Generate equal-sized pictogram instances from a data table using a fixed unit. Arrange them row by row on a common baseline grid with uniform cell spacing. Set an explicit rule for handling remainders. Deliver the original table, the master pictogram, the unit legend and the SVG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Cover the numbers at the row ends and use the legend to recalculate a row with a remainder. At reduced size, check that each symbol can be counted individually, that the gaps between groups are clear and that the legend shows the unit."
+      ]
+    },
+    {
+      "id": "who-gets-the-night-back",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable vector lettering, town panorama and repeated data symbols."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterizes the native SVG with bundled typefaces."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/who-gets-the-night-back/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/who-gets-the-night-back/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

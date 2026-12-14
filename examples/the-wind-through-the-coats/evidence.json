@@ -1,0 +1,81 @@
+{
+  "styleId": "marker",
+  "artwork": "showcase.jpg",
+  "sha256": "19fcec00cf4ea876e2acdd9b399a92dde6cb70ff24c124487baa195f24aab111",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable directional color bands and grouped marker geometry."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "PNG export using the supplied font subset."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/draw.cjs",
+      "sha256": "2be6f99119362dd2ed97126efc93bb5795c7683ad1a219a98a8312b1fdff7ec6"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "31499fff5bc1777bb22156dcd8dfdb69660f888bb81e7c08d384d2c23f7fdf1a"
+    },
+    {
+      "path": "source/font/LICENSE.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "ce75a118dcb015fc97fba51814c7d51b2f66456d6e43f983d37989c15a142f35"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5892eb7762b9b04619b4148adf99adda9756e6d9be0153b54c6ec03248c72805"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "0fa906703e56f65cc7a8aee95ac6848475394b7d804a5fbe0f105a9e2ea8305e"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 render.py --output final.png"
+    ],
+    "files": [
+      {
+        "path": "final.svg",
+        "sha256": "d368b27260448713132ea0d684dad0af7ad71c5b0f693147850781cbe2619a5b"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/font/PassSans.ttf",
+      "asset": "fonts/assets/showcase/PassSans.ttf",
+      "sha256": "67979e4c88ae6dc2d2dce4327e882b5c1633b58cdb58e0bfd0f60d358aa434f1"
+    }
+  ]
+}

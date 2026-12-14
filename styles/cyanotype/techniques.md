@@ -1,0 +1,7 @@
+# Derive the shapes on the paper from the exposure
+
+First draw the exposure field with no objects present, then assign each object its transmittance. A thick stem can block almost all the light, while a thin leaf lets some of it reach the paper. Multiply the transmittances of successive overlapping leaves. Where two leaves overlap, the print can therefore be paler than under a single leaf. Map increasing exposure to paper white, pale blue and saturated deep blue. You can compress the differences at the dark end to keep the empty background from looking mottled.
+
+Set the distance from the paper independently. Keep a hard edge on a leaf stalk in contact with the paper. Give only the upturned tip a gradually widening penumbra. The penumbra width also varies with the angular distribution of the light source. If you use a negative, dense areas give the paper less exposure and print pale, while transparent areas give more exposure and print dark. With a flat negative in good contact with the paper, there is no need to add a penumbra to every object.
+
+If the finished print looks like a photograph uniformly tinted blue, return to the study and verify which stretch of the object actually blocks the light. Preserve a clear patch of paper white and an area of transparent tissue. Both should read clearly against the same deep blue background. At final size, the firmly pressed leaf stalk and the leaf edge lifted off the paper should be distinguishable.

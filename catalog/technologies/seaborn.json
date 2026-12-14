@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "seaborn",
+  "name": "Seaborn",
+  "aliases": [
+    "statistical visualization"
+  ],
+  "kind": "library",
+  "summary": "Builds distribution plots and statistical comparisons from long-form data, using semantic mappings and faceting to give the groups shared, interpretable scales.",
+  "tags": [
+    "statistical plots",
+    "distribution comparisons",
+    "statistical faceting",
+    "confidence intervals",
+    "kernel density",
+    "statistical distribution"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Python source code",
+    "row-level samples and grouping fields"
+  ],
+  "outputs": [
+    "Matplotlib Figure",
+    "SVG, PDF or PNG exported through the host"
+  ],
+  "editable": [
+    "raw data and how estimates are calculated",
+    "Python source code",
+    "Matplotlib objects"
+  ],
+  "preparation": "python",
+  "status": "documented",
+  "limitations": [
+    "Error bar parameters vary by Seaborn version. The Matplotlib backend in use determines the fonts and final file format."
+  ],
+  "sources": [
+    "https://seaborn.pydata.org/",
+    "https://seaborn.pydata.org/generated/seaborn.barplot.html"
+  ],
+  "reference": "references/seaborn.md",
+  "evidence": []
+}

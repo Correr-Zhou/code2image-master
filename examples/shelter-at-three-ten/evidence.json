@@ -1,0 +1,87 @@
+{
+  "styleId": "soft-3d",
+  "artwork": "showcase.jpg",
+  "sha256": "242dbc6be43049f2c349eab838c98cf244baf83c4c342eff79d5de8f43c237ac",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "cpp",
+      "role": "primary",
+      "purpose": "Trace geometry, sampled area lights, soft occlusion and wet-ground reflections."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Generate the editable scene and process rendered layers."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Assemble and export the full-resolution image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "SHELTER_THREADS": "32"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "e347e1691fd965057fdc8f89482ca8432b2edb9e039672c5814ae28442dbd9eb"
+    },
+    {
+      "path": "source/courier.py",
+      "sha256": "c5a31ea334ad41caa8f741a971cd274b322cc04c66c6fffeff015ebd354094a2"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "3a396050165591c01547cf902f7187a5c56d7c1ca2a3d88bc461cf2eb88dc93f"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "227b1e2b9c08e20bb44c04153566cd7c2debbceb15682b312b40e4c813df85c5"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "49f5a5683191720d1995095344a3bc900eb376e69d7a453575939226e895bb6d"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "aeb4f813398553f25aee47f8940a4dc94d1ee72a7f716d0c28dc968ed23b0ad4"
+    },
+    {
+      "path": "source/shop.py",
+      "sha256": "bc6f8f41e1977bda5c2c8bf35b466aec083e5b11db83f8a714e7f2b36239f877"
+    },
+    {
+      "path": "source/trace.cpp",
+      "sha256": "f36078bd2daddef5c2465f990efde5dffff3919b3d0b6a1527b8b5bbe0eca700"
+    },
+    {
+      "path": "source/weather.py",
+      "sha256": "bfe2f792bac0d573f9888b6e720084153081d4e53d22261ebac051e8240bab84"
+    }
+  ]
+}

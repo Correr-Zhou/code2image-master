@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "bauhaus",
+  "name": "Bauhaus",
+  "aliases": [
+    "Bauhaus",
+    "Bauhaus graphic design",
+    "Bauhaus graphics"
+  ],
+  "summary": "Use a small number of typographic elements, shapes, or photographs to establish a clear reading direction and relationships of scale suited to the communication task.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "type and image composition",
+      "modular scale",
+      "diagonal tension",
+      "asymmetrical balance"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/bauhaus/STYLE.md",
+    "techniques": "../styles/bauhaus/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Lay out the actual title, explanatory text, and geometric areas of color using a common module. Arrange a progression of sizes along the main diagonal axis. Keep the editable text, module boundaries, and color blocks in the SVG, and list the fonts used."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Hide the color and check the title, explanatory text, and main graphic in their actual reading order. Then substitute a long passage of copy and check for overlaps."
+      ]
+    },
+    {
+      "id": "sound-in-space",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original headline outlines, incident wavefronts, reflected arcs and wall."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/sound-in-space/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/sound-in-space/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

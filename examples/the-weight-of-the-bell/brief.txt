@@ -1,0 +1,3 @@
+Draw an original comic-inking illustration titled “The Weight of the Bell.” High in a bell tower, one ringer drops their weight onto a taut rope as the bell swings into the opening above. Put the effort into the ringer's stance, both hands on the rope, and the pull between the small figure and the massive swinging bell. Use decisive blacks and changing ink contours to make the force and the vertical space legible. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,85 @@
+/* Keep controls near the artwork as desktop browser panels get narrower. */
+@media (max-width: 899px) {
+  .app { height: 100dvh; min-height: 0; }
+  .topbar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; padding: 10px 12px; min-height: 60px; }
+  .brand > span:not(.brandmark) { display: none; }
+  .artwork-title { min-width: 0; max-width: none; padding-left: 12px; }
+  .artwork-title strong { min-width: 0; }
+  .artwork-name-input { min-width: 0; width: 100%; }
+  .global-actions { flex-wrap: nowrap; gap: 6px; width: auto; margin-left: 0; }
+  .workspace { display: grid; min-height: 0; }
+  .sidebar { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+  .sidebar-heading { display: none; }
+  .tabs { order: initial; margin: 12px 8px 0; }
+  .panel { order: initial; min-height: 0; max-height: none; padding: 18px 12px; overscroll-behavior: contain; }
+  .canvas-area { order: initial; height: auto; min-height: 0; padding: 12px; }
+  .preview-bar { gap: 8px; margin-bottom: 12px; }
+  .preview-actions { gap: 6px; }
+  .preview-actions > button:nth-child(-n+2), .zoom-controls > button {
+    width: 36px; min-height: 36px; padding: 0; gap: 0; flex: none; font-size: 0;
+  }
+  .preview-actions > button.primary { padding-inline: 12px; }
+  .zoom-controls { width: auto; margin-left: auto; flex: none; gap: 6px; }
+  .viewport { min-height: 0; }
+  .footer { flex-wrap: nowrap; padding: 8px 12px; gap: 10px; }
+  .footer-left, .footer-right { gap: 10px; min-width: 0; }
+  .footer-left { flex: 1; }
+  .footer-left .connected { white-space: nowrap; padding-right: 10px; }
+  .footer-right { margin-left: auto; flex-shrink: 0; }
+  .footer-size { padding-right: 10px; white-space: nowrap; }
+  .save-status { white-space: nowrap; }
+  .dialog { max-height: calc(100dvh - 24px); overflow: auto; padding: 20px; }
+  .dialog-actions > button { flex: 1 1 130px; }
+  /* Comparison keeps its intrinsic geometry; Fit scales both frames together. */
+  .compare-stage { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; }
+  .compare-frame figcaption { white-space: normal; overflow-wrap: anywhere; box-sizing: border-box; padding-inline: calc(4px / var(--compare-zoom, 1)); }
+}
+
+@media (min-width: 700px) and (max-width: 899px) {
+  .workspace { grid-template-columns: 244px minmax(0, 1fr); }
+  .sidebar { border-right: 1px solid var(--line); }
+  .panel { border-top: 0; }
+  .tabs button { font-size: 12px; }
+  html[lang="en"] .tabs { grid-template-columns: .9fr .9fr 1.45fr 1.05fr; }
+  html[lang="en"] .tabs button { font-size: 11px; }
+}
+
+@media (max-width: 699px) {
+  .workspace { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(240px, 46%) minmax(240px, 1fr); }
+  .sidebar { border-right: 0; border-bottom: 1px solid var(--line); overflow: hidden; }
+  .panel { border-top: 0; padding-top: 14px; }
+  .panel h2 { margin-bottom: 8px; }
+  .tabs { margin-top: 8px; }
+  html[lang="en"] .tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tool-dock { margin-bottom: 8px; }
+  .tool-dock .tools { padding: 4px; }
+  .tool-dock .tools button { min-height: 44px; height: 44px; }
+  .tool-dock .tools .icon { width: 18px; height: 18px; }
+  .tool-dock .tools .tool-label { font-size: 11px; }
+  .tool-dock + p.muted { display: none; }
+  .tool-dock ~ .field { margin-bottom: 12px; }
+  .tool-dock ~ .field textarea { min-height: 64px; height: 64px; }
+  .note-form-actions > button { min-height: 36px; padding: 8px 10px; }
+  .footer-hint { display: none; }
+}
+
+@media (max-width: 519px) {
+  .topbar { gap: 6px; padding-inline: 10px; }
+  .artwork-title { padding-left: 8px; }
+  .artwork-title strong { font-size: 13px; }
+  .global-actions { gap: 4px; }
+  .language-select { padding-inline: 7px 18px; font-size: 12px; }
+  .global-actions > button { padding-inline: 8px; min-height: 36px; }
+  .global-actions > .theme-toggle { width: 36px; height: 36px; }
+  .canvas-area { padding-inline: 10px; }
+  .footer-size { display: none; }
+  .preview-actions button { font-size: 12px; }
+  .preview-actions > button:nth-child(-n+2) { font-size: 0; }
+  .zoom-field { height: 36px; }
+  .zoom-field input { min-height: 0; }
+}
+
+@media (max-width: 699px) and (max-height: 599px) {
+  .app { height: auto; min-height: 100dvh; }
+  .workspace { grid-template-rows: 180px minmax(260px, 1fr); }
+}

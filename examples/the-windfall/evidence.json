@@ -1,0 +1,75 @@
+{
+  "styleId": "oil-pastel",
+  "artwork": "showcase.jpg",
+  "sha256": "dc1b7ec50e269990ee21278038babd953ab1a16c602a44df7c5c656c74674027",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Generate material fields and drive the custom C++ rasterization and pastel stroke passes."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Create drawing masks and assemble the PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "paint.py",
+      "--out",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "27b7cef9dffef1d743158e87cb65e089c3c19fed06a4ec06820829a93cafa45e"
+    },
+    {
+      "path": "source/guide.py",
+      "sha256": "beb24002e3bd7ccde2dc3bcf4eee984515a9e9faee218d1bc2be20f62a426ffe"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "e94c742c7e618655d8e2630f55c945fe2d65fb2b22ed797b7f68611f3d27c477"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "6b8078596c15030ca24ce6c3e88c6bfc33c00daf9af0865b5a3ca82eec2e22f3"
+    },
+    {
+      "path": "source/pigment.cpp",
+      "sha256": "2f05b9cbe6e39dd426d1727104538817ac46662439a2eb80fb3a86ddc4688e32"
+    },
+    {
+      "path": "source/raster.cpp",
+      "sha256": "29df1f17ea2790e1fd01e4f88cc3d10e331093f90183ee8c49ca5a9cb8be5099"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "3146d67a1b2bcb09b5ed5600a43fa333358422aa704c4a46cdea7e7b3fc937d1"
+    }
+  ]
+}

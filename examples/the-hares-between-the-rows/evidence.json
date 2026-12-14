@@ -1,0 +1,98 @@
+{
+  "styleId": "papercut",
+  "artwork": "showcase.jpg",
+  "sha256": "ea938738d87e99eb64d7718f2e45078606560b88b728436c9e9f6ae5d1fa6bce",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Carry the editable connected cut path and its apertures."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the original SVG on the release canvas."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "3b6f0968af08cc318bafeb1cfdecea8f9b0786941e9baeace1867ab7c22fa446"
+    },
+    {
+      "path": "source/build.py",
+      "sha256": "1317fe99d88fdb344a4877ef4fce4006caaf0d78441060e688be4401b9ddd03c"
+    },
+    {
+      "path": "source/field.py",
+      "sha256": "1947c37d4133283f901665f6abd2396a56a6fa18e4dcde78fbdc8509074c1ab5"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "c2ed87606bd34abc2ba5b636b87bed3f9dc6575bc78c4dc4b2145ad05ae77ecc"
+    },
+    {
+      "path": "source/hares.py",
+      "sha256": "7fb93d4d13a3a789ab1ad391054340a544600ac56fee486b211451f737b40a42"
+    },
+    {
+      "path": "source/markings.py",
+      "sha256": "1f653f94445c461117767928576e0f71d0771a9e7da6b9a8145fcf62d63fe0d0"
+    },
+    {
+      "path": "source/marks_field.py",
+      "sha256": "aa13b7e15f47e0b0a99099f75f76c4de4f63d1ddb615e24ff1cc2b0b74bf313b"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "74e6057e561810d1541dac23cfae50784665116fee8cb2109e929113b9fbfa54"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "9c5220bd264389f4d12530a937c31bf666b9cf20d76ba49c6cfbd440d4bdc0f3"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "9de9de6f5ef86359edf73f741311eababafb72a9d0094925070848027bbad932"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "d08b4d793ed6453af29d4d971478b0d2b6d3fe80d64f968561fd4201daa9ba75"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "7b7a304b6028fd62359c95c80f03f1a2c81c4a355a263f9717e5d3239ff87580"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 build.py",
+      "node render.cjs rendered.png"
+    ],
+    "files": [
+      {
+        "path": "hares.svg",
+        "sha256": "c0c876c3cac16fd99e32301a85f0c4afac3d40245972425d39be349db8f02bfc"
+      }
+    ]
+  }
+}

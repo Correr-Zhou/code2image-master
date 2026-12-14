@@ -1,0 +1,64 @@
+{
+  "styleId": "gouache",
+  "artwork": "showcase.jpg",
+  "sha256": "24fcd4c05a4af1d403f12c4906ea3ad97a0726466cdc828b75fa7befaf56d465",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draw opaque gouache shapes, spruce boughs, shoreline and broken dry-brush passages."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Project shared terrain and mirrored crowns, calculate atmospheric attenuation and seed the pigment texture."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "paint.py",
+      "render.png"
+    ],
+    "output": "render.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "2ba30057e76af2ada6ec3542befb1f4c673d143702fc1e20244196c9d2b5a72e"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "55f7389f68d6c2181ce86d65a762c84dbacdcbcdf2e51364dee49623a9dcfd25"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5e02b387d869fb0159230bf482e6df8833a2c8a2220bbf5221452ec47ff90229"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "ae76754a2f6da7cdfd2c9a0b8c1b267eed4033327479c2ff4cdc3ffe1f4b4a9c"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "d3d087635733954dc4b96ec7aab4d9a3cb8d9409588ba93c9b00dd32689c0436"
+    },
+    {
+      "path": "source/spruce.py",
+      "sha256": "76607fa2d024fe8b89165fca8dcbffb01e2c46c1dc5438d06cba3779a5c9fa17"
+    }
+  ]
+}

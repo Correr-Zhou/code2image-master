@@ -1,0 +1,66 @@
+{
+  "styleId": "particle-flocking",
+  "artwork": "showcase.jpg",
+  "sha256": "2c8c96723370516f0245e21a5ea23c10e91644861c987d071edcc74ad03cce92",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Advance seeded bird neighborhood rules, project trajectories and calculate tower avoidance."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw the native flock silhouettes, architecture and layered sky to the final canvas."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "b284e6f93ffa8078e6fb739133bba970da6273e04a1db03c858f9b2c47245f49"
+    },
+    {
+      "path": "source/evening.py",
+      "sha256": "7ac80dfdb28235683d66d6676bd745a55dd55a5535540afc8c2d0e0730f45b3c"
+    },
+    {
+      "path": "source/flight.py",
+      "sha256": "3204ca33ca3efeb89ba9d6753461b0cd8cd09a2918447dcb5d2c94794d803ecf"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "ccb5e6ed235a2ba574d27b2ad656df7f2e802ab82b864f6c548a5a6886be1431"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "d9689efdfe4935c71d3083bbf395dbae265fc83df23fd7a9f5ae23c9d9aef793"
+    },
+    {
+      "path": "source/settings.json",
+      "sha256": "3621216a826adda946dc8c83f6c811901478881fc9cb1a438c4e9d423f101f2d"
+    }
+  ]
+}

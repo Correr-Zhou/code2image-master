@@ -1,0 +1,74 @@
+{
+  "styleId": "acrylic",
+  "artwork": "showcase.jpg",
+  "sha256": "86f83bb46689d2762da63725d339117676cb603c4b46b9da3bbb0b65d1491f10",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Paint the acrylic surfaces, figures and suspended floats."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Project the shared geometry and compute seeded marks."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "bc3390309492c511222ccfed5f3ae70aab8a523e59b048eb285634956527ac9c"
+    },
+    {
+      "path": "source/floats.py",
+      "sha256": "ebb9a87a43b283f10df83ee5117b3adeebf13963675844cc6902ebf2907b5cd3"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "ec525540406a27ea3fc6f38937eba27198c8f4265ce090a2e384711ae24d1dd8"
+    },
+    {
+      "path": "source/grounds.py",
+      "sha256": "eda3a4b49bba081864d259f27d8bb61fcd618e7a8ecf4fa664869931104f2e7a"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "6c046ca18775b9ed72b4d8b49bef8704ade2304e1d6599fc87b25dace8af4da5"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "1a51db23e81dd926f0b479d4b06645625868fd7538c887a083c44a384afe1c6e"
+    },
+    {
+      "path": "source/people.py",
+      "sha256": "9185630377418c09bd44e421f55fab36936836c73da2648166eca0c59bfc1162"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "d2c274c9bcd0147b750ac710ebc9acac6c0118a5dadf32294c3338f6de544216"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Follow the form with bands of sprayed color
+
+Define the area to be sprayed with a clean contour, reserving the highlight in a separate area or on a mask. Move the spray along the long axis of the curved surface, extending the centerline of the spray pattern. This makes a continuous band of light and shade easier to achieve than a series of circular dabs of equal radius. Spraying from farther away can give a broad feathered edge with a light deposit of paint. Spraying from close up and moving slowly produces a narrow, concentrated band. Repeated light passes gradually darken the areas they cross.
+
+On a metal cup, for example, you can first spray broadly within the outline of the body to darken the side that turns away. Then mask the rim and spray a narrow dark band along its lower edge. When you lift the mask, the band has a crisp edge toward the rim and fades toward the wall of the cup. Narrow the fine band of light with the curvature and let it fade as it leaves the center of the reflection. The cast shadow can be narrow and sharp where the cup touches the ground and broaden with distance.
+
+If every object looks like a glowing sphere, first replace the concentric gradients with spray passes that travel along the surface. Give a hard edge only to the side where something actually blocks the spray. At delivery size, the rim, the turn into shadow on the cup body, and the shadow on the ground should have three distinguishable edges.

@@ -1,0 +1,71 @@
+{
+  "styleId": "ceramic-glaze-relief",
+  "artwork": "showcase.jpg",
+  "sha256": "87b83a204fe32d00eb342ee05c75df3f258cfbcee125110ffc310869af9a1e51",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Model the native relief height field, its carved surfaces, normals, glaze pooling and shared light."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Encode the projected RGB relief as the final full-resolution PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "rendered.png"
+    ],
+    "output": "rendered.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "9771a392694039e16595676cd329e7980be581a0901c1a0446a3799a24226a14"
+    },
+    {
+      "path": "source/fracture.py",
+      "sha256": "e337388ff993a15bbefc3993febd2b79ca0d6b2402ca627c3a8a2ab18866b941"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "8df75dcd202ac25181b85a06355391ebfc08f97fe9673804414f1fdd43d34527"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "730d8e21af4a9bb8c4803d258d7acc713b4b3e6ef434c718fcd4a8e4a6609509"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "219616a1fe8d6ae352ecfe5aa3aedadc210a9d75581d424b496c914b81825bfb"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "042efe411846c0fa16e756e97cafbc04eeea8af22ad058dcd6002715ec98b5f9"
+    },
+    {
+      "path": "source/shading.py",
+      "sha256": "61afa1a5171f08c48323b8d6d1463f1c2a81c4265e3911dfd510a44ed682594f"
+    }
+  ]
+}

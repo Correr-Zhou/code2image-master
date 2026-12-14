@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "mitsuba",
+  "name": "Mitsuba",
+  "aliases": [
+    "Mitsuba rendering"
+  ],
+  "kind": "application",
+  "summary": "Describe light transport with scenes, medium boundaries, refractive BSDFs, and integrators for offline rendering of glass, volumetric scattering, and high-dynamic-range imagery.",
+  "tags": [
+    "physically based rendering",
+    "refraction",
+    "dielectric BSDF",
+    "participating media",
+    "volume path tracing",
+    "medium boundaries",
+    "glass",
+    "volumetric scattering",
+    "path tracing",
+    "index of refraction",
+    "glass refraction",
+    "background transmission",
+    "roughdielectric",
+    "frosted glass"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Mitsuba 3 XML scene or Python scene dictionary",
+    "meshes, textures, media, light sources, and cameras",
+    "variant, integrator, and sampling parameters"
+  ],
+  "outputs": [
+    "HDR film (usually written as OpenEXR)",
+    "render result as a Python array (depending on the current variant)",
+    "raster image file for display (after conversion)"
+  ],
+  "editable": [
+    "XML/scene dictionary, referenced assets, and plug-in parameters",
+    "camera, BSDF, media, lighting, integrator, and sampling configuration"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "Algorithms and plug-ins depend on the variant. Convergence for complex caustics and sampling in media depend on the integrator, geometry, and light paths."
+  ],
+  "sources": [
+    "https://www.mitsuba-renderer.org/",
+    "https://mitsuba.readthedocs.io/en/stable/src/generated/plugins_bsdfs.html",
+    "https://mitsuba.readthedocs.io/en/stable/src/generated/plugins_media.html",
+    "https://mitsuba.readthedocs.io/en/stable/src/generated/plugins_integrators.html"
+  ],
+  "reference": "references/mitsuba.md",
+  "evidence": []
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "miniature-diorama",
+  "name": "Miniature model rendering",
+  "aliases": [
+    "Miniature diorama rendering",
+    "Scale model rendering",
+    "Miniature landscape",
+    "Scale model"
+  ],
+  "summary": "Use model accessories at a common scale, a physical base and the camera's plane of focus to make the set look small enough to sit on a table.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "model scale",
+      "model base",
+      "shallow depth of field",
+      "scale model",
+      "macro photography"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/miniature-diorama/STYLE.md",
+    "techniques": "../styles/miniature-diorama/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Convert the dimensions of doors, steps and accessories to a single model scale. Arrange the models on a base with thickness, then set the focus target and aperture. Deliver the scene with its units marked, the camera position, the model construction script and a still image."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Use a door as a reference to work back to the dimensions of the accessories. Temporarily turn off depth of field to check occlusion, then verify the sharpness of objects at the same depth and the contact shadow at the base."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/last-stop-in-miniature/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

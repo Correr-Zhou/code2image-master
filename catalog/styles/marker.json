@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "marker",
+  "name": "Marker",
+  "aliases": [
+    "Marker illustration",
+    "Marker pen",
+    "Alcohol-based marker",
+    "Alcohol marker"
+  ],
+  "summary": "Broad-tip color bands change direction with the planes. Overlaps deepen when a second stroke goes over dry ink, and the narrow tip picks out structural junctions.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "broad-tip strokes",
+      "stroke overlaps",
+      "transparent color bands"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/marker/STYLE.md",
+    "techniques": "../styles/marker/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Expand the path of the broad chisel tip into a translucent band of color. First composite strokes laid into the same wet area as one layer, then layer separately any strokes laid over dry ink. Deliver an SVG that preserves the stroke direction on each plane, the color codes and the order of overlapping strokes."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Compare a single pass with an overlap made after drying, looking at the value on either side of the join. Reduce the image and check whether a group of side-by-side strokes reads first as a single plane with a common orientation."
+      ]
+    },
+    {
+      "id": "the-wind-through-the-coats",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable directional color bands and grouped marker geometry."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "PNG export using the supplied font subset."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-wind-through-the-coats/evidence.json",
+          "scope": "Original marker illustration, with independent review of the windblown shell, delivery gesture, sleeve separation and ground contacts."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-wind-through-the-coats/evidence.json",
+      "scope": "Original marker illustration, with independent review of the windblown shell, delivery gesture, sleeve separation and ground contacts."
+    }
+  ],
+  "limitations": []
+}

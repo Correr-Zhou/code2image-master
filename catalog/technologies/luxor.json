@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "luxor",
+  "name": "Luxor.jl",
+  "aliases": [
+    "Julia drawing"
+  ],
+  "kind": "library",
+  "summary": "Construct 2D geometry in Julia with points, paths, and local coordinate transforms, and write SVG, PDF, or PNG directly.",
+  "tags": [
+    "Julia 2D drawing",
+    "Luxor.jl",
+    "Julia geometry",
+    "Cairo surface",
+    "geometric construction",
+    "local coordinates",
+    "path filling"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Julia source code and Project/Manifest",
+    "Point coordinates, geometry parameters, fonts, and target dimensions"
+  ],
+  "outputs": [
+    "image/svg+xml",
+    "application/pdf",
+    "image/png (as determined by the Drawing target file)"
+  ],
+  "editable": [
+    "Julia geometric constructions and parameters",
+    "vector paths retained by the SVG/PDF backends"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "Text rendering depends on the fonts. The surface type determines whether vectors remain editable. Filling or stroking usually consumes the current path."
+  ],
+  "sources": [
+    "https://github.com/JuliaGraphics/Luxor.jl",
+    "https://juliagraphics.github.io/LuxorManual/stable/"
+  ],
+  "reference": "references/luxor.md",
+  "evidence": []
+}

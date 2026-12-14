@@ -1,0 +1,19 @@
+{
+  "title": "The Garden of Green Tara",
+  "width": 2560,
+  "height": 1440,
+  "surfaceSeed": 263109,
+  "clothStrength": 0.78,
+  "palette": {
+    "night": "#142e48",
+    "horizon": "#527e85",
+    "water": "#639796",
+    "waterDeep": "#254d55",
+    "skinLight": "#86be8a",
+    "skinMid": "#4c9975",
+    "skinShade": "#276b60",
+    "gold": "#e6bf78",
+    "vermilion": "#be5142",
+    "robeShade": "#842e3a"
+  }
+}

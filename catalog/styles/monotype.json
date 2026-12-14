@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "monotype",
+  "name": "Monotype",
+  "aliases": [
+    "Monotype",
+    "Unique impression",
+    "Single-pull print"
+  ],
+  "summary": "Push or wipe away the ink film on a smooth plate. A single transfer preserves the ridges of displaced ink, wipe marks and uneven ink pickup.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "smooth plate",
+      "ink wiping",
+      "single transfer"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/monotype/STYLE.md",
+    "techniques": "../styles/monotype/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Simulate wiping, pushing and local buildup of ink across a full grayscale ink film. Then transfer the plate image to paper in a single, mirror-reversed impression according to contact pressure. Deliver the ink film before printing, the paths of the pushing and wiping strokes, the pressure mask and a PNG of the impression."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Compare the left–right orientation of the plate and the finished print. Follow one wipe mark and check whether the ink ridge and the thin ink at the end agree with the wiping motion."
+      ]
+    },
+    {
+      "id": "the-tide-erases-the-path",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Compute shared shore relief, directional ink wiping and pressure-dependent transfer."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Create the composited impression and PNG output."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-tide-erases-the-path/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-tide-erases-the-path/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

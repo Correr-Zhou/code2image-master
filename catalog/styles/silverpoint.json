@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "silverpoint",
+  "name": "Silverpoint",
+  "aliases": [
+    "Silverpoint",
+    "Silverpoint drawing",
+    "Silver needle stylus",
+    "Silver-tipped stylus"
+  ],
+  "summary": "A silverpoint stylus leaves fine, light, silver-gray lines on prepared paper. Overlapping the lines and leaving the ground exposed produce a narrow range of values.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "metalpoint stylus",
+      "prepared paper",
+      "fine, close hatching"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/silverpoint/STYLE.md",
+    "techniques": "../styles/silverpoint/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "On a light ground, follow the form with fine, pale gray strokes of nearly constant width. Add a second set of short strokes in selected areas of shadow. Deliver an SVG that preserves the ground color, stroke direction, spacing, and order of overlap."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At actual output size, check the exposed ground on the lit side, the two sets of fine lines in the darks, and the contour edges. The digital drawing only approximates the values of silverpoint on a prepared ground."
+      ]
+    },
+    {
+      "id": "tides-in-a-trace-of-salt",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculate the projected surfaces and silverpoint stroke coverage."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Encode the rendered RGB image and retain its print resolution."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/tides-in-a-trace-of-salt/evidence.json",
+          "scope": "Original silverpoint still life. Independent visual acceptance confirmed the fine strokes around the empty chambers, the supports against the scroll and sheet, and the seaweed crossing the broken shell lip."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/tides-in-a-trace-of-salt/evidence.json",
+      "scope": "Original silverpoint still life. Independent visual acceptance confirmed the fine strokes around the empty chambers, the supports against the scroll and sheet, and the seaweed crossing the broken shell lip."
+    }
+  ],
+  "limitations": []
+}

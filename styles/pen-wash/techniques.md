@@ -1,0 +1,7 @@
+# Decide which edges to draw in line and which to paint in color
+
+In a street-corner scene, first use the pen to locate the turn of the cornice, the junction where a near column overlaps a distant window, and the points where the figures’ feet touch down. Along the long edge between a bright wall and the sky, you can leave short marks at either end and connect them later with a pale wash. Add a small group of hatch marks only where the material or an overlap needs clarification. Vary their spacing according to their position in the scene.
+
+Carry the shadow wash across several windows and wall joints as one continuous shape. Leave areas unpainted to preserve the brightest white of the paper. Once the wash is dry, apply a second glaze in selected areas under the eaves. If you choose waterproof ink, the earlier pen marks should show through the wash. If you deliberately want the ink to bleed, let it spread in the direction of flow only where the water passes.
+
+Inspect that stretch of cornice at delivery size. If the scene looks colored in one compartment at a time, remove a stretch of redundant outline and carry the shadow color across a window frame onto the wall. If the depth of the building becomes unclear, restore one or two dark strokes where forms overlap. In the finished piece, even where part of the roof has no ink line, you should be able to follow the wash to trace the ridge and the turns of the wall.

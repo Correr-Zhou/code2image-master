@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "wgsl-webgpu",
+  "name": "WGSL/WebGPU",
+  "aliases": [
+    "WGSL",
+    "WebGPU",
+    "GPU on the web"
+  ],
+  "kind": "language",
+  "summary": "Defines render or compute stages in WGSL. The WebGPU host binds resources and schedules the work. This suits field calculations on the GPU and multipass compositing.",
+  "tags": [
+    "GPU shader drawing",
+    "compute shader",
+    "bind group",
+    "storage texture",
+    "WebGPU compute",
+    "GPU readback",
+    "procedural patterns",
+    "procedural field"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "WGSL module and JavaScript host",
+    "vertices, uniform/storage buffers or textures",
+    "pipeline layout, workgroups and target format"
+  ],
+  "outputs": [
+    "GPUTexture or GPUBuffer",
+    "presentation on a canvas",
+    "CPU pixel array (obtained by explicit copying and mapping, with optional PNG encoding by the host)"
+  ],
+  "editable": [
+    "WGSL, host code and binding layout",
+    "initial buffers, textures, parameters and dispatch dimensions"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The browser needs access to a GPUAdapter and Device and must support compatible formats. Buffer alignment and usage flags must meet the requirements of the relevant copy operations and shader stages."
+  ],
+  "sources": [
+    "https://www.w3.org/TR/WGSL/",
+    "https://www.w3.org/TR/webgpu/"
+  ],
+  "reference": "references/wgsl-webgpu.md",
+  "evidence": []
+}

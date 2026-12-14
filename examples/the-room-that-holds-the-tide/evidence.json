@@ -1,0 +1,81 @@
+{
+  "styleId": "surreal-illustration",
+  "artwork": "showcase.jpg",
+  "sha256": "85730fcb8744f4f701c1a524df8f21895248b44f1945cb2aacf32ee0c7f88375",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project the room, build the wave field and compute the localized reflected light."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Paint the surfaces, ocean marks and full-resolution image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "paint.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "07ce620cc323c9d419dd8a11334a073e31628b46fae366e9353f9c3c65c5bde7"
+    },
+    {
+      "path": "source/furnishings.py",
+      "sha256": "2e0a8891e5bd5ff13d1cd676ae48c4c9f26684459148b220cc7d046d3d1b3d5a"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "f74f22303aa73fadb256fd0f871f80901d48aef42688b22c93ee9878148669ca"
+    },
+    {
+      "path": "source/hall.py",
+      "sha256": "e4ceac02e534b2c16e2a2bdebf7b196f7dbf141097bbf356f4211bc767b30490"
+    },
+    {
+      "path": "source/joinery.py",
+      "sha256": "2c1e428a65fbfd71cd851d44ac1c56f0bba74c30c728c9b14a6d786684a1252c"
+    },
+    {
+      "path": "source/ocean.py",
+      "sha256": "307951f50628957cc8b2483d97c1c334446ba93a713a3e3f4ecd0f0bdb4704b6"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "b8a73906ac7b6860fe176381e89226fccb741303447b8831780bef8d45fdda99"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "4579d6f30b28731f26d4f57599a7e1112718f136f38a320f31a451bfe338c26c"
+    },
+    {
+      "path": "source/pigment.py",
+      "sha256": "6a7e45bfbfebae531a5650b27a028f06a4b0a7d2ff1e964fc733001f592fe657"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

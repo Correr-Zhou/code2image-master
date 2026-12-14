@@ -1,0 +1,19 @@
+{
+  "width": 300,
+  "height": 94,
+  "leafWidth": 282,
+  "pitch": 78,
+  "rootDepth": 22,
+  "caseDepth": 32,
+  "aisleDatum": 600,
+  "bodyThickness": 4,
+  "bookHingeOffset": 4,
+  "backThickness": 6,
+  "rootToTop": 10,
+  "ground": "#103957",
+  "outline": "#e4eff0",
+  "cyan": "#93c4cf",
+  "fine": "#557f91",
+  "accent": "#ffb65b",
+  "title": "Berth Folio"
+}

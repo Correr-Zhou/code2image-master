@@ -1,0 +1,3 @@
+Create a paper sculpture titled “The Gorge Opens.” A narrow footbridge spans a steep gorge, with the river far below where the folded banks part. Present the gorge as a physical paper object whose folds, cuts and spacing establish its depth. The bridge is the only warm-colored paper in the piece. Make the viewer feel the distance between the rim and the river through the way the paper catches light, and give the bridge a credible footing on both sides. Leave the scene unlettered.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "tibetan-thangka",
+  "name": "Tibetan thangka",
+  "aliases": [
+    "Tibetan thangka painting",
+    "Thangka",
+    "Thangka painting",
+    "ཐང་ཀ"
+  ],
+  "summary": "Arrange the central figure and attendants according to a specific painting school, subject, and iconographic reference. Coordinate the areas of color on the cloth with the linework and the layers of the background.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "iconometric proportions",
+      "hierarchical figure placement",
+      "color on cloth",
+      "outlining color areas"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/tibetan-thangka/STYLE.md",
+    "techniques": "../styles/tibetan-thangka/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use a specified painting school, subject, and iconographic reference to place the central figure, attendants, and key gestures. Build the color areas and outlines from the iconometric grid. Deliver an SVG in which the iconometric guide layer, painted panel, and mounting can each be shown separately, and list the references."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "The proportions, ritual implements, orientation of held objects, and inscriptions need to be verified one by one against the reference for that figure. Then check the hierarchy at the size of the painted panel."
+      ]
+    },
+    {
+      "id": "the-garden-of-green-tara",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original central figure, lotus supports, ornament and painted-cloth landscape."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Render the editable linework and pigment fields."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-garden-of-green-tara/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-garden-of-green-tara/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

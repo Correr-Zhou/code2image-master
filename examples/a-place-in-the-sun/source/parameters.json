@@ -1,0 +1,14 @@
+{
+  "title": "A Place in the Sun",
+  "canvas": [2560, 1440],
+  "paper": "#f5ead5",
+  "seed": 46271,
+  "camera": {"azimuth": 38, "elevation": 24},
+  "frames": [
+    {"x": 18, "width": 397, "scale": 174, "origin_x": 267, "ground_y": 528, "chair_x": -0.31, "chair_tilt": 0, "ray": [-0.342, 0.19]},
+    {"x": 425, "width": 320, "scale": 177, "origin_x": 150, "ground_y": 536, "chair_x": 0.36, "chair_tilt": 18, "ray": [-0.342, 0.19]},
+    {"x": 755, "width": 427, "scale": 205, "origin_x": 103, "ground_y": 503, "chair_x": 0.82, "chair_tilt": 0, "ray": [-0.59, 0.16]}
+  ],
+  "palette": {"ink":"#263943","apron":"#28647a","apronD":"#1c4a60","scarf":"#d5613b","coat":"#476f68","coatD":"#314f50","beret":"#a34d37","wood":"#ac5436","woodS":"#72504e","cane":"#e3a657","skinR":"#e5ab85","skinW":"#ac674a","floor":"#f5ca85","shade":"#a5b4bb","wall":"#ffe0a1","shadowwall":"#9eafa9","frame":"#335b5a","glass":"#294b50"},
+  "print_grain": 3.8
+}

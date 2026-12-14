@@ -1,0 +1,83 @@
+{
+  "styleId": "crayon",
+  "artwork": "showcase.jpg",
+  "sha256": "6f9ad44eb9c5495c88b15ccb47c8131535b9e799d9f6755394501f12c31258b7",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draws the original contours, directional wax marks, masked layers and publication PNG."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Calculates scene projection, aperture and shadows, transfer of pressure to paper tooth, and native plant geometry."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "render.py",
+      "--output",
+      "render.png"
+    ],
+    "output": "render.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "bb35a5a13ddab65cd2f02ac1cf9b698082da544f7ab0ec27640c6042baa6d30b"
+    },
+    {
+      "path": "source/greenhouse.py",
+      "sha256": "00ee89f1f9f6e4ea08bc5d5fd0d4d5b668a0c062467011ada23941b9b6746d7c"
+    },
+    {
+      "path": "source/light.py",
+      "sha256": "2140651f21a86be71fc8a8a931bf4922954ca3c6c5d85e54a3115b8c366f848f"
+    },
+    {
+      "path": "source/opening.py",
+      "sha256": "a59cab2f61581022e825a1dfcfb15ea01972d08851130bc7a5dda93e4b260399"
+    },
+    {
+      "path": "source/painting.py",
+      "sha256": "8eab0acde682261d2117930462a063aec6ae87ccfd957807870bda9fe2c2d0e9"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b2d23ac856202f4cd5449c74d57fc45f7880dc922300e342f8ee189e657b52d0"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "fe45f28c236f1491d9635ce2219c99e546ed52d59f10fa7e8c04fc2587246376"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "c3a40cfee3574218f23f1b2430aec57389057b4dbecdf912a20fa85023ce1da8"
+    },
+    {
+      "path": "source/wax.py",
+      "sha256": "c602d2c7f4a2356e4149e3a3b978188834be79e2a8376432d4f9bdd3de50b635"
+    }
+  ]
+}

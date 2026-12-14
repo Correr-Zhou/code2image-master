@@ -1,0 +1,17 @@
+{
+  "camera": [
+    9,
+    13,
+    74,
+    652,
+    392
+  ],
+  "masonry": {
+    "span": 2.92,
+    "rise": 2.93,
+    "ring": 0.49,
+    "half_length": 7.55,
+    "depth": 0.92
+  },
+  "drawing_stage": "detail"
+}

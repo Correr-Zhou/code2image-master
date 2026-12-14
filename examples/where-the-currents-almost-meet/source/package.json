@@ -1,0 +1,9 @@
+{
+  "name": "tidal-throat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original editable ocean current field drawing",
+  "scripts": { "render": "node render.cjs final.png" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

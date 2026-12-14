@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tikz",
+  "name": "TikZ/PGF",
+  "aliases": [
+    "TikZ",
+    "PGF",
+    "drawing in TeX"
+  ],
+  "kind": "library",
+  "summary": "Draws vector graphics in a TeX document using named coordinates, paths and node anchors, with typography that matches the body text.",
+  "tags": [
+    "TeX publication drawing",
+    "equation typesetting",
+    "mathematical diagrams",
+    "node anchors",
+    "vector graphics for publication",
+    "TeX diagram"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "TeX source code",
+    "tikzpicture",
+    "fonts, libraries and data"
+  ],
+  "outputs": [
+    "vector graphics in a PDF (usually produced by a TeX engine)"
+  ],
+  "editable": [
+    "TeX source code",
+    "named coordinates, nodes and styles"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Results depend on the TeX engine and packages in use. Documents containing Chinese text also require appropriate fonts and typesetting settings."
+  ],
+  "sources": [
+    "https://tikz.dev/",
+    "https://tikz.dev/tikz-shapes"
+  ],
+  "reference": "references/tikz.md",
+  "evidence": []
+}

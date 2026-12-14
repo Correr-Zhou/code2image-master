@@ -1,0 +1,79 @@
+{
+  "styleId": "mezzotint",
+  "artwork": "showcase.jpg",
+  "sha256": "ae25252ae227bbba36d0d45a821f809005002690e22a8fd87af908d2d6f4787f",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Generate surface lighting and simulate scraping and burnishing with a native C++ rasterizer."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Composite tonal fields and output the finished impression."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "629f9594fce82a47f40abccab0bb7222ee717a499dc92282d8fb0c18e2394801"
+    },
+    {
+      "path": "source/engraving.py",
+      "sha256": "c8f94e4925391c312ff1cf52e709a7f18edad821d4e517bb5e20e4629456586a"
+    },
+    {
+      "path": "source/finish.py",
+      "sha256": "27d4c29983bd2885688e0a942d4a2329d752d3422821a2a991f119bbd72db5ce"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "0d04de4f09e9c9bfb14192b0976e98298e0303fe1ec05b16bfabba94985c6cf8"
+    },
+    {
+      "path": "source/light.py",
+      "sha256": "20e600ea3c1c604d42b6cfbc372b5e297d759d00460bf5a4fc2afc0fb0ec1761"
+    },
+    {
+      "path": "source/movement.py",
+      "sha256": "802e7d84e2cf5126f8db889a026d40dbe359d142fafeb087947f011b4d482b14"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "62f79820ff4976c7bfdc6e9bc8b2ae6ae474d56964d26bcc390cc9b2a07d3b61"
+    },
+    {
+      "path": "source/raster.cpp",
+      "sha256": "fb751e300a1eebfaecd6aabf47410343f09a7e2fc6dbb740896fa293e051d38e"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "77e06a99e18b3093fed9ead3157672cf24dfde7f11420fb25749813cdacdfe81"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "73f7684cddc4ad9223740be06dfd028a5b332b818c5a82a17b141f63a56becc4"
+    }
+  ]
+}

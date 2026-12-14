@@ -1,0 +1,66 @@
+{
+  "styleId": "de-stijl",
+  "artwork": "showcase.jpg",
+  "sha256": "fc0bb3477d5838f7b306ce72bf683fe122a0703370ec4020e3de240e61a3b501",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Rasterize the rectangular color planes and snap their shared edges to the output pixels."
+    },
+    {
+      "id": "svg",
+      "role": "support",
+      "purpose": "Preserve the editable orthogonal planes and divisions."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "draw.py",
+      "--output",
+      "rendered.png"
+    ],
+    "cwd": "source",
+    "output": "rendered.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c7c4e4730e3167e2eda320d950dd019e949d5dd72d9e15d1b48e9f5d52a93721"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "c23a58e2611817fa8d21416d92e77b7b8bee20faad72901add1dc7dfe6dfc347"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b12ef5ea8e618461bfd3910597d3c2df19fcf8bc6677341ffc22f6c96be76f3b"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "65eeaf46c99ca7d330f96a0e4ffd9b81785b3a45f1cffde4a933dad8465b856c"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 draw.py --output vector.png --svg the-open-interval.svg"
+    ],
+    "files": [
+      {
+        "path": "the-open-interval.svg",
+        "sha256": "f0b69af1d29040dd3d854d8cbdc9a5694b8daf199838296ff4636461cc6bc597"
+      }
+    ]
+  }
+}

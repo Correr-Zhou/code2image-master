@@ -1,0 +1,48 @@
+{
+  "styleId": "voronoi",
+  "artwork": "showcase.jpg",
+  "sha256": "1de05cbed6756a2841b78632a88ef74b265ecfde3e6374b3afbee30f07cecfc8",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Rasterize canonical shared curved edges, clip the procedural inlays and export the native image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "tide.py",
+      "tide.png"
+    ],
+    "cwd": "source",
+    "output": "tide.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "f155693907dabd9e283f486646a0a7770fd3705360aa97fed42fed15a3b1fff6"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5a7b7ab421fdd86b4aa13f7e9eeb259e045742dd05a32b6fb71247bbcfbc5ed9"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "65eeaf46c99ca7d330f96a0e4ffd9b81785b3a45f1cffde4a933dad8465b856c"
+    },
+    {
+      "path": "source/tide.py",
+      "sha256": "32f318fe19d161d8b6d13539da7e165b90968c5bf928b716a108859d7197ac39"
+    }
+  ]
+}

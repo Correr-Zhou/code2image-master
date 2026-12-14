@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "chalk-drawing",
+  "name": "Chalk drawing",
+  "aliases": [
+    "Chalk drawing",
+    "Chalk sketch",
+    "White chalk drawing"
+  ],
+  "summary": "The paper color supplies the midtone. The side of the chalk leaves broad marks, and its narrow edge picks out places where the form turns into the light.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "toned paper",
+      "white chalk highlights",
+      "rubbing with the side of the chalk"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/chalk-drawing/STYLE.md",
+    "techniques": "../styles/chalk-drawing/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Use toned paper as the midtone. Stamp both broad marks from the side of the chalk and narrow marks from its edge, orienting the marks to match the way the chalk is held. Use a paper-tooth mask to break the marks where contact is light. Deliver the stroke sheet, paper ground, mask and composited PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Look at the broad lit plane, the gap of paper color and the narrow bright ridge at the end of the same turn in the form. Reduce the image and check whether the joint or the surface of the object is still legible."
+      ]
+    },
+    {
+      "id": "a-constellation-in-cold-storage",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Soft chalk strokes, directional chalk ridges, masks and final composition."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Seeded paper tooth, pigment fields, spatial projections and lighting."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-constellation-in-cold-storage/evidence.json",
+          "scope": "Original toned-paper chalk drawing, with independent review of the light path, wet leaves and the supported flower stems."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-constellation-in-cold-storage/evidence.json",
+      "scope": "Original toned-paper chalk drawing, with independent review of the light path, wet leaves and the supported flower stems."
+    }
+  ],
+  "limitations": []
+}

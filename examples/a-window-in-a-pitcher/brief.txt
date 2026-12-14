@@ -1,0 +1,3 @@
+Create an original glass-and-water still life titled “A Window in a Pitcher.” A thick-walled clear pitcher, partly filled with water, sits where a window casts its light. Beyond it, a simple cobalt window grille or striped card is recognizable in open view and visibly bends as seen through the dry and filled parts of the vessel. Make its rim, wall thickness, waterline, and handle read independently, and let the displaced blue pattern and gathered light make looking through the pitcher feel like discovering another window. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

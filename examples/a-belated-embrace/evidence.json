@@ -1,0 +1,78 @@
+{
+  "styleId": "continuous-line",
+  "artwork": "showcase.jpg",
+  "sha256": "e974a4dc6d6eefe1866c658419b76540eb717f22416678be3a245e0f7a02a488",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "One continuous Bézier path, revisiting existing strokes where the pen must return."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the native SVG to match the editable drawing."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/draw.mjs",
+      "sha256": "9376914a9bafc87ea80f0c415911d744adb41a4387c856c66dc324d365fd36a0"
+    },
+    {
+      "path": "source/linework.mjs",
+      "sha256": "d9f094047eff806c3cadbbe4abb5d0de15f1535b037d88e7907ccf96f271eb8d"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "1bc627c1a99c6bcf6be25c3bf25eb414829cb248a746028833152d82e4993ecd"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "c12773ed99d99053378a95042da54419c8ccb269302b7682b3e31d01b7a8781d"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5b4cdd32d80b8bb70148654649ebee638c3fd551abdadb7f83b7b379569a114f"
+    },
+    {
+      "path": "source/pen.mjs",
+      "sha256": "dfc15d3df793b7ef7a8596edf8b2b8b32a7bd5c3c377e35ae7a2f6a5a2822415"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "97c3e31496c088b1e123ea324d705dae1650e7dabfd50f27307c648b89ef3043"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 render.py --output final.png"
+    ],
+    "files": [
+      {
+        "path": "final.svg",
+        "sha256": "22c2517597d2542c62fa67fe5dfcf817652e847be47b9077b15106ce89281f1c"
+      }
+    ]
+  }
+}

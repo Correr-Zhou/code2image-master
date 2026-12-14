@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "silhouette-narrative",
+  "name": "Narrative silhouette illustration",
+  "aliases": [
+    "Narrative silhouette illustration",
+    "Silhouette storytelling",
+    "Silhouette stories"
+  ],
+  "summary": "Use character profiles, open spaces between limbs, and points where contours touch to make relationships and actions clear through solid-color shapes.",
+  "tags": {
+    "domain": [
+      "illustration"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "outer contour",
+      "negative spaces",
+      "side profile",
+      "overlapping contours",
+      "silhouette shapes"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/silhouette-narrative/STYLE.md",
+    "techniques": "../styles/silhouette-narrative/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw each character and key prop as a separate solid silhouette. Describe the action through the negative spaces between silhouettes and the notches where forms meet. Deliver an SVG that preserves the figure paths, stacking order, and contact points."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At target size, look only at the solid-color silhouettes. Check where hands meet props, which way each figure faces, and the narrowest gaps between limbs."
+      ]
+    },
+    {
+      "id": "the-third-dancer",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original jointed silhouettes, authored shadow contours and the illuminated rehearsal room."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-third-dancer/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-third-dancer/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

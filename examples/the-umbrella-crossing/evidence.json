@@ -1,0 +1,94 @@
+{
+  "styleId": "screenprint",
+  "artwork": "showcase.jpg",
+  "sha256": "d052cc7af72778f98a9cdd18e69cd6045a200b074df88d8cd9de2aac8bae032c",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Generate aligned spot-color stencil shapes and narrow reverses."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Render the spot-color plate artwork at QHD."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "8c4270aa517cf8f5b1e1f6f214e5dc9c84289ee257501e0438959e2e6cd4578d"
+    },
+    {
+      "path": "source/figure.py",
+      "sha256": "d2eb4ddd6b3d29b0db40a347194e772e5ce40a04879a70135cba140e37090bee"
+    },
+    {
+      "path": "source/model.py",
+      "sha256": "f3d1dfd5c7d5e5a0b666beb103de891e6cf20b4a9c42c6072ada2a8b46245526"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "402e69302cbd52ff9ccb326b718eeb3801140ac0802eee0050df649f8212ff93"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "2a2f175ed7679a7b29df155e72025ae5d40d8a3869df4c8f2d0f4034a6108a5e"
+    },
+    {
+      "path": "source/painting.py",
+      "sha256": "2b3777a7819ca43835104fc694248c7c90d573f416e987a542a2ab7eceab16ef"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "69b205f8b175edc4304c13970eeced4bab06e2501808694f8e86d6e5b6ed27a1"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "adcab0a02aaf8d8096f9e4144345379c158c9bc73dc036f47886e8f2d4db06d6"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "24733e86e669e091060ccfa1f5447fc33841031450caed00506f567398fbb773"
+    },
+    {
+      "path": "source/street.py",
+      "sha256": "baf888e96edc95ff1c8d5f10e5dfd3e35b12f3f0e6e03ff72468818ee38dda48"
+    },
+    {
+      "path": "source/umbrellas.py",
+      "sha256": "afd8065699e2ec02df56d22171f2f8afeb2d1fdc1cb720c6d2f2b3e24a460b7c"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B render.py vector.png --svg crossing.svg"
+    ],
+    "files": [
+      {
+        "path": "crossing.svg",
+        "sha256": "c49aa458974b315aa5fab83a6fe21abe74fd282db6b81b352c42f6533bc67be5"
+      }
+    ]
+  }
+}

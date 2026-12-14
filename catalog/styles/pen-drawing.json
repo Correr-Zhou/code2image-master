@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "pen-drawing",
+  "name": "Pen drawing",
+  "aliases": [
+    "Pen drawing",
+    "pen and ink",
+    "Fountain pen"
+  ],
+  "summary": "Use line weight, structural lines, and directional hatching to describe form and material.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "hatching",
+      "line hierarchy",
+      "pen hatching",
+      "reserved white space"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/pen-drawing/STYLE.md",
+    "techniques": "../styles/pen-drawing/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "spring-beneath-the-bridge",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable paths and grouped pen marks."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "PNG rasterization from the editable SVG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/spring-beneath-the-bridge/evidence.json",
+          "scope": "Original SVG pen drawing of a railway bridge and swallows, with independent review of silhouettes, support and the nest opening."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/spring-beneath-the-bridge/evidence.json",
+      "scope": "Original SVG pen drawing of a railway bridge and swallows, with independent review of silhouettes, support and the nest opening."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

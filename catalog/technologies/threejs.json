@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "threejs",
+  "name": "Three.js",
+  "aliases": [
+    "threejs",
+    "three",
+    "3D web graphics",
+    "WebGL3D"
+  ],
+  "kind": "library",
+  "summary": "Builds browser-rendered 3D scenes from meshes, cameras, materials and lights.",
+  "tags": [
+    "3D",
+    "WebGL",
+    "WebGPU",
+    "three-dimensional",
+    "testing camera positions",
+    "orthographic camera",
+    "contact shadows",
+    "isometric projection",
+    "camera blocking",
+    "multiple viewpoints",
+    "isometric view"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript source",
+    "geometry",
+    "materials"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "source",
+    "scene",
+    "camera",
+    "materials"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "The earlier environment self-check covers a basic Three.js 0.187.0 scene rendered with WebGL and read back from the canvas.",
+    "Retain the original scene to change the camera, materials or lighting. Pixel output may vary across GPUs and browsers."
+  ],
+  "sources": [
+    "https://raw.githubusercontent.com/mrdoob/three.js/dev/README.md"
+  ],
+  "reference": "references/threejs.md",
+  "evidence": [
+    {
+      "path": "../scripts/conda/probe.mjs",
+      "scope": "Environment self-check code for a WebGL box, perspective camera and center pixel readback in Three.js."
+    }
+  ]
+}

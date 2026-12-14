@@ -1,0 +1,3 @@
+Render an original modular 3D game environment titled “The Waystation Above the Cloudline.” An unmanned cableway transfer platform hangs just above a cloud sea. Build the station from a compact kit of reusable deck bays, railings, stairs, support frames and light fixtures. The scene should suggest a playable route from the exposed arrival deck to a sheltered gate through architecture, elevation and light. Let the last sliver of sun make the station feel both fragile and useful. A compact set of simple forms is enough. Use no people, visible user interface, or lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "memphis-design",
+  "name": "Memphis design",
+  "aliases": [
+    "Memphis design",
+    "Memphis Milano",
+    "Memphis style"
+  ],
+  "summary": "Build a visual hierarchy with exaggerated shapes, contrasting pops of color and localized repeating patterns. Give the asymmetrical silhouette a clear point of support.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "pattern fills",
+      "laminate patterns",
+      "asymmetrical silhouettes",
+      "clashing scales"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/memphis-design/STYLE.md",
+    "techniques": "../styles/memphis-design/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Establish the visual center of gravity with a few asymmetrical areas of solid color. Then define a repeat unit, scale and clipping boundary for each surface. Deliver an editable SVG containing the pattern definitions, palette and main silhouette."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Hide the patterns to check whether the large shapes hold together. Then check whether the densest pattern differs enough in scale from both the title and the adjacent large blocks of color."
+      ]
+    },
+    {
+      "id": "side-b",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the record’s changing planar silhouettes, the graphic patterns, and the native lettering."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/side-b/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/side-b/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

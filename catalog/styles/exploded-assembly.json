@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "exploded-assembly",
+  "name": "Exploded assembly drawing",
+  "aliases": [
+    "Exploded view",
+    "Exploded assembly drawing",
+    "Exploded diagram"
+  ],
+  "summary": "Separate mating parts along their actual paths of disassembly and reassembly. Preserve each part's orientation, connection axis, subassembly membership, and relationship to its mates when reassembled.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "mating axis",
+      "assembly sequence",
+      "part leader lines",
+      "exploded diagram"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/exploded-assembly/STYLE.md",
+    "techniques": "../styles/exploded-assembly/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "freecad",
+          "role": "primary",
+          "purpose": "First build the numbered parts in their assembled positions. Use parameters to control how far each part moves along its mating axis, then project the exploded view onto the drawing sheet. Deliver the FCStd file, the part number table, and the drawing."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Set the separation distances to zero and recheck the mating holes and shafts, which assembly each part belongs to, and the leaders on the drawing. Then check for occlusion and verify the part numbers along the direction of reassembly."
+      ]
+    },
+    {
+      "id": "the-lens-comes-apart",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project native 3D mesh geometry, calculate normals, Fresnel transmission, material response and cast shadows."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw assembly guides and labels, antialias the plate and encode the final PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-lens-comes-apart/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-lens-comes-apart/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

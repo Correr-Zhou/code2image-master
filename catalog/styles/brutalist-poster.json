@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "brutalist-poster",
+  "name": "Brutalist poster",
+  "aliases": [
+    "Brutalist poster",
+    "Brutalist graphic design",
+    "Brutalist-style poster"
+  ],
+  "summary": "Expose the text blocks, columns, and seams. Use pronounced differences in scale and hard-edged crops while keeping the actual information readable.",
+  "tags": {
+    "domain": [
+      "typography"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "heavy display type",
+      "exposed grid",
+      "cropping",
+      "hard-edged columns"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/brutalist-poster/STYLE.md",
+    "techniques": "../styles/brutalist-poster/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "html-css",
+          "role": "primary",
+          "purpose": "Use CSS Grid to give the actual title, explanatory text, and narrow-column information hard boundaries. Apply clipping only to the designated text blocks. Deliver HTML/CSS that retains the original wording and font declarations, along with a preview at the fixed poster size."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the cropped edges with the intended font and poster dimensions. Verify that the key words in the title, the date, the location, and the reading order all remain intact."
+      ]
+    },
+    {
+      "id": "after-the-factory",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the oversized lettering, sharply clipped waveform and event information."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/after-the-factory/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/after-the-factory/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

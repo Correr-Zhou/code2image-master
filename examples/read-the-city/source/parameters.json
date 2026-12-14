@@ -1,0 +1,103 @@
+{
+  "canvas": {
+    "width": 2560,
+    "height": 1440,
+    "viewBox": [
+      0,
+      0,
+      1280,
+      720
+    ]
+  },
+  "palette": {
+    "paper": "#f3f0e7",
+    "ink": "#171917",
+    "vermilion": "#f04627"
+  },
+  "typeface": "Liberation Sans",
+  "title": {
+    "words": "READ THE CITY",
+    "x": 39,
+    "baseline": 166,
+    "size": 166,
+    "weight": 700,
+    "tracking": -7.4,
+    "opticalShifts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ]
+  },
+  "topic": {
+    "lines": [
+      "WAYFINDING",
+      "AFTER DARK"
+    ],
+    "x": 253,
+    "baseline": 254,
+    "leading": 52,
+    "size": 56,
+    "weight": 700,
+    "tracking": -1.3,
+    "opticalShifts": [
+      [
+        0,
+        0.6,
+        0.8
+      ],
+      [
+        0,
+        0,
+        0.8
+      ]
+    ]
+  },
+  "route": {
+    "startY": 215,
+    "center": [
+      255,
+      429
+    ],
+    "outerRadius": 192,
+    "lanes": 4,
+    "pitch": 40,
+    "width": 26,
+    "endX": 780,
+    "arrow": {
+      "length": 29,
+      "height": 15,
+      "inset": 13
+    }
+  },
+  "event": {
+    "x": 815,
+    "right": 1231,
+    "ruleWeight": 2.3,
+    "date": {
+      "words": "12 NOVEMBER · 19:30",
+      "inset": -2,
+      "belowRule": 52,
+      "size": 36,
+      "weight": 700,
+      "tracking": -0.55
+    },
+    "place": {
+      "words": "CIVIC DESIGN FORUM",
+      "inset": -2,
+      "belowRule": 96,
+      "size": 34,
+      "weight": 400,
+      "tracking": -0.35
+    }
+  }
+}

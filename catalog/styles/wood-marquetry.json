@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "wood-marquetry",
+  "name": "Wood marquetry",
+  "aliases": [
+    "Wood marquetry",
+    "Veneer inlay",
+    "Wood veneer inlay",
+    "Patterned wood inlay"
+  ],
+  "summary": "On a flush veneer surface, the values of different wood species, the seams between pieces, and deliberately chosen grain directions take the place of drawn outlines.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "shared-edge joints",
+      "veneer selection",
+      "cropping the grain pattern",
+      "changes in grain orientation"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/wood-marquetry/STYLE.md",
+    "techniques": "../styles/wood-marquetry/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svgwrite",
+          "role": "primary",
+          "purpose": "Build each veneer piece’s clipping path from shared vertices. For each numbered piece, independently frame and rotate a sample of the same source wood grain. Mirror the grain for bookmatched pieces. Deliver the svgwrite source code, a table of grain selections, and an SVG in which each piece can be edited individually."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Follow the seams to check that the pieces fit together flush. Then check at thumbnail size that the grain direction on each side of a bookmatch and the outline of the subject are still clear."
+      ]
+    },
+    {
+      "id": "the-house-above-the-ravine",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project the terrain, build each directional grain field and calculate the natural values of the veneer cuts."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Rasterize the fitted veneer outlines and encode the full-resolution PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-house-above-the-ravine/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-house-above-the-ravine/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

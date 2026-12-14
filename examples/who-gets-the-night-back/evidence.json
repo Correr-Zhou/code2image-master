@@ -1,0 +1,102 @@
+{
+  "styleId": "isotype",
+  "artwork": "showcase.jpg",
+  "sha256": "d7fbe3c98de796f5447ff479811e3f4e6bfecc10114dc8c049971ed4f33274d8",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable vector lettering, town panorama and repeated data symbols."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterizes the native SVG with bundled typefaces."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "rendered.png"
+    ],
+    "output": "rendered.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "6f9c43fa5366385d6293aba984af6df28325556e7486aff467443ecc0103f7ce"
+    },
+    {
+      "path": "source/drawing.cjs",
+      "sha256": "8565bc408ebc79e4579cde08b141361e1295bc89693d420aeac6f9915c44d619"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "4dba828654f3a573700c9a8d130818e1c6bf32e686b3cc969d5a30dfec144e45"
+    },
+    {
+      "path": "source/fonts/LICENSE.txt",
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "source/fonts/ORIGIN.md",
+      "sha256": "41afcd830b50caa7c9159153a2f98f619e3800d3fcb299f2728e95cb1174b1d6"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "a2383fca79035e98dfc409b5519951129261aa38f965db97122e8ebac3aaa39c"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "b569440bea432837aab9e4fd656ff63ebb1cd04bd00f2324acf15f550659311b"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "7a0d7d997d967371b5aef52afac2eface20cfecef5baaf39e9b162c2ec73013c"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "6ef97935bcbf93260bf00fed61046d9fa3c6074a5bd00d3150497212af6ebe32"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png poster.svg"
+    ],
+    "files": [
+      {
+        "path": "poster.svg",
+        "sha256": "58e340bef06adb55418c6d0b725fc9b7f91deed762dce3d7f291480d8fc1a708"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/fonts/LiberationSans-Bold.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Bold.ttf",
+      "sha256": "3973aa5054fb467dd5627245d3dc82e37bf16fe075756156a570455871351582"
+    },
+    {
+      "path": "source/fonts/LiberationSans-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Regular.ttf",
+      "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144"
+    },
+    {
+      "path": "source/fonts/LiberationSerif-Italic.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-Italic.ttf",
+      "sha256": "eaeaf7f2b12544ecde64290c1fa7ec403ff70fd58b313637b265400b20249242"
+    }
+  ]
+}

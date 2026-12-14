@@ -1,0 +1,3 @@
+Create a flat, unlettered Op art composition titled “The Still Point.” Establish a regular field that appears to buckle or pass around a visually calm opening. Let precisely controlled changes in spacing, curvature or phase produce the effect. The apparent deflection should be legible across the landscape canvas without depending on animation or a rendered object.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

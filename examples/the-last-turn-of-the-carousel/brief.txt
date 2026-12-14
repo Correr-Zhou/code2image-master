@@ -1,0 +1,3 @@
+Create an airbrush illustration titled “The Last Turn of the Carousel.” A painted enamel carousel horse has come to rest while the lights around the pavilion are being turned off. A few bulbs still illuminate the glossy horse, and the next part of the circular row has gone dark. Make the horse feel like an object whose buoyant motion has just ended. Let the polish, reflected light, and different qualities of edge carry the mood without adding lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

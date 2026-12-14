@@ -1,0 +1,12 @@
+{
+  "title": "The Winter Conservatory",
+  "seed": 18471,
+  "paper": "#f6efdf",
+  "ink": "#282a24",
+  "plate": "#eee7d6",
+  "camera": {"eye": [0.57,1.40,-3.75], "aim": [-0.40,1.89,4.9], "focal": 1080},
+  "palm": {"crown": [-2.0,2.34,1.43], "foot": [-2.36,0.27,1.35], "pinnae_per_side": 27, "low_frond_rise": 0.61},
+  "architecture": {"gate_center": 0.72, "gate_radius": 0.78, "gate_depth": 3.65, "gate_spring": 1.82, "bay_spacing": 2.45},
+  "light_shear": [-0.55,0.52],
+  "paper_grain": 1.65
+}

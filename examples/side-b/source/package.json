@@ -1,0 +1,8 @@
+{
+  "name": "side-b-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original editable vector artwork for Side B",
+  "scripts": { "render": "node render.cjs" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

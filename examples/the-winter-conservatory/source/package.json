@@ -1,0 +1,8 @@
+{
+  "name": "the-winter-conservatory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rasterizer for the editable intaglio plate",
+  "engines": {"node": ">=18"},
+  "dependencies": {"@resvg/resvg-js": "2.6.2"}
+}

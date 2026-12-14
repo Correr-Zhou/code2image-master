@@ -1,0 +1,75 @@
+{
+  "styleId": "exploded-assembly",
+  "artwork": "showcase.jpg",
+  "sha256": "7f7d999a6f0a4ea82224227a19f29b88a595357cca3abdf3fd3986d3a505659f",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project native 3D mesh geometry, calculate normals, Fresnel transmission, material response and cast shadows."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw assembly guides and labels, antialias the plate and encode the final PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "lamp.py",
+      "lamp.png"
+    ],
+    "output": "lamp.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "fcac2c4f00ebaa6fe0c91b64487c5da2c37fda477c7e627b02f098348cd50b48"
+    },
+    {
+      "path": "source/font_assets.py",
+      "sha256": "49d59f1106353c354c8cfc4dc712cabc729ccd42d1ad447e873944b74bb6ebd4"
+    },
+    {
+      "path": "source/lamp.py",
+      "sha256": "fb900b83f1684dac8a92cbc1e3aa073dfc0c5c5ab9b09b03a5545f1517e326ac"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "1a253cf4791bca6ab79edfc6c2fa4138a7b5a5ec8a1af9bc13efd965b81cbde3"
+    },
+    {
+      "path": "source/raster.c",
+      "sha256": "e201c501577e2fdc95261a4709741103aaa17bb881ce7b6e1fe685063623f5e2"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ],
+  "sharedFonts": [
+    {
+      "path": "source/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    }
+  ]
+}

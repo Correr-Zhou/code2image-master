@@ -1,0 +1,91 @@
+{
+  "styleId": "gond-painting",
+  "artwork": "showcase.jpg",
+  "sha256": "8320f99974f6db78038204b4de034101ffb58c218f507a9de587bce545b35e90",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original fish silhouettes and form-following families of marks."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable shapes and intervals."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "--output",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "167b4ea79696789fc32de73aaadd107499eb4e255f5b8a9431c03024f7a86ace"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "4e7d396551e5532a910679bfe8423f231181445fe3249c524bb45526761cc7dc"
+    },
+    {
+      "path": "source/marks.py",
+      "sha256": "bb0bd51da7334cc8a20ca9aa7a6dc70e43c2212de61dadc78856d43e45e0d556"
+    },
+    {
+      "path": "source/ornament.py",
+      "sha256": "57e87569dbb8c7d929f6085b2d6c7e115a60df0a474ebe7175eef5d2162268b7"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "3e13dd4ed582d0a45da478bde1ec14e6bde692a62c494a9116452af6ad5dc489"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "04beee644bb70aa84b1e2d7a8fdb36f51258383a64b62ef6ad0082c69f310414"
+    },
+    {
+      "path": "source/picture.py",
+      "sha256": "d4e3f5b07387c4c25ea625a0eb0df8d60a918e6400a1436cb1f81d272e158429"
+    },
+    {
+      "path": "source/render-svg.cjs",
+      "sha256": "9b37fff16f835d5c8a690a88fce903e859634c85df0a03646011c45bc6d495f1"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "457979984beabcdcd9a19581d80a6b50b5baff0160371808718740e6ce1aedd1"
+    },
+    {
+      "path": "source/river.py",
+      "sha256": "5a0a867a482d970c67b39eee62243598823f32291bcc1acb8ef9f91c76d17b68"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B render.py --output vector.png --svg artwork.svg"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "3d995ab7a04d183902dfcfc201d9e1f3f38c4625c89190adedd0a2cd558bf2d5"
+      }
+    ]
+  }
+}

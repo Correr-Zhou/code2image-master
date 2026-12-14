@@ -1,0 +1,20 @@
+{
+  "canvas": [2560, 1440],
+  "view": [1000, 562.5],
+  "coreRadius": 0.272,
+  "origin": [545, 265],
+  "scales": [399, 311],
+  "shear": 0.17,
+  "tilt": 0.193,
+  "basinWidths": [0.81, 0.88],
+  "basinSpreads": [0.33, 0.4],
+  "water": ["#0a1b29", "#0c1d29", "#101e29"],
+  "currents": [
+    {"name":"northern current","deep":"#235168","mid":"#44949f","bright":"#b3e7d9","flash":"#d8f2d9"},
+    {"name":"southern current","deep":"#594857","mid":"#b66d52","bright":"#f6bd83","flash":"#ffdfaf"}
+  ],
+  "seedPlacement": {"randomSeed":2849,"families":112,"minimumFlux":0.011,"spacing":0.0076},
+  "samplingStep": 0.006,
+  "inkStrength": 1,
+  "suspendedMarks": 1
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "acrylic",
+  "name": "Acrylic painting",
+  "aliases": [
+    "Acrylic painting",
+    "Painting in acrylics",
+    "Acrylic"
+  ],
+  "summary": "Once the ground color dries, the boundaries between layers are distinct. Glazing, drybrushing, and opaque overpainting each change the local shapes in a different way.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "hard-edged overlaps",
+      "transparent glazing",
+      "drybrushing"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/acrylic/STYLE.md",
+    "techniques": "../styles/acrylic/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Paint the ground color, transparent glaze, and opaque overpainting as three layers in the order the strokes are applied. Save a separate mask showing where the ground comes through the drybrush strokes. Deliver a PNG for each layer, the compositing script, and the finished image."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At a single overlap, check whether the glaze preserves the values underneath, whether the opaque paint cuts off the strokes beneath it, and whether the ground shows through the drybrushing in the direction of the stroke."
+      ]
+    },
+    {
+      "id": "the-pool-in-winter",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Paint the acrylic surfaces, figures and suspended floats."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Project the shared geometry and compute seeded marks."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-pool-in-winter/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-pool-in-winter/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

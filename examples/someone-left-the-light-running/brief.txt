@@ -1,0 +1,3 @@
+Draw a wordless, strictly black-and-white film noir comic illustration titled “Someone Left the Light Running.” Late at night a streetcar inspector stands inside an empty depot. A single inspection light grazes one stopped car and reveals a second set of wet footprints ending underneath it. Make the uncovered clue and the deeper silence discoverable in sequence. Let dominant solid blacks, narrow cut light, and localized hatching where helpful shape the atmosphere. Use no color or lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

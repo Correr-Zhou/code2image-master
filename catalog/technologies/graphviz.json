@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "graphviz",
+  "name": "Graphviz",
+  "aliases": [
+    "dot",
+    "graph layout"
+  ],
+  "kind": "application",
+  "summary": "Compute graph layouts from constraints on nodes, ports, and edges, with support for hierarchical layouts, subgraphs, and coordinate output that can be inspected.",
+  "tags": [
+    "graph layout",
+    "relationship diagrams",
+    "hierarchical layout",
+    "directed graphs",
+    "flowcharts"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "DOT text",
+    "nodes, edges, groups, and layout options"
+  ],
+  "outputs": [
+    "layout coordinates in plain format",
+    "SVG, PDF, or PNG, depending on the rendering plug-in"
+  ],
+  "editable": [
+    "DOT source",
+    "identifiers, connections, constraints, and clusters"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The Graphviz version and fonts affect layout and font metrics. The plain and SVG formats use different coordinate conventions."
+  ],
+  "sources": [
+    "https://graphviz.org/",
+    "https://graphviz.org/docs/outputs/plain/"
+  ],
+  "reference": "references/graphviz.md",
+  "evidence": []
+}

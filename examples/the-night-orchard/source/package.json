@@ -1,0 +1,8 @@
+{
+ "name": "the-night-orchard",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Native vector drawing and reproducible botanical exhibition print.",
+ "engines": {"node": ">=22"},
+ "dependencies": {"@resvg/resvg-js":"2.6.2","pngjs":"7.0.0"}
+}

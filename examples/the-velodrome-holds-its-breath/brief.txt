@@ -1,0 +1,3 @@
+Make a monochrome halftone print titled “The Velodrome Holds Its Breath.” During indoor track practice, a lead cyclist leans into the banked bend as two riders farther back follow the curve. The upper seating is mostly empty. Let the sweeping track establish speed before the eye finds the lead rider, and let the rider’s position and contact with the track make that speed credible. The tonal image should be printed through a fixed-pitch, variable-area dot screen that reads both at a glance and up close.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,3 @@
+Create an original Tibetan thangka-style painting study titled “The Garden of Green Tara.” Begin from a documented Tibetan painting of Green Tara and its iconographic description. Keep the widely recognized posture, hand gestures and lotus attributes coherent with that model. Use the repeated rhythms of the lotus seat, surrounding terrain and cloud forms to give the center stillness while making the outstretched leg's readiness clear. Treat the cloth as the painted surface. Add no unsupported inscription.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

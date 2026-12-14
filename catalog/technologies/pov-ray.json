@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "pov-ray",
+  "name": "POV-Ray",
+  "aliases": [
+    "ray tracing"
+  ],
+  "kind": "application",
+  "summary": "Use text-based scenes, CSG and analytic geometry for offline ray tracing. This suits cross sections, holes shown in section and repeated components that can be recalculated from their dimensions.",
+  "tags": [
+    "offline ray tracing",
+    "scene description language",
+    "CSG",
+    "ray tracing",
+    "difference",
+    "constructive solid geometry",
+    "Boolean hole cutting",
+    "analytic surfaces",
+    "offline ray-traced rendering"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    ".pov scene description and .inc include files",
+    ".ini render options",
+    "camera, geometry and material parameters"
+  ],
+  "outputs": [
+    "image/png (with PNG encoding selected)",
+    "raster sequence numbered by frame (when animation is configured)"
+  ],
+  "editable": [
+    "SDL scene, macros, CSG operations and include files",
+    "INI parameters for dimensions, sampling and animation control"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The rendered image is raster. Coplanar boundaries, whether solids are closed, and the order of CSG operations affect solid intersections. Include assets depend on the local search path."
+  ],
+  "sources": [
+    "https://www.povray.org/",
+    "https://www.povray.org/documentation/3.7.0/t2_2.html",
+    "https://www.povray.org/documentation/3.7.0/r3_4.html"
+  ],
+  "reference": "references/pov-ray.md",
+  "evidence": []
+}

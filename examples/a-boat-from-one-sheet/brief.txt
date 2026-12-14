@@ -1,0 +1,3 @@
+Draw an elegant step-by-step plate that lets a first-time reader fold a classic floating paper boat from one rectangular sheet. Give the transformation from a flat sheet to the final open hull a strong rhythmic progression. Show the actual states at turns, openings, and pulling steps, preserving orientation and recognizable landmarks. Use short labels where they help, and let the final boat affirm what success looks like. Check the fold sequence on one sheet or with coherent geometry.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

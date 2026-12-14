@@ -1,0 +1,3 @@
+Paint an original surreal illustration titled “The Room That Holds the Tide.” At the end of an ordinary seaside guesthouse hallway, the large wall mirror contains a tide instead of the reflected corridor. A wave reaches the frame from inside and the hallway receives its light. Make this one impossible change feel inevitable through consistent viewpoints, light and material. The surrounding room should remain quiet and materially credible. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

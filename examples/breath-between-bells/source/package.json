@@ -1,0 +1,9 @@
+{
+  "name": "breath-between-bells",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original vector lettering for a listening piece",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

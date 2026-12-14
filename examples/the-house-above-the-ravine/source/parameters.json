@@ -1,0 +1,17 @@
+{
+  "width": 2560,
+  "height": 1440,
+  "grainSeed": 7189,
+  "grainStrength": 1.0,
+  "seamStrength": 0.35,
+  "palette": {
+    "sky": "#E7C599", "high": "#D1B497", "far": "#C29B7E", "distance": "#AA8475",
+    "amber": "#CC965F", "honey": "#D39F64", "wheat": "#DDB681", "gold": "#BC824C",
+    "buff": "#BCA085", "earth": "#AA7650", "clay": "#A56E52", "cedar": "#A4674C",
+    "heart": "#804F3C", "walnut": "#65483F", "bark": "#4C3938", "dark": "#493B37",
+    "shade": "#986F60", "violet": "#AB8E83", "ash": "#BFA087", "cream": "#EED19D",
+    "roof": "#653F38", "ebony": "#423631", "olive": "#756744", "leaf": "#8B734E",
+    "burl": "#967152", "sapwood": "#E1BB83", "bog": "#534344", "plum":"#765650",
+    "ridgegrey":"#C3A793", "sun":"#EFD4A5", "cut":"#AB7959"
+  }
+}

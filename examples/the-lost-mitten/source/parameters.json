@@ -1,0 +1,12 @@
+{
+  "title": "The Lost Mitten",
+  "canvas": [2560, 1440],
+  "camera": {"yaw": -8, "pitch": 14, "zoom": 1.07, "target": [600,333,30]},
+  "seed": 10271,
+  "paper_grain": 1.0,
+  "rain_density": 1.0,
+  "mitten": "#f04b24",
+  "parka": "#70957b",
+  "jacket": "#695770",
+  "reach_withdrawal": 14
+}

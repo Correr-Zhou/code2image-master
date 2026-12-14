@@ -1,0 +1,91 @@
+{
+  "styleId": "soft-pastel",
+  "artwork": "showcase.jpg",
+  "sha256": "1e43c9834f2822b03b9bbe5f606bbefc4934db7629fec802e1752c0f8af12611",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Layer soft pastel grains and directional color deposits."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw editable silhouettes and masks and export the artwork."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "paint.py",
+      "--output",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "a688c1638887cdbaa977d90c5d8fd98161c08c7d45378426e05625a9cad56496"
+    },
+    {
+      "path": "source/atmosphere.py",
+      "sha256": "e9616605d965bed1dc813d61c05b6e053b467f1042c04386e92711a53beabdd9"
+    },
+    {
+      "path": "source/construction.py",
+      "sha256": "e87c0c8a4dcb97834dc61a38bbe3d6d76ccfed6504a94fc0a2ed7c33db3f80e9"
+    },
+    {
+      "path": "source/forms.py",
+      "sha256": "4d87d9d2079ab0c902360a13b6d261e600771a2fb0beacf4e5b8e35c9053cfaf"
+    },
+    {
+      "path": "source/land.py",
+      "sha256": "939ba45dd98376daabb81e4537f21ebbf77f8f13e88d102aaeab9076d61d8a97"
+    },
+    {
+      "path": "source/marram.py",
+      "sha256": "be1a6576b49cf9298c6cd5782b3f1b7fc279048b22533a22f743c9101a5dbc1c"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "2f8f16794aa21fc040bca0443b7df313bc9e5b5cc2a34286e3376096063c7f2e"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "c716e02621d47496456f07ffe2815ae76b971f25d0aea54b09feb2d897fbe7ae"
+    },
+    {
+      "path": "source/pigment.py",
+      "sha256": "257aca100a8b68e1c96e49a4e3ef14ecb399fc8a57f7253f3e646658f25fa994"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "41ec23471a04d99506cf46b6fee390ef77397bdfae96f008bb662b191b2b16ee"
+    },
+    {
+      "path": "source/shoulder.py",
+      "sha256": "88e1b2beb49a392b6bac8db1a8dc3eff1dc38399ff8c0fe92051cb0a317d459f"
+    },
+    {
+      "path": "source/vulpes.py",
+      "sha256": "82bc4e2b504678e8a8d358001961bf0e3383ab5f5b7c3f0550d28bd7b1002265"
+    }
+  ]
+}

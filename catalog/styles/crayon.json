@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "crayon",
+  "name": "Crayon",
+  "aliases": [
+    "Wax crayon",
+    "Crayon drawing"
+  ],
+  "summary": "Hard wax skims the tooth of the paper, leaving intermittent gaps where the ground shows through. It takes repeated strokes under pressure in different directions to build a denser band of color.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "wax crumbs",
+      "paper tooth left bare",
+      "coloring with the side of the crayon"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/crayon/STYLE.md",
+    "techniques": "../styles/crayon/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Break the crayon’s path into broad, directional stamps. Increase coverage on the tooth of the paper through heavier pressure and repeated changes of direction. Deliver the stroke order, pressure and seed for the paper tooth along with the PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Compare a single pass with several passes along the same stroke. Check that patches of the original paper color show through where the crayon skimmed lightly and narrow along the stroke where pressure was heavy."
+      ]
+    },
+    {
+      "id": "the-greenhouse-after-the-snow",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Draws the original contours, directional wax marks, masked layers and publication PNG."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Calculates scene projection, aperture and shadows, transfer of pressure to paper tooth, and native plant geometry."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-greenhouse-after-the-snow/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-greenhouse-after-the-snow/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

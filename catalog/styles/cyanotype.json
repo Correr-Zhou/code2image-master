@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "cyanotype",
+  "name": "Cyanotype",
+  "aliases": [
+    "Cyanotype",
+    "Cyanotype printing",
+    "Cyanotype print",
+    "Cyanotype photogram"
+  ],
+  "summary": "Exposure turns the light-sensitive ground blue. The light an object blocks or transmits determines tones from paper white to deep blue, with sharp edges at close contact and penumbrae where the object stands away from the paper.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "contact printing",
+      "Prussian blue",
+      "light transmission and blocking"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/cyanotype/STYLE.md",
+    "techniques": "../styles/cyanotype/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Use a grayscale mask to represent how much light is blocked. Keep contours sharp where the object touches the paper and soften edges according to distance where it lifts away. Then map transmitted light onto the range from paper white to deep blue. Deliver the light-blocking study, distance mask, mapping parameters and PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Compare an opaque area, a translucent area and an unobstructed area to check their tonal order. Check whether the penumbra changes width with distance from the paper."
+      ]
+    },
+    {
+      "id": "the-garden-in-negative",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculate exposure, leaf transmittance and height-dependent penumbrae."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw the coating and print caption and export the cyanotype."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-garden-in-negative/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-garden-in-negative/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

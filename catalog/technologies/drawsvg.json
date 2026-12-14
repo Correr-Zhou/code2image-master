@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "drawsvg",
+  "name": "drawsvg",
+  "aliases": [
+    "Python vector drawing"
+  ],
+  "kind": "library",
+  "summary": "Builds SVG with chained Python path commands and reusable definitions, making it suitable for data-driven curves, clipping regions and editable vector artwork.",
+  "tags": [
+    "Python SVG construction",
+    "Python SVG paths",
+    "drawsvg v2",
+    "clip path",
+    "chained path commands",
+    "clipping path",
+    "drawing with Python",
+    "vector curves"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Python source code, control points and styles",
+    "reusable SVG definitions and dimension parameters"
+  ],
+  "outputs": [
+    "image/svg+xml（save_svg）",
+    "image/png (when optional rasterization dependencies are available)"
+  ],
+  "editable": [
+    "control points and parameters in the generation script",
+    "SVG path elements, groups, clipping paths and gradients"
+  ],
+  "preparation": "python",
+  "status": "documented",
+  "limitations": [
+    "v1 and v2 use different module names and default coordinate directions. The optional dependencies for save_png differ from the requirements for generating the SVG itself."
+  ],
+  "sources": [
+    "https://github.com/cduck/drawsvg"
+  ],
+  "reference": "references/drawsvg.md",
+  "evidence": []
+}

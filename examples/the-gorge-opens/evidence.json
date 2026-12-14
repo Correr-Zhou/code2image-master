@@ -1,0 +1,83 @@
+{
+  "styleId": "paper-sculpture",
+  "artwork": "showcase.jpg",
+  "sha256": "7229fd22b095e0f2bcf89daa523f97d2ad1484716de50578a95d96485cac7ade",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "cpp",
+      "role": "primary",
+      "purpose": "Trace light and visibility in the custom paper-surface renderer."
+    },
+    {
+      "id": "python",
+      "role": "support",
+      "purpose": "Construct the paper geometry and export the editable mesh."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OMP_NUM_THREADS": "32"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "6e77a4b346f2d27f85ce3e361200fcfec02bc402ee130312ef3360ce960ba09a"
+    },
+    {
+      "path": "source/dependencies.json",
+      "sha256": "7a45de8db755bf287563381911d7f46d580585ef826f52804b6bc9548b0ce2f1"
+    },
+    {
+      "path": "source/export_mesh.py",
+      "sha256": "0680f44bfa0c9462d31fb5a646ab04794ee3094f2be8efd6e32805ac2433168c"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "3488fa72b15f29c7c94d7bfd76938ea57d5ece6631254283758d8fe3870176ee"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "52d410cb3a83d64789db8c26d14cd3d618c7ff7d352bef4ef517c3c42c66cfa3"
+    },
+    {
+      "path": "source/sculpture.py",
+      "sha256": "d7eb57e490d39c8a6d830eed211f79e5e94309a49c98dfc7c19d638e020939d3"
+    },
+    {
+      "path": "source/trace.cpp",
+      "sha256": "59fb2216aa58a00b2be8e0b6a5764b661ec311784dd35159b53df9cec00ac7be"
+    }
+  ],
+  "generatedFiles": {
+    "cwd": "source",
+    "command": "python3 -B export_mesh.py",
+    "outputs": [
+      {
+        "path": "sculpture.obj",
+        "verification": "byte-identical"
+      },
+      {
+        "path": "sculpture.mtl",
+        "verification": "byte-identical"
+      }
+    ]
+  }
+}

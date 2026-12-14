@@ -1,0 +1,70 @@
+{
+  "styleId": "embroidery",
+  "artwork": "showcase.jpg",
+  "sha256": "f219824e151c4ca16b1d4f4df2df8e81c18be7e9fb41d341b9570dd8b7e83067",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Calculate projected anatomy, thread direction, sheen, and weave."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Composite the original stitch layers and export the full image."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "718b557500b655dc3cf66d74b75a76936ffd7413e1175e2df6bbd99d4d7edef6"
+    },
+    {
+      "path": "source/design.py",
+      "sha256": "6177e1108ae1bca55dffda28ce39b7a277c200bb882118b71a389757bb186ab5"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "52fcfd3dce47d2b489d2bfb32fd1518062eff17fc8a59277fb413d2d158c16d3"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "87ea7133a120bff4cd3ba4832f257353dcbeac709ac8d6855c644351cfc113ab"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "a1b6aeeb78fccb12a1712db1f4c822cdd55583373c564e815fb841657e7e2838"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "78ea8bd596ab791aff71c1bf291ab3de4b1f55bd656195f8df3969ee377f26bf"
+    },
+    {
+      "path": "source/textile.py",
+      "sha256": "25201a8d584efe83d5ea140b7d84ec16f72107106376903f0bc70f33c0328be1"
+    }
+  ]
+}

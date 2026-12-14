@@ -1,0 +1,295 @@
+{
+  "title": "The Umbrella Crossing",
+  "canvas": [
+    2560,
+    1440
+  ],
+  "camera": {
+    "yaw": 44,
+    "elev": 42,
+    "span": 9.2,
+    "ox": 0,
+    "oy": 0
+  },
+  "inks": {
+    "n": "#1c3440",
+    "t": "#60999a",
+    "r": "#e95039",
+    "g": "#f3b650",
+    "p": "#f5e8cb"
+  },
+  "seed": 42506,
+  "street": {
+    "stripe_pitch_m": 0.97,
+    "stripe_width_m": 0.42,
+    "stripe_length_m": 7.3,
+    "rain": 1.0
+  },
+  "sky_direction": [
+    -0.55,
+    0.65,
+    0.9
+  ],
+  "people": [
+    {
+      "id": "merchant",
+      "position_m": [
+        -3.4069813,
+        -1.2800396
+      ],
+      "height_m": 1.79,
+      "radius_m": 0.75,
+      "bearing_deg": 35.0,
+      "stride_m": 0.42,
+      "base": "n",
+      "panels": 8,
+      "rotation_deg": 16,
+      "tilt": [
+        0.17,
+        -0.16
+      ],
+      "coat": "pea-coat",
+      "fabric": "harbor",
+      "carrying": "portfolio"
+    },
+    {
+      "id": "topcoat",
+      "position_m": [
+        -5.0583266,
+        -0.9005181
+      ],
+      "height_m": 1.69,
+      "radius_m": 0.81,
+      "bearing_deg": 7.0,
+      "stride_m": 0.41,
+      "base": "t",
+      "panels": 9,
+      "rotation_deg": 12,
+      "tilt": [
+        0.14,
+        -0.12
+      ],
+      "coat": "trench",
+      "fabric": "plaid",
+      "carrying": "scarf"
+    },
+    {
+      "id": "commuter",
+      "position_m": [
+        -3.2174171,
+        0.2294995
+      ],
+      "height_m": 1.74,
+      "radius_m": 0.64,
+      "bearing_deg": -9.0,
+      "stride_m": -0.31,
+      "base": "p",
+      "panels": 8,
+      "rotation_deg": 20,
+      "tilt": [
+        -0.14,
+        -0.16
+      ],
+      "coat": "skirt",
+      "fabric": "domino",
+      "carrying": "none"
+    },
+    {
+      "id": "courier",
+      "position_m": [
+        -0.5712866,
+        3.3632552
+      ],
+      "height_m": 1.83,
+      "radius_m": 0.73,
+      "bearing_deg": -156.0,
+      "stride_m": 0.4,
+      "base": "n",
+      "panels": 8,
+      "rotation_deg": 3,
+      "tilt": [
+        -0.14,
+        0.16
+      ],
+      "coat": "jacket",
+      "fabric": "regatta",
+      "carrying": "tube",
+      "grip_reach_m": [
+        0.115,
+        0.105
+      ]
+    },
+    {
+      "id": "dancer",
+      "position_m": [
+        2.1812565,
+        3.7380288
+      ],
+      "height_m": 1.69,
+      "radius_m": 0.79,
+      "bearing_deg": 160.0,
+      "stride_m": -0.43,
+      "base": "t",
+      "panels": 10,
+      "rotation_deg": 3,
+      "tilt": [
+        0.11,
+        0.12
+      ],
+      "coat": "trench",
+      "fabric": "pinwheel",
+      "carrying": "bag"
+    },
+    {
+      "id": "child",
+      "position_m": [
+        -0.654287,
+        0.094198
+      ],
+      "height_m": 1.06,
+      "radius_m": 0.54,
+      "bearing_deg": 12.0,
+      "stride_m": -0.23,
+      "base": "g",
+      "panels": 8,
+      "rotation_deg": 20,
+      "tilt": [
+        0.05,
+        -0.12
+      ],
+      "coat": "slicker",
+      "fabric": "confetti",
+      "carrying": "none"
+    },
+    {
+      "id": "adult",
+      "position_m": [
+        0.513076,
+        0.1999224
+      ],
+      "height_m": 1.74,
+      "radius_m": 0.99,
+      "bearing_deg": 12.0,
+      "stride_m": 0.43,
+      "base": "r",
+      "panels": 8,
+      "rotation_deg": 6,
+      "tilt": [
+        0.11,
+        -0.035
+      ],
+      "coat": "trench",
+      "fabric": "vermilion",
+      "carrying": "none"
+    },
+    {
+      "id": "parcel",
+      "position_m": [
+        3.2766606,
+        0.5341042
+      ],
+      "height_m": 1.8,
+      "radius_m": 0.73,
+      "bearing_deg": -163.0,
+      "stride_m": -0.4,
+      "base": "n",
+      "panels": 8,
+      "rotation_deg": 29,
+      "tilt": [
+        -0.11,
+        -0.15
+      ],
+      "coat": "pea-coat",
+      "fabric": "harbor",
+      "carrying": "parcel",
+      "grip_reach_m": [
+        0.115,
+        0.105
+      ]
+    },
+    {
+      "id": "student",
+      "position_m": [
+        5.089384,
+        1.4203495
+      ],
+      "height_m": 1.63,
+      "radius_m": 0.64,
+      "bearing_deg": 156.0,
+      "stride_m": 0.32,
+      "base": "p",
+      "panels": 8,
+      "rotation_deg": 8,
+      "tilt": [
+        0.21,
+        -0.12
+      ],
+      "coat": "skirt",
+      "fabric": "double-stripe",
+      "carrying": "none"
+    },
+    {
+      "id": "reader",
+      "position_m": [
+        -0.0017842,
+        -3.606039
+      ],
+      "height_m": 1.7,
+      "radius_m": 0.77,
+      "bearing_deg": -15.0,
+      "stride_m": -0.44,
+      "base": "t",
+      "panels": 8,
+      "rotation_deg": 2,
+      "tilt": [
+        -0.1,
+        0.22
+      ],
+      "coat": "jacket",
+      "fabric": "pinwheel",
+      "carrying": "tote"
+    },
+    {
+      "id": "corner",
+      "position_m": [
+        -2.1459079,
+        -4.7575881
+      ],
+      "height_m": 1.82,
+      "radius_m": 0.88,
+      "bearing_deg": -178.0,
+      "stride_m": 0.35,
+      "base": "p",
+      "panels": 10,
+      "rotation_deg": 15,
+      "tilt": [
+        0.09,
+        0.1
+      ],
+      "coat": "trench",
+      "fabric": "double-stripe",
+      "carrying": "none"
+    },
+    {
+      "id": "late",
+      "position_m": [
+        4.189835,
+        -2.496901
+      ],
+      "height_m": 1.75,
+      "radius_m": 0.9,
+      "bearing_deg": 178.0,
+      "stride_m": -0.35,
+      "base": "t",
+      "panels": 8,
+      "rotation_deg": 14,
+      "tilt": [
+        -0.13,
+        0.15
+      ],
+      "coat": "pea-coat",
+      "fabric": "regatta",
+      "carrying": "none"
+    }
+  ]
+}

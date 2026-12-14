@@ -1,0 +1,3 @@
+Create a standalone mother-of-pearl lacquer artwork titled “Magnolia at Midnight.” A windblown magnolia sheds a few petals into deep black lacquer. At small size the bright shapes should make a single gesture; up close, shell color and piece boundaries should turn with the individual petals. Present the inlay artwork directly across the field, without a box, board, room or lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,12 @@
+{
+  "title": "The Falcon’s Hood",
+  "width": 2560,
+  "height": 1440,
+  "pigment_seed": 17631,
+  "hatch_strength": 1.0,
+  "panel_tooth": 0.84,
+  "vermilion": "#ad5039",
+  "blue_black": "#334748",
+  "plaster_light": "#b6bd9f",
+  "linen_light": "#e2cea4"
+}

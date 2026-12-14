@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "data-story",
+  "name": "Narrative data graphic",
+  "aliases": [
+    "Data storytelling",
+    "Annotated data graphic"
+  ],
+  "summary": "Explain a finding supported by the data through verifiable comparisons, annotations next to the evidence, and a clear reading order.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "annotation anchors",
+      "baseline",
+      "turning points in a trend",
+      "visual encoding"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/data-story/STYLE.md",
+    "techniques": "../styles/data-story/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "matplotlib",
+          "role": "primary",
+          "purpose": "Generate aligned comparison charts from a data table with a documented source. Use that same coordinate transform to anchor the original readings, units, and explanations to the corresponding data points. Deliver the data, plotting script, and annotated SVG or PDF."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Cover the title and use the chart to recover two readings and the basis for their comparison. Then check that it represents missing observations and unequal time intervals faithfully."
+      ]
+    },
+    {
+      "id": "the-hour-the-city-cooled",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Plot the documented samples and exact labels on aligned axes and the original native layout."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-hour-the-city-cooled/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-hour-the-city-cooled/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

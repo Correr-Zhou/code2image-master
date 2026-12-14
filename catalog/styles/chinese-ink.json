@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "chinese-ink",
+  "name": "Chinese ink painting",
+  "aliases": [
+    "Chinese ink painting",
+    "ink wash",
+    "Ink wash painting"
+  ],
+  "summary": "Establish spatial relationships among landscape elements and figures through gradations of ink tone, wet and dry brushwork, the interplay of suggested and fully defined forms, and the movement of the brush.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "ink gradations",
+      "wet and dry brushwork",
+      "reserving blank space"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/chinese-ink/STYLE.md",
+    "techniques": "../styles/chinese-ink/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "the-clouds-leave-a-passage",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Compute projected terrain and the wet ink and paper response."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw the controlled marks and composite the original wash layers."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-clouds-leave-a-passage/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-clouds-leave-a-passage/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

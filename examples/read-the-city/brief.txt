@@ -1,0 +1,3 @@
+Design a flat Swiss typography poster for a lecture on reading the city after dark. Use a clear underlying grid, typographic hierarchy and asymmetric white space. The path from the title to the date and place should feel like finding one's way through a well-signed city. Include exactly “READ THE CITY”, “WAYFINDING AFTER DARK”, “12 NOVEMBER · 19:30” and “CIVIC DESIGN FORUM” with line breaks of your choice.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

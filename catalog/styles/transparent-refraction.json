@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "transparent-refraction",
+  "name": "Rendering refraction in transparent materials",
+  "aliases": [
+    "Transparent material refraction rendering",
+    "Refractive glass rendering",
+    "Glass refraction",
+    "Refraction in transparent materials",
+    "Transparent object rendering"
+  ],
+  "summary": "Depict glass or liquid through boundaries between media, actual wall thickness, refraction of the background, and absorption that varies with thickness.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "index of refraction",
+      "medium boundaries",
+      "Fresnel",
+      "total internal reflection",
+      "thickness-dependent absorption",
+      "frosted glass surfaces",
+      "rough transmission",
+      "frosted glass"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/transparent-refraction/STYLE.md",
+    "techniques": "../styles/transparent-refraction/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "mitsuba",
+          "role": "primary",
+          "purpose": "In a scene that supports ray tracing, build a glass shell with physical wall thickness and explicitly define the media inside and out. Set the index of refraction and absorption coefficient, and place stripes in the background. Deliver the scene description, geometry, units, material parameters, and a rendered camera view."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Check the normals, medium boundaries, and ray-tracing depth. Use diagonal stripes to compare deflection, absorption, and grazing-angle reflections at the cup wall and the thick base."
+      ]
+    },
+    {
+      "id": "editable-glass-scene",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "When you need a scene you can edit in its native format, use bpy to build the glass shell and a separate background. Use material nodes to control roughness locally while keeping the index of refraction constant. Retain the .blend file, script, wall thickness, camera setup, and background spacing."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "First check the inner and outer wall normals and the chosen engine’s support for transmission. Then follow the same diagonal background stripe to distinguish deflection caused by the geometry, broadening caused by frosting, and the outline of the shell."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-window-in-a-pitcher/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,70 @@
+{
+  "styleId": "one-bit-dither",
+  "artwork": "showcase.jpg",
+  "sha256": "cae751eb1de40ef6b30f773e1ecbca3c3e18cb817ef171797367fb7d87dbdd84",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draw original graphic silhouettes, ordered pixel marks and nearest-neighbor output."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Calculate projected wave and lantern relationships and the ordered two-ink screen."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "8ff4c9b0932b85f5f25f786f107a46f51f9633103e8e4b5004beb6568e9b3683"
+    },
+    {
+      "path": "source/beacon.py",
+      "sha256": "4c79a22962e71ead66a4e594a7d366f1806038b166464fa66e1a4b687f398d79"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "fbadd10968de7e713ee2ba6e7e158d306eb6c7bccf276d7b73b6354aaa39bafc"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "e4e5ae43271a1a95e97bf638e36c22e901240ff8a977809f9788d968321915ea"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "9e34929fa36daad05a2ec0d683dd5bfe539550183d9d3509137626d090b47e97"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "ae76754a2f6da7cdfd2c9a0b8c1b267eed4033327479c2ff4cdc3ffe1f4b4a9c"
+    },
+    {
+      "path": "source/sea.py",
+      "sha256": "89a1aa117cd928c2c015bc154ab33de34fa9637104a60908349f9db667b9967e"
+    },
+    {
+      "path": "source/weather.py",
+      "sha256": "cea0372cabfc8ea42e0371550c76bf95fac8572ae3f109c46ee631a55958b257"
+    }
+  ]
+}

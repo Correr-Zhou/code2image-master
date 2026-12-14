@@ -1,0 +1,15 @@
+{
+  "name": "the-weight-of-the-bell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original editable comic-ink plate",
+  "engines": {
+    "node": "22.22.3"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  },
+  "scripts": {
+    "render": "node render.cjs"
+  }
+}

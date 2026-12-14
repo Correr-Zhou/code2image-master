@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "step-by-step-diagram",
+  "name": "Step-by-step diagram",
+  "aliases": [
+    "Step-by-step illustration",
+    "Instructional sequence",
+    "Procedure breakdown diagram"
+  ],
+  "summary": "Use a consistent viewpoint, clear points of action, and visible before-and-after states so the reader can reproduce a procedure in sequence.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "action arrows",
+      "before-and-after states",
+      "sequential steps",
+      "instruction diagram"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/step-by-step-diagram/STYLE.md",
+    "techniques": "../styles/step-by-step-diagram/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Define the stationary base component as a reusable symbol. For each panel, record the current position and orientation of the part, its contact points, and its next state. Draw action arrows around the actual pivot or along the direction of travel. Deliver an SVG numbered by step and a table of states."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Follow the arrows to reenact the procedure from the first panel to the last. Check each point of action, the agreement between successive states, and the visible signs of the final state."
+      ]
+    },
+    {
+      "id": "a-boat-from-one-sheet",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the editable instructional sequences, pocket geometry and tracked corners."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native vector artwork with bundled fonts."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-boat-from-one-sheet/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-boat-from-one-sheet/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

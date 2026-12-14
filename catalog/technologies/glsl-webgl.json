@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "glsl-webgl",
+  "name": "GLSL/WebGL",
+  "aliases": [
+    "GLSL",
+    "WebGL",
+    "web shaders"
+  ],
+  "kind": "language",
+  "summary": "Connect GLSL vertex and fragment programs to the WebGL rendering pipeline for textures, distance fields, and materials that can be computed per pixel.",
+  "tags": [
+    "GPU shader drawing",
+    "fragment shader",
+    "signed distance field",
+    "framebuffer",
+    "distance fields",
+    "procedural textures",
+    "shader compilation",
+    "procedural patterns"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "GLSL ES vertex and fragment shader source matching the WebGL version",
+    "host JS, vertices, uniforms, and textures",
+    "canvas or framebuffer dimensions"
+  ],
+  "outputs": [
+    "WebGL framebuffer/color texture",
+    "pixel array (readPixels)",
+    "image/png (captured and encoded by the host)"
+  ],
+  "editable": [
+    "GLSL and host source code, uniforms, and texture assets",
+    "geometry and materials recomputed from the original inputs"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Shaders require a WebGL context and a host rendering pipeline. Input and output syntax differs between GLSL ES 1.00 and 3.00."
+  ],
+  "sources": [
+    "https://www.khronos.org/webgl/",
+    "https://registry.khronos.org/webgl/specs/latest/2.0/",
+    "https://developer.mozilla.org/en-US/docs/Web/API/WebGLRenderingContext/readPixels",
+    "https://github.com/KhronosGroup/WebGL/blob/main/specs/latest/2.0/index.html"
+  ],
+  "reference": "references/glsl-webgl.md",
+  "evidence": []
+}

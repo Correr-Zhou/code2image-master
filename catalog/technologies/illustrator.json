@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "illustrator",
+  "name": "Illustrator",
+  "aliases": [
+    "Adobe",
+    "AI",
+    "Adobe Illustrator"
+  ],
+  "kind": "application",
+  "summary": "Use the Illustrator object model to create editable paths, text frames, and artboards for delivery as native AI artwork.",
+  "tags": [
+    "vector application scripting",
+    "vector artwork for print",
+    "artboard layout",
+    "editable text frames",
+    "AI source artwork",
+    "vector artboards"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Illustrator scripts and data",
+    "AI document",
+    "fonts and color settings"
+  ],
+  "outputs": [
+    "AI",
+    "PDF, SVG, or other derived formats"
+  ],
+  "editable": [
+    "paths, text frames, artboards, and layers",
+    "script and original artwork"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Requires a license and a working local Illustrator host. Script execution and headless support depend on the deployment."
+  ],
+  "sources": [
+    "https://www.adobe.com/products/illustrator.html",
+    "https://developer.adobe.com/illustrator/"
+  ],
+  "reference": "references/illustrator.md",
+  "evidence": []
+}

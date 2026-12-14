@@ -1,0 +1,3 @@
+Create an abstract flow-field work about two ocean currents nearing a narrow passage between open bodies of water. Use streamlines to make the curves feel as if they are bending under each other’s influence. Let an untraced pocket of water at their closest approach become the strongest area of tension. Make the field and seed placement govern the composition and retain them in the source. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

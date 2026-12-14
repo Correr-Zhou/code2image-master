@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "korean-minhwa",
+  "name": "Korean minhwa",
+  "aliases": [
+    "Korean minhwa",
+    "Minhwa",
+    "민화",
+    "Folk painting of Korea",
+    "Korean folk painting"
+  ],
+  "summary": "Build the distinctive contour and panel rhythm of a documented minhwa subject. On an aged screen or sheet, track localized fading and support condition while preserving the motif.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "screen panel divisions",
+      "bookshelf painting (chaekgado)",
+      "overlapping objects",
+      "local viewpoints",
+      "books-and-objects painting",
+      "tiger-and-magpie painting",
+      "chaekgeori",
+      "painted-screen color and aging"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/korean-minhwa/STYLE.md",
+    "techniques": "../styles/korean-minhwa/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Choose a bookshelf subject and group the composition by screen panel, shelf compartment and supporting surface. Place the objects according to the surfaces visible in each compartment, and clip patterns to the objects. Deliver an SVG that identifies the panel sequence, the stacking order of the objects and the specific reference."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Use the bookshelf painting reference to check how the panels relate, how the objects are supported and the order in which they overlap. Other subjects, such as the tiger and magpie, require their own compositions and checks.",
+        "On viewing the whole screen, the subject, silhouettes and panel rhythm should still establish the tradition with the aging effects disabled."
+      ]
+    },
+    {
+      "id": "the-vase-holds-the-spring",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the peony foliage and petal contours, paired birds, vase, rock and six folded screen panels as grouped editable vector geometry."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the native SVG painting."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Apply an independently modeled silk weave and localized pigment fading and export the final PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-vase-holds-the-spring/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-vase-holds-the-spring/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "ascii-art",
+  "name": "ASCII art",
+  "aliases": [
+    "ASCII art",
+    "Character-cell art",
+    "Character art"
+  ],
+  "summary": "Use the ink coverage and stroke direction of monospaced characters to encode contours, values, and negative space in a fixed grid of character cells.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "monospaced character cells",
+      "glyph coverage",
+      "glyph density",
+      "character orientation"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/ascii-art/STYLE.md",
+    "techniques": "../styles/ascii-art/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Use the specified monospaced font to measure the cell width and height and the ink coverage of the candidate characters. Select characters by brightness and edge direction within each cell. Deliver a TXT file that preserves leading spaces, the font and line-spacing settings, and a PNG on the same grid."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Lay out the text again with the declared font, line spacing, and column width. Check the proportions of a calibration box, the direction of diagonals, and the line breaks at the ends of rows. The text’s appearance depends on the font used for display."
+      ]
+    },
+    {
+      "id": "signal-through-the-rain",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Typeset the exact printable character grid on a native canvas using bundled monospaced type."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/signal-through-the-rain/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/signal-through-the-rain/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "data-dashboard",
+  "name": "Data dashboard design",
+  "aliases": [
+    "Data dashboard",
+    "Dashboard design",
+    "Information dashboard",
+    "Data display board",
+    "Dashboard"
+  ],
+  "summary": "Arrange metrics, charts, and annotations around the comparisons readers need to make. Use consistent visual encodings to convey values, units, and time.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "metric definitions",
+      "small multiples",
+      "shared scales",
+      "direct labeling",
+      "missing values"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/data-dashboard/STYLE.md",
+    "techniques": "../styles/data-dashboard/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "vega-lite",
+          "role": "primary",
+          "purpose": "Aggregate data that include units, dates, and missing-observation flags according to each metric's definition. Combine small charts that share a scale for comparison, and retain the date for the latest reading. Deliver the data table, the Vega-Lite specification, and an explanation of how each field is defined."
+        },
+        {
+          "id": "vega",
+          "role": "support",
+          "purpose": "Run the compiled Vega specification and export the chart as SVG. Use the actual layout to check the scales, ticks, and numeric labels shared across panels."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Recalculate one metric from the source table. Use extreme values, missing observations, and long category names to check scales, breaks, labels, and legends."
+      ]
+    },
+    {
+      "id": "river-watch",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the data-derived hydrographs, shared time scale, exact hourly log and threshold comparisons."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/river-watch/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/river-watch/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

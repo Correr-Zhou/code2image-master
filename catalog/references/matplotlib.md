@@ -1,0 +1,7 @@
+# Matplotlib · Data curves, axes, and scientific plotting
+
+Choose the plot based on the data columns, units, and measurement errors. Use `fig, ax = plt.subplots(...)` for explicit control of the Figure and Axes. You can draw data curves with `ax.plot`. Use `ax.errorbar` to show error ranges with a known source. For comparisons across panels, share axes as needed and use the same unit for the same variable. Allow space for ticks, long labels, and legends, and specify fonts that cover the characters actually used. [Official Matplotlib 3.10.0 guide](https://matplotlib.org/3.10.0/users/explain/quick_start.html)
+
+In a headless environment, call `matplotlib.use("Agg")` before importing `pyplot`. For example, saving a Figure measuring 6 × 4 inches at 150 dpi can produce a PNG measuring 900 × 600 pixels. If you specify `bbox_inches="tight"`, the final bounds vary with the content. For printing at a larger size, you can use `fig.savefig` to write SVG or PDF. Keep the Python source and data table so you can revise the data, ticks, and error bars. Declare the wheels actually used and their transitive dependencies in the Python environment.
+
+*How Much Evidence Fits?* uses Matplotlib 3.10.0 with Agg to draw paired budget curves, grouped bars, an error ring and the typography from its synthetic analysis table. [Artwork and rerun instructions](../../examples/how-much-evidence-fits/README.md) · [Artwork record](../../examples/how-much-evidence-fits/evidence.json)

@@ -1,0 +1,101 @@
+{
+  "styleId": "halftone",
+  "artwork": "showcase.jpg",
+  "sha256": "7f763d44cb065341eaf7cbaa7d5d117b1ecb799cdb4f01055d5b536e8a64d2ad",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Build a fixed-pitch variable-area ink screen from the artwork tones."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Draw tone masks and export the print."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/FreeFont-LICENSE.txt",
+      "sha256": "18834b9bd37876d71e37a5aa9b2e2a003bd66c52e1e3cfbbf7456a6d9b2b7a44"
+    },
+    {
+      "path": "source/GPL-3.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "f58eb26de2acf0c500ea4925f76fc77e688fcb08935e136a46336deb5d71c1a7"
+    },
+    {
+      "path": "source/anatomy.py",
+      "sha256": "c0d90bc654e0322f60d105dc9172205958d07eb9cbc52813c1b6ee5c1760cd2b"
+    },
+    {
+      "path": "source/architecture.py",
+      "sha256": "9d990acf63d5c604d9e1af16e852e329be6d800d419673b2a77c9491cf4364d8"
+    },
+    {
+      "path": "source/arena.py",
+      "sha256": "06b58fc555a360c2fa4eb0d5bb005ac063fd21a2e85907a6f64b61ed7e2b61c6"
+    },
+    {
+      "path": "source/cycles.py",
+      "sha256": "254728bd9f10ed537667d958edd5188ac258a464e7ad9655fe4e9616a5df8db3"
+    },
+    {
+      "path": "source/font_assets.py",
+      "sha256": "1f8b96681e5f9194d83e30987ce98425cc90f1d6dc64c7145e75dd7fc91e3366"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "bf171eadbf85d2983b9fc03abcef74985e31784ad4fdca6c808db0c2b88a56e0"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "81084da3cfe6c0907ab7a3b1c4b105b4ec11583aba79fceb8fd1eb5e9bf8bae9"
+    },
+    {
+      "path": "source/printplate.py",
+      "sha256": "9a68d1ffdc0e8c06b2f02d63e8b5855a0443837321220598b52a832a82e9d143"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "1ea8c499624c89bfdbe6ac6ebc08c8fb07954dbb8830eb31ba0dd3685c02fb28"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "78ea8bd596ab791aff71c1bf291ab3de4b1f55bd656195f8df3969ee377f26bf"
+    }
+  ],
+  "sharedFonts": [
+    {
+      "path": "source/FreeSerifItalic.ttf",
+      "asset": "fonts/assets/showcase/FreeSerifItalic.ttf",
+      "sha256": "775b2ed7b9026f288b60f2479e07ee8e3147daa89d75848f11eb21faab662070"
+    }
+  ]
+}

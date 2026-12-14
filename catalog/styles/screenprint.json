@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "screenprint",
+  "name": "Screen printing",
+  "aliases": [
+    "Screen printing",
+    "Screenprint",
+    "Serigraphy",
+    "Silkscreen"
+  ],
+  "summary": "Ink passes through openings in the screen to form solid areas of color. Whether small shapes print clearly depends on the edges of the separations, how the colors register, and where the paper shows through.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "screen stencil",
+      "solid-color separation",
+      "trapping for registration"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/screenprint/STYLE.md",
+    "techniques": "../styles/screenprint/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Separate the paths for the openings by spot color. Where two colors meet, spread the lower color locally beneath the upper one. Preserve the negative space in critical letter counters at actual print size. Deliver the SVG separations in a common coordinate system, the print order, and a composite print preview."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Shift one separation by the estimated registration error and check the joins for exposed paper and the letter openings for adequate width. A test print is needed with the intended mesh count, ink, and substrate."
+      ]
+    },
+    {
+      "id": "the-umbrella-crossing",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Generate aligned spot-color stencil shapes and narrow reverses."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Render the spot-color plate artwork at QHD."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-umbrella-crossing/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-umbrella-crossing/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

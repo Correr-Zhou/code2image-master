@@ -1,0 +1,16 @@
+{
+  "camera": [0.77, 0.03, 1.0, -0.10, 2.45, 9.95],
+  "bellSwingDegrees": 40,
+  "wheelRadiusMetres": 1.61,
+  "ropeSlope": 0.34,
+  "sunDirection": [-0.75, 0.64, 0.80],
+  "seed": 14731,
+  "hatchDensity": 1.0,
+  "palette": {
+    "ink": "#191e20", "paper": "#f8efd9", "pale": "#e6dfcb",
+    "mist": "#bec2b6", "distance": "#989e92",
+    "stone": "#aba99a", "slate": "#68726c", "deep": "#39423f",
+    "bronze": "#aaa080", "brass": "#d7bc84", "glint": "#f4dfad",
+    "skin": "#d6b191", "scarf": "#ad4731"
+  }
+}

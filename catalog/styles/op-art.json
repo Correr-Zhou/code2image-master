@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "op-art",
+  "name": "Op art",
+  "aliases": [
+    "Op art",
+    "Optical art",
+    "Optical effects art",
+    "Optical illusion art"
+  ],
+  "summary": "Establish a frame of reference with regular bands or a grid, then vary spacing, phase, and curvature locally to create a spatial illusion.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "band phase",
+      "grid deformation",
+      "light–dark reversal",
+      "antialiasing through sampling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/op-art/STYLE.md",
+    "techniques": "../styles/op-art/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Start with evenly spaced bands or a regular grid. Displace each full row of nodes smoothly according to each node’s distance from the center, bringing displacement to zero at the boundary. Deliver an SVG that retains the original grid, deformation parameters, and deformed paths. Indicate the target display size."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At native size and thumbnail size, check the gaps between lines in the densest areas and look for moiré caused by sampling. Check for continuity where the deformation tapers off."
+      ]
+    },
+    {
+      "id": "the-still-point",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the regular strip field and calculate the original local curvature and gaps."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-still-point/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-still-point/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

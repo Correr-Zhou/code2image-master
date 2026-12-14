@@ -1,0 +1,8 @@
+{
+  "name": "classic-paper-boat-plate",
+  "version": "1.0.0",
+  "description": "The paper boat — a one-sheet illustrated folding plate",
+  "private": true,
+  "dependencies": { "@resvg/resvg-js": "2.6.2" },
+  "scripts": { "render": "node render.js" }
+}

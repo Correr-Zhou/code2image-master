@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "comic-inking",
+  "name": "Comic inking",
+  "aliases": [
+    "Comic inking",
+    "Inking for comics",
+    "Black-and-white comic line art"
+  ],
+  "summary": "Use contours that widen and taper, together with masses of solid black, to show where a character bears weight or exerts force, which forms overlap and which way the character moves.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "pressure-varied contours",
+      "solid blacks",
+      "spot blacks",
+      "contour hatching",
+      "action lines"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/comic-inking/STYLE.md",
+    "techniques": "../styles/comic-inking/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use closed shapes that widen and taper on both sides to convey pen pressure. Join the sides under load and the areas of overlap into solid blacks, then hatch separately along the turns of the form. Deliver an SVG grouped by contours, solid blacks, hatching and action lines."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Reduce the image to the final panel width to inspect the beginnings and ends of the contour strokes and the main black masses. Trace the action lines to check that they point to the source of the force and leave the character’s silhouette clear."
+      ]
+    },
+    {
+      "id": "the-weight-of-the-bell",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the varied ink contours, connected pulling gesture, and bell and tower silhouettes."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-weight-of-the-bell/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-weight-of-the-bell/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

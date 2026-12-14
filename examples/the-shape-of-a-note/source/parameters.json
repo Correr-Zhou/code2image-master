@@ -1,0 +1,113 @@
+{
+  "width": 2560,
+  "camera": {
+    "yaw": 25,
+    "pitch": -37,
+    "roll": 62,
+    "distance_cm": 140,
+    "frame_fraction": 0.9
+  },
+  "rib_depth_cm": 11.4,
+  "plate_arch_cm": 2.85,
+  "plate_cross_courses": 46,
+  "plate_long_courses": 33,
+  "stroke_scale": 1.0,
+  "hidden_curve_strength": 0.46,
+  "key_light_direction": [
+    -0.62,
+    -0.51,
+    0.42
+  ],
+  "palette": {
+    "background": [
+      7,
+      12,
+      23
+    ],
+    "field": [
+      15,
+      11,
+      8
+    ],
+    "hidden": [
+      82,
+      135,
+      148
+    ],
+    "plate": [
+      218,
+      142,
+      104
+    ],
+    "cross": [
+      246,
+      183,
+      130
+    ],
+    "rim": [
+      255,
+      217,
+      160
+    ],
+    "side": [
+      104,
+      177,
+      191
+    ],
+    "seam": [
+      184,
+      221,
+      211
+    ],
+    "back": [
+      96,
+      152,
+      166
+    ],
+    "fitting": [
+      162,
+      180,
+      191
+    ],
+    "neck": [
+      194,
+      155,
+      126
+    ],
+    "bridge": [
+      255,
+      192,
+      101
+    ],
+    "wire": [
+      255,
+      244,
+      216
+    ],
+    "hole": [
+      240,
+      164,
+      104
+    ],
+    "binding0": [
+      204,
+      102,
+      74
+    ],
+    "binding1": [
+      104,
+      167,
+      167
+    ],
+    "binding2": [
+      203,
+      154,
+      68
+    ],
+    "binding3": [
+      136,
+      127,
+      173
+    ]
+  }
+}

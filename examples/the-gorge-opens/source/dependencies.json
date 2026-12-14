@@ -1,0 +1,15 @@
+{
+  "python": "CPython 3.12.3",
+  "python_packages": [],
+  "png_compression": "zlib 1.3 (via the Python standard library)",
+  "cxx_compiler": "GNU g++ 13.3.0",
+  "cxx_standard": "C++17",
+  "parallel_runtime": "GNU libgomp1 14.2.0-4ubuntu2~24.04",
+  "compiler_flags": [
+    "-std=c++17",
+    "-O3",
+    "-fopenmp"
+  ],
+  "compiler_package": "g++-13 13.3.0-6ubuntu2~24.04",
+  "zlib_package": "zlib1g 1:1.3.dfsg-3.1ubuntu2.1"
+}

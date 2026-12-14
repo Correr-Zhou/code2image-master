@@ -1,0 +1,93 @@
+{
+  "styleId": "gongbi",
+  "artwork": "showcase.jpg",
+  "sha256": "5dc019c4c3819c3a4f7539df98a69e5a8498b48452aeddde7bd2b101794ef1eb",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Render graded washes, fine brush-shaped outlines and the projected contours of the leaf and insect."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "4e0a9984dbbe6e46f44cfae335805b816ce56adc9d5434cb89967faa108756c9"
+    },
+    {
+      "path": "source/bead.cjs",
+      "sha256": "661475d4bbc7d0ea335869470d085223a19ba1fea2255b7cd6c8d568747069dc"
+    },
+    {
+      "path": "source/brush.cjs",
+      "sha256": "e7d676bb0513763b10b4e6f923740ae3f1ee1d46644e0d259e5ad9f999f84774"
+    },
+    {
+      "path": "source/dragonfly.cjs",
+      "sha256": "880008fbd5f97c1b46bd19a73217edbfd722ed23eb07441c24db3127cffc71d0"
+    },
+    {
+      "path": "source/geometry.cjs",
+      "sha256": "b76dd3f6b8cc2f0ba43f04b79e12cd4242733d0d2dbf1683ed08a1986a33704f"
+    },
+    {
+      "path": "source/leaf.cjs",
+      "sha256": "f4934ce6669464c46945d20a811ff392fd077ca5bf608c2aa5c0505b139f23f1"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "354aff8e44e1fa360614f4e95eb0d2e85c62df30fff625ee7e0a8fd1d9b94771"
+    },
+    {
+      "path": "source/painting.cjs",
+      "sha256": "9e31530159509658608b6c304162f9d6987093a3e1b2ec09ff783d0442f8f6a5"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "18a0185bb87c1e23d7b369051f6635aec09ecea20e080cb1574253a930e3ca34"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "a89c0a7f05ec56edc84890f67ebe6804a36348fee4ae9b711d506918c02734de"
+    },
+    {
+      "path": "source/water.cjs",
+      "sha256": "8a86a5b094a6cf0904567d941101a013dcc0f9afc2329a3daf483596ad5bc308"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png painting.svg"
+    ],
+    "files": [
+      {
+        "path": "painting.svg",
+        "sha256": "327c4e8d7fdb443d1ac578d0c32738f64e8c66717478a91428c2b29065540887"
+      }
+    ]
+  }
+}

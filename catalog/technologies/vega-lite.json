@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "vega-lite",
+  "name": "Vega-Lite",
+  "aliases": [
+    "simplified Vega"
+  ],
+  "kind": "library",
+  "summary": "Uses fields, encodings and transforms to write concise specifications for comparing measures, creating facets and overlaying annotations.",
+  "tags": [
+    "declarative visualization grammar",
+    "declarative statistical charts",
+    "field encodings",
+    "faceted comparisons",
+    "data storytelling",
+    "declarative charts"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "Vega-Lite JSON specification",
+    "tabular data and field types"
+  ],
+  "outputs": [
+    "Vega specification (compiled)",
+    "SVG/Canvas graphics (via the Vega runtime)"
+  ],
+  "editable": [
+    "JSON specification",
+    "transform order",
+    "encodings and data"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Rendering depends on compatible versions of Vega-Lite and Vega and a compatible host. PNG export also depends on the rendering environment."
+  ],
+  "sources": [
+    "https://vega.github.io/vega-lite/",
+    "https://vega.github.io/vega-lite/docs/encoding.html"
+  ],
+  "reference": "references/vega-lite.md",
+  "evidence": []
+}

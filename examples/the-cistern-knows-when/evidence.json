@@ -1,0 +1,94 @@
+{
+  "styleId": "mechanism-principle-diagrams",
+  "artwork": "showcase.jpg",
+  "sha256": "bd83ea2bbd3f5727003efda664e21617803dc8f5d1023df2f8a403f0f277072f",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable vector cutaways, projected valve geometry, typography and callouts."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the original SVG with the bundled typefaces."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "661e4e987eec2bf35f32e9cbfdd744c6e4dc7d476a72a26e6ac7ba38009703d8"
+    },
+    {
+      "path": "source/draw.cjs",
+      "sha256": "aa2258c235e4d703e8e490f32e5f0a8ca769ba9d774ba269ccc552bdc4e928da"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "3a11e173131e5188fb3a5f8053eb121268932e7f23c16aae053d34858a09491e"
+    },
+    {
+      "path": "source/fonts/LICENSE.txt",
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "6b01ffcfe9120c776304e404d5fc0ed58c608d93f837918c6a2ca334de87e9b9"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b3185d002f2675b3710ba2164e17a7b401c6d73f2ecaf50689e0d3af3d04948d"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "1a3aefef68957e94f874f3c8811faeffbf37a8589b2ab3cc2b3c10ddc65812b8"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs float-valve.png"
+    ],
+    "files": [
+      {
+        "path": "float-valve.svg",
+        "sha256": "9156069ce6ff42e22edf5dab4bf5619341f6dd9df36e58f304784e91d330f60b"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/fonts/LiberationSans-Bold.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Bold.ttf",
+      "sha256": "3973aa5054fb467dd5627245d3dc82e37bf16fe075756156a570455871351582"
+    },
+    {
+      "path": "source/fonts/LiberationSans-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Regular.ttf",
+      "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144"
+    },
+    {
+      "path": "source/fonts/LiberationSerif-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-Regular.ttf",
+      "sha256": "705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65"
+    }
+  ]
+}

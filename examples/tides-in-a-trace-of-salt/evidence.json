@@ -1,0 +1,74 @@
+{
+  "styleId": "silverpoint",
+  "artwork": "showcase.jpg",
+  "sha256": "5c53d84a6286ecde43073d506450840f8d541f8fbe25c5f7c43ee52913170bbc",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Calculate the projected surfaces and silverpoint stroke coverage."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Encode the rendered RGB image and retain its print resolution."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/draw.py",
+      "sha256": "848ad7e70353ee48062aca58b7a074ba0e327fadad48a6e53ec47e172f472407"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "61f1db1762ad275907e99bcd37b959fb55b3754dbdd1a42e1285eb679ae041e7"
+    },
+    {
+      "path": "source/objects.py",
+      "sha256": "2a23a6e1e3f13b8e1468f9d5fefcbc8437a0ceb6a286e6b2d64af61b2675898e"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "d6939a2e30c9a898023b253a521df2363925e3a1991c6ef3a99b7a4ad93436d9"
+    },
+    {
+      "path": "source/quill.py",
+      "sha256": "6cb5eab46534f04da6b71945914ae844e6c947c551399f1ddbc361c66d67a5b3"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "dad12bda8c57a2ccd670a01e473bd7e49505726a5942ff65dae0d383fddeca93"
+    },
+    {
+      "path": "source/rendering.py",
+      "sha256": "1bda5a6ca69b4412aac3e1492cfa7027ce0a91d724e7885802ac0562f16800c9"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "d954cb878e6740dc9b16ca142ef9d3a71969cf1fe9bedc505762966bea6e8bfb"
+    },
+    {
+      "path": "source/silverpoint.py",
+      "sha256": "10274d82e6427aba5fdeb27a46e7e893ed9cb2c1de5df20966edbe9e94c72a04"
+    }
+  ]
+}

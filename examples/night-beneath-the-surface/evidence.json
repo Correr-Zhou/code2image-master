@@ -1,0 +1,70 @@
+{
+  "styleId": "stippling",
+  "artwork": "showcase.jpg",
+  "sha256": "25696df6789dae6333b90e6b82fc0319f79588822372cfd09e3890a685ec18cf",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Individual displayed stipple dots, masks and raster composition."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Point spacing, density and surface projection."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/composition.py",
+      "sha256": "616a9008689cd75b51012a58f86f4d647ec8bff08493b58e8636067a59d2619e"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "bf1ec9d21e188eaa66f692ae2c16c83c53927d0076a067b2336cf2ed065179c0"
+    },
+    {
+      "path": "source/moth.py",
+      "sha256": "e0949fbd28398df6a7fe0b1633ea8dc60b076a9de30380d50693c4d8ffb3e808"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "5faf68f4c5e3f6a0b33d61c343fc347a795c8daa1bb31e7b16fa39174bf70ac9"
+    },
+    {
+      "path": "source/plate.py",
+      "sha256": "50c1af6fb6d0d7f2c67a212cb9bab97e15637d61484a238c56e5c9555a3a12ff"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "0ed46214571da71815c5d4748d4b7fc82f90009d85a868622ad0f9364b1805fb"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "4d31bf9836e3e65fb3156255636aad49450115bc8bc329738c01101bb4893aec"
+    },
+    {
+      "path": "source/stone.py",
+      "sha256": "66d6970838ef3ae9dcb43d660aa9f405ba78f30483c93ca33d83389b2abaeb46"
+    }
+  ]
+}

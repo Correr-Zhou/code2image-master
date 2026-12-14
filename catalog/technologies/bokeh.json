@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bokeh",
+  "name": "Bokeh",
+  "aliases": [
+    "Bokeh charts"
+  ],
+  "kind": "library",
+  "summary": "Connects multiple views to the same data source in the browser so selected points can be tracked across views, with hover tooltips and zooming.",
+  "tags": [
+    "interactive Python plots",
+    "linked selection",
+    "linked scatter plots",
+    "interactive charts",
+    "shared data source",
+    "linked brushing"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "Python source code",
+    "columnar data",
+    "standalone HTML or server application configuration"
+  ],
+  "outputs": [
+    "interactive HTML",
+    "PNG or SVG export via a browser driver (requires the corresponding support)"
+  ],
+  "editable": [
+    "Python source code",
+    "ColumnDataSource fields",
+    "glyph and interaction settings"
+  ],
+  "preparation": "python",
+  "status": "documented",
+  "limitations": [
+    "Interactions in standalone HTML run in the browser. Bitmap export also requires a compatible browser driver."
+  ],
+  "sources": [
+    "https://bokeh.org/",
+    "https://docs.bokeh.org/en/latest/docs/user_guide/basic/data.html"
+  ],
+  "reference": "references/bokeh.md",
+  "evidence": []
+}

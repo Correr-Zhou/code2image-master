@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "halftone",
+  "name": "Halftone printing",
+  "aliases": [
+    "Halftone printing",
+    "Halftone",
+    "amplitude-modulated dots"
+  ],
+  "summary": "At a fixed screen pitch, amplitude-modulated dots convey tone through their area. In the shadows, ink dots join up, leaving progressively smaller white holes.",
+  "tags": {
+    "domain": [
+      "printmaking"
+    ],
+    "technique": [
+      "amplitude-modulated screening",
+      "screen angle",
+      "dot area coverage"
+    ],
+    "category": [
+      "Separations, plates and impressions"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/halftone/STYLE.md",
+    "techniques": "../styles/halftone/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Map continuous tone onto a periodic threshold screen with a common origin, pitch and screen angle. Use the ink area fraction to generate a binary halftone that progresses from black dots to white holes. Save the screen function and grayscale strip parameters."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Read the grayscale original and output the binary halftone PNG on the target pixel grid without interpolation. Keep a grayscale test strip generated with the same screen parameters."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At finished size, check the ink area at each tonal step, the white holes in the shadows and the image detail. Dot gain on press still requires a separate print proof."
+      ]
+    },
+    {
+      "id": "the-velodrome-holds-its-breath",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Build a fixed-pitch variable-area ink screen from the artwork tones."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw tone masks and export the print."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-velodrome-holds-its-breath/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-velodrome-holds-its-breath/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,43 @@
+{
+  "width": 2560,
+  "height": 1440,
+  "view": [
+    44,
+    23,
+    -6
+  ],
+  "offsets": [
+    -1.7,
+    0,
+    3.65,
+    6.674,
+    9.124
+  ],
+  "bolt_angles_degrees": [
+    81,
+    201,
+    321
+  ],
+  "palette": {
+    "enamel": "215052",
+    "teal": "366868",
+    "bronze": "ac814e",
+    "brass": "cda46a",
+    "steel": "899795",
+    "shutter": "37464b",
+    "dark": "25383c",
+    "fixed": "61706d",
+    "reflector": "cedace",
+    "glass": "b9e3d9",
+    "red": "af543a",
+    "wood": "76533a",
+    "bulb": "f1ce87"
+  },
+  "labels": [
+    "Hand crank",
+    "Lamp frame",
+    "Rotating shutter",
+    "Fresnel lens",
+    "Retaining screws"
+  ]
+}

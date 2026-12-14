@@ -1,0 +1,90 @@
+{
+  "styleId": "comic-inking",
+  "artwork": "showcase.jpg",
+  "sha256": "574fbfd3ed65d1f17f130fcf0ad8d77f4d773f3a056430f2117b24d2b2a22b51",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the varied ink contours, connected pulling gesture, and bell and tower silhouettes."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c674c222830aa2d07ab69b41cc7bf34793611c016ac1d19c7d0acf112cea57d0"
+    },
+    {
+      "path": "source/construction.py",
+      "sha256": "b12ed65387c280d7eb9edf407fce41c83a6debaf1d903f35dc7cda0284cec61e"
+    },
+    {
+      "path": "source/metal.py",
+      "sha256": "11e287e79555152edf346e466668636f49a9c7afb38c4ad8109852a607a8a318"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "e3ce8e160b0163a8e8caf68e89c276651b961a8bf28ecb4a15d61e055bcec643"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "6438295835ea45163c8e77893f126e140f882d8ef2baaaa453d15f1ea3a9bc42"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "e690880a1ea9a079579d0348d51a7c64c770d66cead125ddff7099d1a75a53f0"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "3941541365ce354077842f75b7c7ff03392ae0b61729844984e02429645e03e8"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "c241a984ba8268ff6881f906ad348b72d297d1c055580ec75b3ae62e9333a595"
+    },
+    {
+      "path": "source/ringer.py",
+      "sha256": "ff308c2e5d8cc9455f48f34658061d60ba31f7cf678ae255e2bf2df859743ddc"
+    },
+    {
+      "path": "source/tower.py",
+      "sha256": "4d83988e4d78dbb0d636d50e435269e79ff2ec830e374b0fcf500d9d347f90ce"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B paint.py artwork.svg",
+      "node render.cjs vector.png artwork.svg"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "b83e8f766e752a6cb2d94cfcb9cce0c0a7498ec6e0c11499788af7bb4600f777"
+      }
+    ]
+  }
+}

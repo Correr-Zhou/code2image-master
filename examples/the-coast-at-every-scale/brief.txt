@@ -1,0 +1,3 @@
+Draw an original fractal artwork in which an immense coastline breaks into headlands, coves and tide pools that recall its overall outline. Let the reader discover the same kind of turn at three visible scales, while one quiet expanse of sea gives the coast its grandeur. Use a reproducible recursive or fractal construction and control how detail changes with scale. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

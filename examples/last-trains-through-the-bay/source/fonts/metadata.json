@@ -1,0 +1,26 @@
+{
+  "LiberationMono-Regular.ttf": {
+    "family": "Liberation Mono",
+    "style": "Regular",
+    "version": "Version 2.1.5",
+    "sha256": "395fa5ab8d40c8eba390ced528744ea75a7f69aabf3e68b6f925ca0e39a27370"
+  },
+  "LiberationSans-Bold.ttf": {
+    "family": "Liberation Sans",
+    "style": "Bold",
+    "version": "Version 2.1.5",
+    "sha256": "3973aa5054fb467dd5627245d3dc82e37bf16fe075756156a570455871351582"
+  },
+  "LiberationSans-Regular.ttf": {
+    "family": "Liberation Sans",
+    "style": "Regular",
+    "version": "Version 2.1.5",
+    "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144"
+  },
+  "LiberationSerif-Italic.ttf": {
+    "family": "Liberation Serif",
+    "style": "Italic",
+    "version": "Version 2.1.5",
+    "sha256": "eaeaf7f2b12544ecde64290c1fa7ec403ff70fd58b313637b265400b20249242"
+  }
+}

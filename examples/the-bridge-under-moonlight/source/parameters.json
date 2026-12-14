@@ -1,0 +1,19 @@
+{
+  "backing_seed": 8531,
+  "backing_outer": [
+    10,
+    17,
+    23
+  ],
+  "backing_inner": [
+    18,
+    29,
+    37
+  ],
+  "thread_rgb": [
+    239,
+    237,
+    219
+  ],
+  "single_span_optical_density": 0.86
+}

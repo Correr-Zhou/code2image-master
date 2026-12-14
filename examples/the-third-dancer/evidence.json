@@ -1,0 +1,89 @@
+{
+  "styleId": "silhouette-narrative",
+  "artwork": "showcase.jpg",
+  "sha256": "302c9063279cf453ee2ed3f4053c63bad098f258f31ebace8d5e987f65da8073",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the original jointed silhouettes, authored shadow contours and the illuminated rehearsal room."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs",
+      "render.png"
+    ],
+    "cwd": "source",
+    "output": "render.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "8d22b9786d55f46b7bbccdcb2036fef85257814dc6417b89b9c9bb726003babc"
+    },
+    {
+      "path": "source/contours.cjs",
+      "sha256": "f5d70ac876f7c004ef9eed07ebe5f90c4e5a7f673c7acf280c102271d3eeed37"
+    },
+    {
+      "path": "source/drawing-anchors.json",
+      "sha256": "5147bc177d313ce1a0214d7595fd813a92bb6c8d5895fcc0fb87992cdcb74e46"
+    },
+    {
+      "path": "source/figures.cjs",
+      "sha256": "fdb3b436fd40fca84cafad2bbc46f02b544b3ad5ac6bdc987f4b22e408577cc8"
+    },
+    {
+      "path": "source/geometry.cjs",
+      "sha256": "5a06d629bd69c2cf80a23397d884827b557e3b0c3b006239fa632679fc3b0982"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "12c8e68dc4eeb9ad4e6550fa3cb5667eb05f825b776e46e5bdc19722c53f4794"
+    },
+    {
+      "path": "source/painting.cjs",
+      "sha256": "5d4e5ae573f8d9a218e74e9e947368a45f6989155ad4aa3ef493e9493bf9ba54"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "e63a8ca58f3573bb9630d84cd9311d92442a936bc9d72d2ca68e8a30bf143810"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "29586b18c8e11f7163f0255ba77c84cf5047e7d39752eaf42f1d5b29b2256593"
+    },
+    {
+      "path": "source/surfaces.cjs",
+      "sha256": "83ea1c0e22017eeda5018dcea7772960f48b7f0eff0aa383b9a64daf5f4f08ce"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs vector.png --write-svg the-third-dancer.svg"
+    ],
+    "files": [
+      {
+        "path": "the-third-dancer.svg",
+        "sha256": "bda7a028626b2806b558b31510bdf74384a58634426fe4470cee271c33d147ba"
+      }
+    ]
+  }
+}

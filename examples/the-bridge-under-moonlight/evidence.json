@@ -1,0 +1,81 @@
+{
+  "styleId": "string-art",
+  "artwork": "showcase.jpg",
+  "sha256": "2a96a82867fa53b6dce4138be02534c5ffb23869a9e670f4ab2b3d587eea4697",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "opencv",
+      "role": "primary",
+      "purpose": "Accumulate antialiased straight pin-to-pin spans and construct the wave guide."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Project the editable bridge construction and accumulate native winding coverage."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Export the final RGB winding artwork at 2560 × 1440."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "bridge.png"
+    ],
+    "cwd": "source",
+    "output": "bridge.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "07750acf6e2e66aa1cabccac69791b89435e0d8aba5a960714da49c623d6a030"
+    },
+    {
+      "path": "source/bridge.py",
+      "sha256": "083d240e4a5ab6a0c3606abc2b87ea0086ee2cbc8ef28cb3814f306a4d45bd2f"
+    },
+    {
+      "path": "source/generate.py",
+      "sha256": "59bd4c28e879457ca940e31a8fe12681b901af6a9b2d8728f63fe18348c8f18a"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "10441f9b6d74a8167480a6cbc1b24c8f55806c32561d0005d036b970e29c51de"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "e6341a5b7fb3eb5eca736a0c32ffd552bfcbdc92b9645b8cad4deee36216c2a4"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "a84148b2dbeacad10506865e371a2e039ee3b7d2d8b757171e8ac176d3ed3f79"
+    },
+    {
+      "path": "source/scene.json",
+      "sha256": "1d2b72a43afffcf1db1f0066126144c472fa7c709cf6dc8056ebcceafada3945"
+    }
+  ],
+  "generatedFiles": {
+    "cwd": "source",
+    "command": "python generate.py --output winding.json",
+    "outputs": [
+      {
+        "path": "winding.json",
+        "verification": "equivalent-json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "styleId": "chalk-drawing",
+  "artwork": "showcase.jpg",
+  "sha256": "c31e26486dde2011808bee2ad8e15525a5c2651ad4d4d6341d3c8787094c9f82",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Soft chalk strokes, directional chalk ridges, masks and final composition."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Seeded paper tooth, pigment fields, spatial projections and lighting."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/botany.py",
+      "sha256": "64f61aa3e755475e764fe4e852a1b4510f3c0fabbfc7b4ee0f0e4841e0437782"
+    },
+    {
+      "path": "source/chalk.py",
+      "sha256": "f98453e28b0498331ddc0f6e286fd5dedc61048a5d8867eba47954f0d34d31e6"
+    },
+    {
+      "path": "source/drawing.py",
+      "sha256": "cb66c5044fd5d774ed79c5f98f38b73a6b90b12976a2e8225dcc4140b11c5904"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b36d73fed25350bc12d27f488a717a23a6d1a4c609b32f169e591315f42dbd2a"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "3d65756e4bc703239637fae8ceca5dab6bb47e1aa7eabc859fda053dbdfafd91"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/room.py",
+      "sha256": "c32b2aea63112d819e411312a01a6670e2cd66c9c507577cc2dcdac7994ebb1f"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "57c6e2cb0ffc48b39462b58f5888d5a3ef995bae1bf166bb5ddca6b20d14fa06"
+    }
+  ]
+}

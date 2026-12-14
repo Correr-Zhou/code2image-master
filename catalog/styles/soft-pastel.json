@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "soft-pastel",
+  "name": "Soft pastel",
+  "aliases": [
+    "Soft pastel",
+    "Soft pastel drawing",
+    "Pastel painting",
+    "Soft pastels"
+  ],
+  "summary": "Warm and cool patches of pastel sit side by side on the tooth of the paper. A sideways rub softens a turn in the form, and the tip of the stick leaves crisp, broken strokes on the lit side.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "pastel layering",
+      "colored paper ground",
+      "granular pastel edges"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/soft-pastel/STYLE.md",
+    "techniques": "../styles/soft-pastel/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Use the tooth across the whole sheet to control how much pastel the side of the stick deposits. Interleave short warm and cool strokes where the form turns, and use local masks to drag pigment only in areas of loose powder. Deliver the paper ground, the warm and cool marks, the smudging parameters, and the PNG."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Inspect the warm and cool pastel marks and the gaps of exposed paper up close. At reduced size, check that broad turns of form and freshly laid short highlights are still distinguishable."
+      ]
+    },
+    {
+      "id": "where-the-dunes-keep-the-day",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Layer soft pastel grains and directional color deposits."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Draw editable silhouettes and masks and export the artwork."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/where-the-dunes-keep-the-day/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/where-the-dunes-keep-the-day/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

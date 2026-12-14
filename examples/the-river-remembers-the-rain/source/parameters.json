@@ -1,0 +1,14 @@
+{
+  "title": "The River Remembers the Rain",
+  "size": [2560, 1440],
+  "seed": 41821,
+  "mark_spacing": 1.0,
+  "camera": {"yaw": 10, "elevation": 18, "roll": -5, "zoom": 1.03, "offset": [5, 5]},
+  "fish_offset": [10, 45],
+  "palette": {
+    "paper":"#f6ecd4", "ink":"#183a40", "night":"#163e48", "blue":"#245d69",
+    "teal":"#287f7e", "jade":"#6bafa1", "celadon":"#a4c9ac", "cream":"#f6e6b8",
+    "yellow":"#efbd51", "red":"#b84b36", "flame":"#db7348", "wine":"#813f36",
+    "clay":"#c68e60", "earth":"#ad7950", "silt":"#e3ba86", "sand":"#ead5aa"
+  }
+}

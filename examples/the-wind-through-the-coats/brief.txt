@@ -1,0 +1,2 @@
+Draw a marker illustration titled “The Wind Through the Coats.” At a late-night bus stop on a mountain pass, two maintenance workers have just stepped out of a snowplow that has come to a stop. One shakes open a brightly colored windproof jacket and offers it to the other. The wind catches and lifts the jacket. Convey the cold wind, the workers’ post-shift fatigue, and this small gesture of care.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

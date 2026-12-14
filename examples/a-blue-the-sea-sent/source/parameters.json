@@ -1,0 +1,11 @@
+{
+  "width": 2400,
+  "seed": 81763,
+  "pencil_pressure": 1.04,
+  "cobalt": "#23499c",
+  "shallow_water": "#a7c0b3",
+  "wrack_amber": "#9f663c",
+  "anemone_rose": "#bf7e74",
+  "camera": [10,71,1.13,-16,0],
+  "sun_shadow_per_height": [0.64,0.71]
+}

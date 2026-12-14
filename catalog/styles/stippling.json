@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "stippling",
+  "name": "Stippling",
+  "aliases": [
+    "Stippling",
+    "Pen stippling",
+    "Technical pen stippling",
+    "Ink stippling"
+  ],
+  "summary": "Vary the density of individual ink dots to build a value scale. Tighten clusters at boundaries and leave the white paper intact in the lights.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "gradations in dot density",
+      "discrete ink dots"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/stippling/STYLE.md",
+    "techniques": "../styles/stippling/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Within each value region of the subject, place separate round dots according to the ink coverage needed, controlling their spacing. Leave the light areas empty and pack dots closer together just inside occluding edges. Deliver the fixed-seed dot placement script, the dot groups, and an SVG with a five-step value test strip."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At finished size, compare the value strip and the core of the shadow. Then enlarge the image to check for accidental rows, black clumps from overlapping dots, and dots spilling over the boundaries."
+      ]
+    },
+    {
+      "id": "night-beneath-the-surface",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Individual displayed stipple dots, masks and raster composition."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Point spacing, density and surface projection."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/night-beneath-the-surface/evidence.json",
+          "scope": "Original ink stippling, with independent review of the moth’s lift, separation from stone and legible spore stems."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/night-beneath-the-surface/evidence.json",
+      "scope": "Original ink stippling, with independent review of the moth’s lift, separation from stone and legible spore stems."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "fresco",
+  "name": "Fresco",
+  "aliases": [
+    "Buon fresco",
+    "Fresco",
+    "Painting on wet plaster"
+  ],
+  "summary": "Block in broad areas of color within each section of wet plaster, integrating restrained modeling and localized seams into the wall surface.",
+  "tags": {
+    "domain": [
+      "natural-media"
+    ],
+    "technique": [
+      "wet plaster",
+      "giornata seams",
+      "wall color fields"
+    ],
+    "category": [
+      "Pigment, layers and modeling"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/fresco/STYLE.md",
+    "techniques": "../styles/fresco/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Divide the plaster into sections for each day’s work along natural turns in the composition. Within each section, layer broad color shapes, wet edges and low-contrast plaster pores. Deliver the masks for the work sections, the script for the color shapes and a PNG of the whole wall."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "First check the action and the folds of the clothing at the intended viewing distance. Then look closely to see whether contours meet across the seams between days’ work."
+      ]
+    },
+    {
+      "id": "the-orchard-on-the-stair",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Editable contours for figures, orchard, distant settlement and basket."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Projects the shared scene, solves limb positions, and varies absorption across the plaster."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterizes the native pigment shapes."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Resamples the mineral ground and encodes the finished RGB PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-orchard-on-the-stair/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-orchard-on-the-stair/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

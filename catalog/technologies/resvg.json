@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "resvg",
+  "name": "resvg",
+  "aliases": [
+    "resvg-js",
+    "@resvg/resvg-js",
+    "SVG to PNG",
+    "SVG renderer"
+  ],
+  "kind": "library",
+  "summary": "Rasterizes authored SVG into PNG for finished vector illustrations or intermediate print layouts.",
+  "tags": [
+    "svg",
+    "rasterization",
+    "conversion",
+    "vector-to-raster conversion",
+    "SVG rasterization",
+    "transparent background export",
+    "path preview",
+    "SVG to PNG",
+    "raster preview"
+  ],
+  "backends": [
+    "node"
+  ],
+  "inputs": [
+    "image/svg+xml"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "original SVG source"
+  ],
+  "preparation": "npm",
+  "status": "verified",
+  "limitations": [
+    "The linked works declare @resvg/resvg-js 2.6.2, which needs native bindings for the host platform.",
+    "Declare the dimensions and load the specific fonts used by the drawing. Check filter effects and resource support for each input.",
+    "Keep the upstream SVG or its original generator to edit geometry, lines or live text."
+  ],
+  "sources": [
+    "https://github.com/thx/resvg-js"
+  ],
+  "reference": "references/resvg.md",
+  "evidence": [
+    {
+      "path": "../examples/spring-beneath-the-bridge/evidence.json",
+      "scope": "Spring Beneath the Bridge. resvg rasterizes the editable SVG pen drawing."
+    },
+    {
+      "path": "../examples/the-sail-comes-down/evidence.json",
+      "scope": "The Sail Comes Down. resvg rasterizes the carved plate before the single-ink impression."
+    },
+    {
+      "path": "../examples/read-the-city/evidence.json",
+      "scope": "Read the City. resvg rasterizes the editable typography poster with its bundled fonts."
+    }
+  ]
+}

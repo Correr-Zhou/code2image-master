@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "vega",
+  "name": "Vega",
+  "aliases": [
+    "Vega"
+  ],
+  "kind": "library",
+  "summary": "Defines dataflows, scales, marks and signals explicitly for graphics that need custom interactions or layouts.",
+  "tags": [
+    "declarative visualization",
+    "dataflow graphics",
+    "signal-driven interaction",
+    "custom marks",
+    "interactive data visualization",
+    "dataflow visualization"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "Vega JSON specification",
+    "datasets",
+    "initial signal values"
+  ],
+  "outputs": [
+    "interactive browser view",
+    "SVG（View.toSVG）",
+    "supported raster outputs"
+  ],
+  "editable": [
+    "specification",
+    "dataflow",
+    "signals and scales"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "A static document does not replay signals or event streams. The host must provide the data and renderer used by the view."
+  ],
+  "sources": [
+    "https://vega.github.io/vega/",
+    "https://vega.github.io/vega/docs/view/"
+  ],
+  "reference": "references/vega.md",
+  "evidence": []
+}

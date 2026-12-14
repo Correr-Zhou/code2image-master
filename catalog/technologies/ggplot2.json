@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "ggplot2",
+  "name": "ggplot2",
+  "aliases": [
+    "R plotting"
+  ],
+  "kind": "library",
+  "summary": "Organize R graphics by data, mappings, statistical transformations, and layers so that plots can share layouts, facets, and scales.",
+  "tags": [
+    "grammar of graphics",
+    "grammar-based graphics",
+    "faceted statistical plots",
+    "layer mappings",
+    "group comparisons"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "R source code",
+    "data.frame",
+    "field mappings"
+  ],
+  "outputs": [
+    "ggplot object",
+    "SVG, PDF, or PNG, depending on the R graphics device"
+  ],
+  "editable": [
+    "layers",
+    "aesthetic mappings",
+    "facets, data, and themes"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "Requires R and ggplot2. The selected graphics device determines the output fonts and what remains editable."
+  ],
+  "sources": [
+    "https://ggplot2.tidyverse.org/",
+    "https://ggplot2.tidyverse.org/reference/geom_bar.html"
+  ],
+  "reference": "references/ggplot2.md",
+  "evidence": []
+}

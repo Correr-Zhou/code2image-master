@@ -1,0 +1,78 @@
+{
+  "styleId": "modular-game-environment",
+  "artwork": "showcase.jpg",
+  "sha256": "57ed124da9ed630110dd8bcdc20e06c4cd777305b0abc5feee0b2503c9bae88e",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Constructs and projects the reusable 3D kit and supplies the numerical scene, optical-depth, shadow and material buffers."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Resamples the atmospheric and geometry passes and encodes the final antialiased PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "-B",
+      "render.py",
+      "final.png"
+    ],
+    "output": "final.png",
+    "env": {
+      "NUMBA_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "885ea211ccdef062b03aa76f8edbc5f127a27bb2dd1ad89a40e17b167a6efec1"
+    },
+    {
+      "path": "source/atmosphere.py",
+      "sha256": "29b5f4bbd59a1a822145a75f371b1e2ad63ce1697b2803543819d55fe67815ad"
+    },
+    {
+      "path": "source/clouds.py",
+      "sha256": "b9bcdf370f81e8d32ed9e4665b8134dc34da1c247fd21e7b3c356642bd42e028"
+    },
+    {
+      "path": "source/finish_kit.py",
+      "sha256": "06e5731582ac9f62c8de4680429e9f05e0edc03eb9b458e0a56974793cd83547"
+    },
+    {
+      "path": "source/kit.py",
+      "sha256": "868274e64521e68f013d19459850ef2225a05f978280ace1f44315b642c7bf97"
+    },
+    {
+      "path": "source/machinery.py",
+      "sha256": "70b35e3b3f5ac151934cdbaaf460836d30704f50c6368eaccff2a5fad93f6e58"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "902790b9415d5cba9208b44aae6da7376feb30d0b19400cb1f043c275372fd6c"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "5453f84993782af1c2615a0a7d3a3412aa5af47eaa0b11ed8477e47db412d4dc"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "78ea8bd596ab791aff71c1bf291ab3de4b1f55bd656195f8df3969ee377f26bf"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "styleId": "caricature",
+  "artwork": "showcase.jpg",
+  "sha256": "2e36db80a40acf743ce2a33274550fe3a6eaf3378f5cb8ced4eb6a2c548adb55",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Native editable paths, occlusion groups and projected chamber geometry."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the vector drawing at publication dimensions."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs"
+    ],
+    "output": "render.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "4a3cd0f251f123bd43fed227ab50e0789d544490a96640670670fedb0f153fc9"
+    },
+    {
+      "path": "source/generate.py",
+      "sha256": "71dee9777044846f0b315525f3d82f3cec1b3208f3d281b07cfc03a530f315bc"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "5a2596a05ce1140dcc671f0f83eacb813423c8f3654ab4a2155555da7e2b88bf"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "b124ff77fdd7954d39a1e9f931aa65128e330fe5a7c9da1e1915c4a2158cb415"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "3bbc930acb64b3d7a93d12c4cc5c3745c14ceae62c5c9f45c0ffb5a38423364d"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "696153ac286fc1921881b93d534433eb9927ea1e817c686fd9512b0f86e6a1b5"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 generate.py",
+      "node render.cjs"
+    ],
+    "files": [
+      {
+        "path": "artwork.svg",
+        "sha256": "407e78b257e223cd26ce1f9ccbaa3d60141d5ce81b28926b105c1821454d88cc"
+      }
+    ]
+  }
+}

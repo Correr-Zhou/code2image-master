@@ -1,0 +1,3 @@
+Tell a short data story about a fictional heatwave evening. A riverside promenade and an inland square start at similar temperatures, but the promenade cools much sooner after sunset. Use a documented synthetic series and tightly connected annotated comparisons to make the separation and its timing clear. Let the reader feel the long wait for relief and find the exact values that establish the story. Give the annotations a clear reading order and avoid presenting the example as observed city data.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

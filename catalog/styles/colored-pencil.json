@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "colored-pencil",
+  "name": "Colored pencil",
+  "aliases": [
+    "Colored pencil",
+    "colour pencil",
+    "Colored pencil drawing"
+  ],
+  "summary": "Use fine, closely spaced strokes that follow the form and build up layers of color to convey shape and material in figures and still lifes.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "technique": [
+      "layered pigment",
+      "form-following strokes",
+      "dry color layering",
+      "paper grain"
+    ],
+    "category": [
+      "Marks, lines and grain"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/colored-pencil/STYLE.md",
+    "techniques": "../styles/colored-pencil/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "a-blue-the-sea-sent",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Colored pencil marks, masks and raster layering."
+        },
+        {
+          "id": "numpy",
+          "role": "support",
+          "purpose": "Pigment and paper fields, projection and refraction."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-blue-the-sea-sent/evidence.json",
+          "scope": "Original colored-pencil tide pool, with independent review of the cobalt glass, rock contacts and differentiated pencil marks."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-blue-the-sea-sent/evidence.json",
+      "scope": "Original colored-pencil tide pool, with independent review of the cobalt glass, rock contacts and differentiated pencil marks."
+    }
+  ],
+  "limitations": [
+    "Verification covers the linked artwork, tools and recorded execution environment."
+  ]
+}

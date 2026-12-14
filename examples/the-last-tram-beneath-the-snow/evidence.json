@@ -1,0 +1,69 @@
+{
+  "styleId": "pixel-art",
+  "artwork": "showcase.jpg",
+  "sha256": "c5c30e70dfd16eafc74a3ac81a422f86a5ee828d38e0bb35395eaa3a6e9f09fc",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draw the original logical grid and enlarge it by exact nearest-neighbor sampling."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Project rail geometry and compute occlusion and the ground light guide."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "replayed.png"
+    ],
+    "cwd": "source",
+    "output": "replayed.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "06f72c5a6c5a0ebaefeea9cd132317afc05d6c74656d2b1fba0d70049c996658"
+    },
+    {
+      "path": "source/ground.py",
+      "sha256": "1b0e5b6089ea4d32ae71e9f40fb50978fbd5aa6c7b5b2d90f720bc06de1d65cd"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "9e2075a0d3a08100e3e61cf05698dc2e506420da43a78d5661fc09dedab42428"
+    },
+    {
+      "path": "source/pixels.py",
+      "sha256": "6354b7e112586e646ea485cf6fda02c8345b56857f0b35da043eb97a9bca9bd7"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "d8213f5a94e1f7869d780a4ed49bc75411b91fe237dedf426573793a343f4508"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "ae76754a2f6da7cdfd2c9a0b8c1b267eed4033327479c2ff4cdc3ffe1f4b4a9c"
+    },
+    {
+      "path": "source/setting.py",
+      "sha256": "a75be754719544833631dab380bb0f047dd778353679adb01a5f40d2eaa54e39"
+    },
+    {
+      "path": "source/vehicle.py",
+      "sha256": "278541fe6c3cb4c7c7c93f0b0222b42bb47b0a0ac1cafca6a42c325f16937d6a"
+    }
+  ]
+}

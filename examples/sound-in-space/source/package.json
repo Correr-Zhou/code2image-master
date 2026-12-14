@@ -1,0 +1,8 @@
+{
+  "name": "sound-in-space-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable exhibition poster and PNG renderer",
+  "engines": { "node": "22.22.3" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

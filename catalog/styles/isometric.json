@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "isometric",
+  "name": "Isometric illustration",
+  "aliases": [
+    "Isometric illustration",
+    "Isometric drawing",
+    "Axonometric illustration"
+  ],
+  "summary": "Build modules in parallel projection with equal foreshortening along all three axes. Use level heights, shared corners and the order of occlusion to explain the structure of the scene.",
+  "tags": {
+    "domain": [
+      "projection"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "isometric drawing",
+      "isometric projection",
+      "isometric view",
+      "axial projection",
+      "orthographic projection",
+      "module coordinates",
+      "occlusion ordering"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/isometric/STYLE.md",
+    "techniques": "../styles/isometric/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Project every corner from the same set of 3D module coordinates using three equal-length axis vectors. Draw exposed faces in depth order and split partially hidden faces where forms interlock. Deliver the module coordinate table and an SVG with numbered faces."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Measure the projected lengths of the three unit axes. Use a set of steps in front and another farther back to check shared corners, the projection of circular faces and the order of occlusion."
+      ]
+    },
+    {
+      "id": "orthographic-camera",
+      "tools": [
+        {
+          "id": "threejs",
+          "role": "primary",
+          "purpose": "When comparing camera positions, keep the same scene. Use an orthographic camera at a position where the offsets from the target along all three coordinates have the same absolute value. Keep the framing scale fixed. Retain the scene, the camera positions and the transforms for each view."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Use three equal unit axes to check their projected lengths on screen. Recalculate occlusion for the new view after every camera change. Softly lit illustrations made with Three.js belong to a different style route."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-garden-on-three-levels/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

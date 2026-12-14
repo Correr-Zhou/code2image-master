@@ -1,0 +1,15 @@
+{
+  "title": "The Watchmaker’s Midnight",
+  "width": 2560,
+  "height": 1440,
+  "camera": {"az": 49, "el": 37, "span": 6.56, "cx": 0.545, "cy": 0.726},
+  "lid_degrees": 132,
+  "loose_xy": [-0.85, -1.30],
+  "light_azimuth": -54,
+  "light_elevation": 48,
+  "seed": 187403,
+  "ink": [10, 9, 9],
+  "paper": [244, 226, 194],
+  "rocker_grain": 1.0,
+  "burnish": 1.0
+}

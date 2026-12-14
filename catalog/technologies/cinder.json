@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "cinder",
+  "name": "Cinder",
+  "aliases": [
+    "Cinder",
+    "C++ creative coding"
+  ],
+  "kind": "library",
+  "summary": "Uses Cinder's C++ OpenGL interface to organize geometry, shaders and cameras into reusable batches and produce output through an offscreen framebuffer.",
+  "tags": [
+    "C++ creative coding",
+    "gl::Batch",
+    "gl::Fbo",
+    "scoped OpenGL state",
+    "C++ graphics",
+    "offscreen rendering",
+    "scoped matrices",
+    "geometry batches"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Cinder C++ application source code",
+    "geometry sources, GLSL programs and texture assets",
+    "viewport, camera, and FBO size"
+  ],
+  "outputs": [
+    "FBO color texture",
+    "image/png (via writeImage after reading the image back to the CPU)"
+  ],
+  "editable": [
+    "C++ project and assets",
+    "geometry construction, shaders, matrices and camera parameters"
+  ],
+  "preparation": "custom",
+  "status": "documented",
+  "limitations": [
+    "GL drawing in Cinder depends on the platform's graphics context and the available GLSL version. Window pixel density and the offscreen viewport must be set separately."
+  ],
+  "sources": [
+    "https://libcinder.org/",
+    "https://libcinder.org/docs/namespacecinder_1_1gl.html",
+    "https://libcinder.org/docs/classcinder_1_1gl_1_1_fbo.html",
+    "https://libcinder.org/docs/classcinder_1_1gl_1_1_batch.html",
+    "https://github.com/cinder/Cinder/blob/master/include/cinder/gl/Fbo.h"
+  ],
+  "reference": "references/cinder.md",
+  "evidence": []
+}

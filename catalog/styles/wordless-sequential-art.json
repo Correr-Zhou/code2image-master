@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "wordless-sequential-art",
+  "name": "Wordless sequential art",
+  "aliases": [
+    "Wordless sequential art",
+    "Wordless comics",
+    "Silent comics",
+    "Comics without words",
+    "Pantomime comics"
+  ],
+  "summary": "Give readers props, eyelines, and outcomes of actions to compare across successive panels, so they can infer the time that passes and the causal links left out between panels.",
+  "tags": {
+    "domain": [
+      "illustration"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "ellipsis between panels",
+      "panel continuity",
+      "eyeline matching",
+      "panel pacing",
+      "page turns"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/wordless-sequential-art/STYLE.md",
+    "techniques": "../styles/wordless-sequential-art/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Lay out the panels in sequence on each page, reusing the distinctive shapes of characters and props. In adjacent panels, record eyelines, where one action picks up from the last, and the states that have changed. Deliver an SVG that preserves panel order, gutters, prop IDs, and page margins."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Read the finished sequence in order without words. Check whether the visible changes let readers infer the direction of movement across panels, follow the props from panel to panel, and understand the consequences revealed after a page turn."
+      ]
+    },
+    {
+      "id": "a-place-in-the-sun",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the consistent café set, original character gestures and chair contacts, and the panel-to-panel light relationships."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-place-in-the-sun/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-place-in-the-sun/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

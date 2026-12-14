@@ -1,0 +1,3 @@
+Create a three- or four-panel wordless story titled “A Place in the Sun” on a single landscape canvas. A café worker notices a regular pause beside an empty chair that is in shade. The worker moves the chair into the sun, and later the reader sees the same regular quietly occupying it. Use a recurring prop or spatial landmark, readable contact while the chair moves, and a visible change of light to make the small act of care understandable without text. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

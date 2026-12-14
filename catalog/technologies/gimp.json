@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "gimp",
+  "name": "GIMP",
+  "aliases": [
+    "GNU Image Manipulation Program"
+  ],
+  "kind": "application",
+  "summary": "Use raster layers, selections, and layer masks to composite specific areas of an image. This suits images where the boundaries between visible and hidden areas need to remain editable.",
+  "tags": [
+    "raster editing/application automation",
+    "raster compositing",
+    "layer masks",
+    "selection refinement",
+    "XCF layers",
+    "raster layer mask"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "XCF or programmatically generated raster layers",
+    "GIMP plug-ins and parameters"
+  ],
+  "outputs": [
+    "XCF",
+    "PNG and other export formats"
+  ],
+  "editable": [
+    "layers, masks, and the native project",
+    "plug-in source code"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The plug-in and batch interfaces differ between GIMP 2 and 3. XCF and exported bitmaps support different kinds of edits."
+  ],
+  "sources": [
+    "https://www.gimp.org/",
+    "https://developer.gimp.org/api/3.0/libgimp/"
+  ],
+  "reference": "references/gimp.md",
+  "evidence": []
+}

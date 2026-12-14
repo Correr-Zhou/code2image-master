@@ -1,0 +1,9 @@
+{
+  "name": "room-for-a-pause",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable two-dimensional drawing for a public reading room",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

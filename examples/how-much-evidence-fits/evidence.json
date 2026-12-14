@@ -1,0 +1,91 @@
+{
+  "styleId": "scientific-results-figures",
+  "artwork": "showcase.jpg",
+  "sha256": "9596ea17f90b6a66d8cfc84435d3bdf8cf25956b6bd25aac19bf706c4fb945c4",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "matplotlib",
+      "role": "primary",
+      "purpose": "Draw the paired budget curves, grouped bars, error ring and typography from the synthetic analysis table."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "final.png"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "6e53205aa7dfc5f5462c915d899ac7125c009212474a037a8ce84f377485c5ca"
+    },
+    {
+      "path": "source/analyze.py",
+      "sha256": "ee040d917e3816397449327f95e5e8415aa465445369ebace7f60414f3fb45ff"
+    },
+    {
+      "path": "source/font_assets.py",
+      "sha256": "b825562b5ea51a2acb40e6cd52d6ea49c467e14b3d44a80dae08c740221ad8cc"
+    },
+    {
+      "path": "source/fonts/LICENSE_DEJAVU",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e"
+    },
+    {
+      "path": "source/make_data.py",
+      "sha256": "7b4e1f101f4d4b33398f50e877e9af9c62e8c27fcfc4c8ef11599794476074b8"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "87bd89120e665c15d29fc591be84e17d1d6c0294fc9efa4fa31eab83f037c352"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "c05103416c926d504794c21804c633fa6bfc9c4726d92c2ff68e0bdf23e35459"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "ccce218ffc2a52bc96c1b3a902b70eb0c61fc8241155c3c618f7fec6fa8954b6"
+    }
+  ],
+  "generatedFiles": {
+    "cwd": "source",
+    "command": "python3 make_data.py",
+    "outputs": [
+      {
+        "path": "questions.csv",
+        "verification": "byte-identical"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/fonts/DejaVuSans-Bold.ttf",
+      "asset": "fonts/assets/showcase/DejaVuSans-Bold.ttf",
+      "sha256": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+    },
+    {
+      "path": "source/fonts/DejaVuSans.ttf",
+      "asset": "fonts/assets/DejaVuSans.ttf",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22"
+    },
+    {
+      "path": "source/fonts/DejaVuSerif.ttf",
+      "asset": "runtime/workbench-fonts/dejavu-serif-regular/font.ttf",
+      "sha256": "107244956e9962b9e96faccdc551825e0ae0898ae13737133e1b921a2fd35ffa"
+    }
+  ]
+}

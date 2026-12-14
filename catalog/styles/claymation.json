@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "claymation",
+  "name": "Clay stop-motion look",
+  "aliases": [
+    "Claymation",
+    "Clay stop motion",
+    "Clay animation",
+    "Stop-motion clay animation"
+  ],
+  "summary": "Flattened joints, undulations left by hand modeling and diffuse reflections under studio lights make a posed character read as a clay puppet that can be repositioned by hand.",
+  "tags": {
+    "domain": [
+      "3d"
+    ],
+    "category": [
+      "Spatial modeling and lighting"
+    ],
+    "technique": [
+      "hand-modeled clay puppet",
+      "pressure marks",
+      "stop motion puppet",
+      "roughness",
+      "stop-motion set"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/claymation/STYLE.md",
+    "techniques": "../styles/claymation/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "blender",
+          "role": "primary",
+          "purpose": "Use a script to join lumps of clay into a poseable character. Flatten the contact surfaces at the joints and confine finger-pad impressions to places pinched together. Deliver a scene in which the joints, platform and studio lights can be moved independently, along with the source script and a still frame."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Make small changes to the pose of the limbs and inspect the seams and contact shadows. Then check at final image size whether the impressions preserve the direction of the pinching motion. This approach covers a single frame."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-jar-wont-budge/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

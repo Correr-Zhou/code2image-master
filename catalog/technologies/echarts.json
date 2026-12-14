@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "echarts",
+  "name": "ECharts",
+  "aliases": [
+    "Baidu charts"
+  ],
+  "kind": "library",
+  "summary": "Uses the option configuration to describe browser charts and keep the timeline, legend, data mappings and interactions consistent.",
+  "tags": [
+    "data visualization",
+    "gauge chart",
+    "data dashboard",
+    "dual-axis chart",
+    "linked legend interactions",
+    "dashboard charts"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript option",
+    "dataset table and dimension names",
+    "container dimensions"
+  ],
+  "outputs": [
+    "interactive web page",
+    "Canvas or SVG rendering"
+  ],
+  "editable": [
+    "option configuration",
+    "data table",
+    "series and dimension mappings"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Static output preserves the current view. Filtering, tooltips and replay require the web page, configuration and data."
+  ],
+  "sources": [
+    "https://echarts.apache.org/",
+    "https://echarts.apache.org/handbook/en/concepts/dataset/"
+  ],
+  "reference": "references/echarts.md",
+  "evidence": []
+}

@@ -1,0 +1,97 @@
+{
+  "styleId": "brocade-tapestry",
+  "artwork": "showcase.jpg",
+  "sha256": "9190994d56472e076c2208b7e0db286443267045cfe5c52f88cf734dc94a4efd",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "pillow",
+      "role": "primary",
+      "purpose": "Draw and composite the editable cartoon and visible yarn surface."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Sample a weave grid and model the yarn relief and hanging shape."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "ce16ad341cdcdf9be23f3eb970ffef598ff52c1dbd12f478816ca355f9986794"
+    },
+    {
+      "path": "source/cartoon.py",
+      "sha256": "6ad233149207d54c41e321858a4e491519dde124f43c0eab307b9ff09e06f621"
+    },
+    {
+      "path": "source/export_svg.py",
+      "sha256": "664c1ba742205b8d9242db923ec7c2f8a192b2b11c05989d6fc9c7d11a333f3a"
+    },
+    {
+      "path": "source/flock.py",
+      "sha256": "dcdbda05e6f3b737c2079e5a22d00fa8a2e93345e3fd9087cacbc05fc6723fac"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "fb755a2071b88ff1d548e8ef37ba21d345deeb92a14fec27e4cffdf601124b90"
+    },
+    {
+      "path": "source/landscape.py",
+      "sha256": "0fe0b3aae5da02ff9e6281b19b2b07f180300ec3f7cfbba672fe34573a9d53b1"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "ed2b7e374431a4e0c5c19538e4f0d61e6b943ac36d96f7f13d79705f880ea53b"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "5f2e9767f576aa3e2d04e6d6b05cf6e17cf16e6cc838aac1d319a0d5292de29c"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/textile.py",
+      "sha256": "94285b29efd32135179433972a4f4ffb4160d6b826541bc024a1a95beaaf1962"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python export_svg.py",
+      "python render.py --output final.png"
+    ],
+    "files": [
+      {
+        "path": "cartoon.svg",
+        "sha256": "ce0724806291d93d1c1fb84295db89dba4619636aed15393a87ccc46ccbea990"
+      }
+    ],
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "stained-glass",
+  "name": "Stained glass",
+  "aliases": [
+    "Stained glass",
+    "Leaded glass",
+    "Leaded stained-glass window"
+  ],
+  "summary": "Fit pieces of glass together with lead cames to form a window. Contrasts in color and in the size of the areas that transmit light convey the backlighting.",
+  "tags": {
+    "domain": [
+      "material"
+    ],
+    "category": [
+      "Folds, assemblage and craft surfaces"
+    ],
+    "technique": [
+      "lead came network",
+      "cutting individual glass pieces",
+      "light-transmitting colored panes",
+      "glass painting"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/stained-glass/STYLE.md",
+    "techniques": "../styles/stained-glass/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Construct closed glass pieces from a common set of vertices. Put the shared edges in a separate set, with each edge appearing once, to form the lead came network. Clip each texture to its own piece. Deliver an SVG that preserves the piece numbers, the palette of transmitted colors, the cames, and the frame."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Trace each main came to a joint or the frame. Check that each internal edge is drawn only once, then assess whether the backlit contrast and the narrowest pointed pieces still work at delivery size."
+      ]
+    },
+    {
+      "id": "a-window-for-returning",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Project the shared harbor and wave geometry, calculate pane absorption and directional glass variation, and model the lead profile."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Rasterize visible glass pieces, apply enamel marks, and encode the finished RGB PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-window-for-returning/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-window-for-returning/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "canvas2d",
+  "name": "Canvas 2D",
+  "aliases": [
+    "CanvasRenderingContext2D",
+    "Canvas API",
+    "2D canvas"
+  ],
+  "kind": "runtime",
+  "summary": "Draws directly in a browser canvas and supports integer-scale pixel art exports.",
+  "tags": [
+    "raster",
+    "procedural",
+    "browser",
+    "pixels",
+    "canvas",
+    "limited palette",
+    "integer scaling",
+    "pixel art",
+    "nearest-neighbor scaling"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript source",
+    "parameters"
+  ],
+  "outputs": [
+    "image/png"
+  ],
+  "editable": [
+    "native source",
+    "parameters"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Set logical dimensions on the canvas itself. Disable image smoothing for integer enlargement and draw hard-edged pixel marks at integer coordinates.",
+    "Retain the JavaScript and parameters to edit outlines, grid points or local colors."
+  ],
+  "sources": [
+    "https://html.spec.whatwg.org/multipage/canvas.html#the-canvas-element"
+  ],
+  "evidence": [],
+  "reference": "references/canvas2d.md"
+}

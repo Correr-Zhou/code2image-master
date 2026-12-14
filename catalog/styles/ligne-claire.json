@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "id": "ligne-claire",
+  "name": "Ligne claire comics",
+  "aliases": [
+    "Ligne claire",
+    "Clear-line comics",
+    "Comics of the clear-line school",
+    "Belgian clear-line style"
+  ],
+  "summary": "Use even ink lines, clean flat colors and clearly defined surroundings so readers can follow the contours to trace actions and identify props.",
+  "tags": {
+    "domain": [
+      "drawing"
+    ],
+    "category": [
+      "Character performance and narrative illustration"
+    ],
+    "technique": [
+      "uniform-width contours",
+      "ligne claire",
+      "local color",
+      "perspective for props",
+      "line selection"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/ligne-claire/STYLE.md",
+    "techniques": "../styles/ligne-claire/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use a steady line width to draw the figures, props and scene in perspective. Break off the rear edges at overlaps and fill each object’s closed contour with flat local color. Deliver an SVG with independently switchable ink lines, object color areas and perspective guides."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Turn off the color layer and follow the contours to check which figure each hand and prop belongs to. Then check whether the spacing of distant lines and the width of foreground lines are still clear when the panel is reduced."
+      ]
+    },
+    {
+      "id": "one-floor-too-high",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the traceable stair, uniformly inked contours and original characters and fittings."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable vector drawing at the release size."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/one-floor-too-high/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/one-floor-too-high/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

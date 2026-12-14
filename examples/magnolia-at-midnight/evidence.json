@@ -1,0 +1,62 @@
+{
+  "styleId": "mother-of-pearl-lacquer",
+  "artwork": "showcase.jpg",
+  "sha256": "079b08bfb212afd765de5d3f7426e26531a38f8f6410c612e47f16bbd357c84a",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Calculates curved shell-piece geometry, lamellar color, fine growth markings and polished surface reflection."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Rasterizes cut contours, branch fragments, buds and carpels, composites the plates and writes the PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "render.py",
+      "magnolia.png"
+    ],
+    "output": "magnolia.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "a9fac7fabb2af13a59af9eac740190a2e4e153084e3c27bfccd2fac651a1fe78"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "33d94fd35d83ef7f2bce362deaeffbe744fc0302eb623faa6e66993722a58307"
+    },
+    {
+      "path": "source/nacre.py",
+      "sha256": "3f49f35f4aafa22460edee49724943870c87688abe6f7878a4fa04750b304919"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "80712a59d9120630f1ad541eaa5d58941fd175d56b947a74c62edd98c6b9692c"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "1d5037be8a23feaa696337093b23120a7521905cc7449ffe3909bcc7cb0fcbd1"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    }
+  ]
+}

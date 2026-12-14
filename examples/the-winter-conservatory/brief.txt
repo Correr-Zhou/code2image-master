@@ -1,0 +1,3 @@
+Make a line etching titled “The Winter Conservatory.” Inside an aging iron-and-glass conservatory, a palm whose lowest fronds have grown into the aisle nearly brushes the narrow arched entrance. Beyond it, quiet winter light falls through the roof grid onto old paving. The beds, entrance, and roof belong to one continuous interior. Let the viewer first feel the reach of the living frond, then discover the much slower rhythm of the ironwork farther back.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "id": "de-stijl",
+  "name": "De Stijl",
+  "aliases": [
+    "De Stijl",
+    "De Stijl movement",
+    "Dutch De Stijl movement",
+    "Neoplasticism"
+  ],
+  "summary": "Adjust the asymmetrical balance with orthogonal lines and color planes of unequal size. Let empty shapes of different widths and heights carry the composition.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Graphic composition and layout"
+    ],
+    "technique": [
+      "orthogonal divisions",
+      "asymmetrical balance",
+      "visual weight of color planes",
+      "continuous dividing lines"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/de-stijl/STYLE.md",
+    "techniques": "../styles/de-stijl/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use shared horizontal and vertical coordinates to divide the composition into rectangles of varying widths and heights. Join continuous lines and terminating lines at selected junctions. Deliver an SVG that retains the coordinates, line segments, primary-color planes, and IDs of the white-space cells."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "After moving a division, check for gaps between adjacent rectangles. Then use a black-and-white study to assess the areas of white space and the visual center of gravity of the color planes."
+      ]
+    },
+    {
+      "id": "the-open-interval",
+      "tools": [
+        {
+          "id": "pillow",
+          "role": "primary",
+          "purpose": "Rasterize the rectangular color planes and snap their shared edges to the output pixels."
+        },
+        {
+          "id": "svg",
+          "role": "support",
+          "purpose": "Preserve the editable orthogonal planes and divisions."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-open-interval/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-open-interval/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

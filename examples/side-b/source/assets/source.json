@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "entry": {
+    "id": "dejavu-sans-regular",
+    "family": "DejaVu Sans",
+    "version": "2.35",
+    "face": "Regular",
+    "weight": 400,
+    "scripts": [
+      "Latin",
+      "Cyrillic"
+    ],
+    "regions": [],
+    "defaultInstall": true,
+    "font": {
+      "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf?ref=v3.10.0",
+      "sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+      "filename": "DejaVuSans.ttf",
+      "bundledPath": "fonts/assets/DejaVuSans.ttf",
+      "bytes": 756072
+    },
+    "license": {
+      "url": "https://api.github.com/repos/matplotlib/matplotlib/contents/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU?ref=v3.10.0",
+      "sha256": "d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e",
+      "filename": "LICENSE_DEJAVU",
+      "bundledPath": "fonts/assets/LICENSE_DEJAVU",
+      "bytes": 4816
+    }
+  },
+  "source": "bundled"
+}

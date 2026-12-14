@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "imagemagick",
+  "name": "ImageMagick",
+  "aliases": [
+    "Magic Image"
+  ],
+  "kind": "application",
+  "summary": "Crop and join raster images and process channels and alpha from the command line for repeatable post-processing of existing drawing output.",
+  "tags": [
+    "command-line raster processing",
+    "raster stitching",
+    "lossless image stitching",
+    "alpha channel",
+    "image cropping",
+    "image compositing"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "image files",
+    "command sequence",
+    "image dimensions and channel settings"
+  ],
+  "outputs": [
+    "PNG, TIFF, or other output according to the selected encoder",
+    "image properties as text"
+  ],
+  "editable": [
+    "command sequence",
+    "input files and parameters"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "The local configuration determines the available encoders and security policy. An exported raster image retains only the composited pixels."
+  ],
+  "sources": [
+    "https://imagemagick.org/",
+    "https://imagemagick.org/script/command-line-processing.php"
+  ],
+  "reference": "references/imagemagick.md",
+  "evidence": []
+}

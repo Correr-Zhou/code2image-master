@@ -1,0 +1,11 @@
+{
+  "width": 2560,
+  "height": 1440,
+  "paper": "#f9f5ec",
+  "ink": "#252b2d",
+  "distantInk": "#a38c72",
+  "edgeInk": "#57544b",
+  "lineWidth": 2.55,
+  "nibAngle": -32,
+  "nibAspect": 2.0
+}

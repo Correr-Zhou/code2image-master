@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "konva",
+  "name": "Konva",
+  "aliases": [
+    "interactive canvas"
+  ],
+  "kind": "library",
+  "summary": "Organize interactive graphics into Stage, Layer, and Shape objects. Use hit detection and Transformer to build a 2D editor with selection handles.",
+  "tags": [
+    "canvas scene editing",
+    "hit detection",
+    "Transformer",
+    "layered canvas",
+    "hit testing",
+    "canvas layers",
+    "transform handles",
+    "stage serialization"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript and application state",
+    "node attributes and Stage dimensions",
+    "fonts, images, and event-binding code"
+  ],
+  "outputs": [
+    "Konva node JSON",
+    "image/png (raster export of a Stage or node)"
+  ],
+  "editable": [
+    "application state and the attributes, groups, and transforms in the node tree",
+    "image assets, listeners, and custom drawing functions saved separately"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "toJSON does not save event listeners or image objects. Transformer scaling should be written back to the data model in a way that preserves what width and height represent."
+  ],
+  "sources": [
+    "https://konvajs.org/",
+    "https://konvajs.org/docs/data_and_serialization/Serialize_a_Stage.html",
+    "https://konvajs.org/docs/select_and_transform/Basic_demo.html",
+    "https://konvajs.org/docs/data_and_serialization/High-Quality-Export.html"
+  ],
+  "reference": "references/konva.md",
+  "evidence": []
+}

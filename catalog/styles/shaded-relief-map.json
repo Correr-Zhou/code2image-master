@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "shaded-relief-map",
+  "name": "Shaded relief map",
+  "aliases": [
+    "Shaded relief map",
+    "Hillshading",
+    "Hillshaded map"
+  ],
+  "summary": "Show how slopes of different aspects on a continuous elevation surface respond to the same light source so that readers can pick out ridges, valleys, and drainage networks.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "elevation gradient",
+      "relief shading",
+      "ridges and drainage networks",
+      "hillshade"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/shaded-relief-map/STYLE.md",
+    "techniques": "../styles/shaded-relief-map/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Calculate slopes and upward-facing normals from an elevation array with known units and grid spacing. Account for the orientation of map north, then take the dot product of each normal with the primary light vector. Deliver the elevation data source, light direction, calculation script, and array of shading values."
+        },
+        {
+          "id": "matplotlib",
+          "role": "support",
+          "purpose": "Overlay the shaded relief, contours, and drainage network in the same coordinate system. Output a map with orientation and scale indicators, and retain the layers and map extent parameters."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Along a valley floor and a stretch of the drainage network, check the elevations, the course of the contours, and which way the light and dark slopes face. Then check the map scale and projection units."
+      ]
+    },
+    {
+      "id": "a-watershed-in-morning-light",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Construct the editable DEM, compute hillshading, drainage and view projections."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Render the original relief, labels and layout to QHD PNG."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/a-watershed-in-morning-light/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/a-watershed-in-morning-light/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

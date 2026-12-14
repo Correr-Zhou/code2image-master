@@ -1,0 +1,69 @@
+{
+  "styleId": "flat-vector-illustration",
+  "artwork": "showcase.jpg",
+  "sha256": "ab3e185c2cb3db4cf54c90ba75a4779feec6152f3115f8603ffb50627b0a0d42",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the editable flat shapes, the leash and purposeful silhouettes, and the broken reflection planes."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the editable vector drawing at the release size."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "da13000f3f1648b23d4ac06069c685e822aa44c171a07c35d4f2734ccb5dc67f"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "0400b3440df73e9bb4d04118c26b69e4cc5d1a4396991215e5414b11f374798e"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "f7be1182cc993df95e37d68db26b5295e1f31febdf0bd6f6571aa1ec971c97ab"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "7f14368c9b3cea68364db3e196a75e9747279ed7627ba14434bbe6baff165442"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "1f48df237a11e77c27c5e4074830330683be194b366aa75c21ba35e660c28758"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 draw.py",
+      "node render.cjs"
+    ],
+    "files": [
+      {
+        "path": "island.svg",
+        "sha256": "f660e87a96e1973131048975abf68a24af352c97cd2b2bc5d7c210389b4bcabb"
+      }
+    ]
+  }
+}

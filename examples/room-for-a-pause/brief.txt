@@ -1,0 +1,3 @@
+Design a flat minimalist graphic for a quiet public reading room. Give one small event in a large continuous field the force of a person choosing to pause. Use a very small vocabulary of shapes, a carefully judged interval and only the exact words “ROOM FOR A PAUSE”, with line breaks of your choice. Make the image reward a second look through its figure–ground relationship.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

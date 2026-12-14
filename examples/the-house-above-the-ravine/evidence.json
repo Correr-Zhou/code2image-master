@@ -1,0 +1,69 @@
+{
+  "styleId": "wood-marquetry",
+  "artwork": "showcase.jpg",
+  "sha256": "0ac86025d11a75256ce5381e282240be9f2bbab9ab915a4fb2f2d4bca467a434",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "numpy",
+      "role": "primary",
+      "purpose": "Project the terrain, build each directional grain field and calculate the natural values of the veneer cuts."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Rasterize the fitted veneer outlines and encode the full-resolution PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "a97d54deab0280c332f27a84e7a13439c6b50ecad7b5cef27df4a9f82f0f3174"
+    },
+    {
+      "path": "source/landscape.py",
+      "sha256": "efa5609455bc4b86268bfb4182a91d817e5958fb5e182fbf685386c912975637"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "f7616e7f396b12fa3e477d9a8af1eacdb798a6b3288eae38123648fe520c859c"
+    },
+    {
+      "path": "source/picture.py",
+      "sha256": "171adc6f4a9d76ff6574666acdc8521706b731c6372a9122981edc7752a6949e"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "8595555e209b567cb1cf64093306fa4de604dc067939b559db3a6888a8b145d7"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "8dba75032a653f89b7dd48dae8f3a4774bc44b3bdf3020d0bcacf45b41711e98"
+    },
+    {
+      "path": "source/spatial_scene.py",
+      "sha256": "59de5d40f086f156d63ecc090b50b0cca4e01a904ad80042385adf44a92a7c39"
+    }
+  ]
+}

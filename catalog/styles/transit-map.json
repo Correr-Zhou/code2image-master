@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "transit-map",
+  "name": "Transit map",
+  "aliases": [
+    "Transit map",
+    "Metro map",
+    "Schematic network map"
+  ],
+  "summary": "Build a network that readers can trace from the station order, transfers, and directions of travel. Give space to closely packed nodes and station names.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "station order",
+      "transfer nodes",
+      "route topology",
+      "wayfinding"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/transit-map/STYLE.md",
+    "techniques": "../styles/transit-map/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "d3",
+          "role": "primary",
+          "purpose": "Bind polyline paths, station symbols, and station names to data that records the station sequence for each route, station IDs, and transfer connections. Record individual offsets in crowded areas. Deliver the topology data, layout script, and an SVG with station IDs."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Trace a journey that requires a transfer, checking it station by station. Where names repeat or lines cross, check which line each station symbol belongs to, which transfers the map appears to offer, and whether labels collide."
+      ]
+    },
+    {
+      "id": "last-trains-through-the-bay",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw service tracks, aligned interchange glyphs and legible editable station labels."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the editable SVG and bundled fonts at release resolution."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/last-trains-through-the-bay/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/last-trains-through-the-bay/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

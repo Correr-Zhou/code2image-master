@@ -1,0 +1,20 @@
+{
+  "seed": 831405,
+  "particles": 3400,
+  "time_seconds": 15.8,
+  "step_seconds": 0.2,
+  "interaction_radius": 3.1,
+  "separation_radius": 0.69,
+  "obstacle": {
+    "cx": 0.0,
+    "cz": 0.0,
+    "half_width": 2.3,
+    "tip": 29.7,
+    "clock_y": 22.5,
+    "awareness": 14.5
+  },
+  "camera": "far",
+  "structure": "reunion",
+  "width": 2560,
+  "height": 1440
+}

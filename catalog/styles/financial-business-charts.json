@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "financial-business-charts",
+  "name": "Financial and business charts",
+  "aliases": [
+    "Financial and business analysis charts",
+    "Budget vs actual",
+    "Variance bridge",
+    "Waterfall chart",
+    "Operating performance chart"
+  ],
+  "summary": "Compare actuals, budgets or forecasts on a common reporting basis and account for movements between financial totals.",
+  "tags": {
+    "domain": [
+      "technical"
+    ],
+    "category": [
+      "Scientific illustration and visual explanation"
+    ],
+    "technique": [
+      "variance analysis",
+      "signed drivers",
+      "percentage points",
+      "fiscal period",
+      "waterfall baseline"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/financial-business-charts/STYLE.md",
+    "techniques": "../styles/financial-business-charts/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "vega-lite",
+          "role": "primary",
+          "purpose": "Bind the audited period and scenario fields to a common scale. For a bridge, encode absolute totals and computed start/end levels as ranged bars. Keep the underlying table, chart specification and export."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Reconcile all signed drivers to the closing balance using unrounded values. Confirm fiscal period, currency and denominators before comparing scenarios."
+      ]
+    },
+    {
+      "id": "the-cold-ledger",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the cumulative account spans, directly labelled typography and original pear engraving as editable vector shapes."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Rasterize the SVG at the publication dimensions with the bundled typefaces."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-cold-ledger/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-cold-ledger/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

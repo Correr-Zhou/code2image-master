@@ -1,0 +1,3 @@
+Draw an original chibi cel-shaded illustration titled “The Dandelion Takes Off.” A gust catches a dandelion seed head just as a little round ghost grabs its stem. The ghost is swept up from the grass, its soft body trailing behind as its smug little smile gives way to surprise. Keep the scene simple so the grip, the pull of the wind, and the change in expression tell the story at a glance. Give the ghost a cute, readable silhouette and use crisp, hard-edged cel shading. One ghost, one main dandelion, and no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

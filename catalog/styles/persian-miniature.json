@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "persian-miniature",
+  "name": "Persian miniature",
+  "aliases": [
+    "Persian miniature",
+    "Persian manuscript painting"
+  ],
+  "summary": "At the scale of a manuscript page, organize the narrative with courtyards tilted up into view, architectural planes seen together, and areas of color defined by fine lines.",
+  "tags": {
+    "domain": [
+      "visual-language"
+    ],
+    "category": [
+      "Regional visual traditions"
+    ],
+    "technique": [
+      "manuscript picture frames",
+      "architectural cutaways",
+      "vertically stacked scenes",
+      "division into color areas"
+    ]
+  },
+  "status": "verified",
+  "references": {
+    "components": [],
+    "card": "../styles/persian-miniature/STYLE.md",
+    "techniques": "../styles/persian-miniature/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Use the chosen manuscript page as a reference to lay out the courtyard floor, walls, thresholds, and groups of figures. Clip fine patterns to each plane in its own coordinates. Deliver an SVG that retains the page border, the architectural surfaces that support the figures, and the sequence of events, along with a record of the references."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "At the final page width, examine the figures’ feet and the surfaces they stand on, their lines of sight, and the entrances and exits. Verify the routes through the scene and the source of any accompanying text."
+      ]
+    },
+    {
+      "id": "the-falcon-crosses-the-court",
+      "tools": [
+        {
+          "id": "svg",
+          "role": "primary",
+          "purpose": "Draw the original layered courtyard, patterned faces, flight and figures."
+        },
+        {
+          "id": "resvg",
+          "role": "support",
+          "purpose": "Render the complete editable manuscript-style image."
+        }
+      ],
+      "status": "verified",
+      "evidence": [
+        {
+          "path": "../examples/the-falcon-crosses-the-court/evidence.json",
+          "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+        }
+      ],
+      "limitations": [
+        "The evidence covers this artwork and its declared execution environment."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/the-falcon-crosses-the-court/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

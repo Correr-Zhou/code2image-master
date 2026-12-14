@@ -1,0 +1,110 @@
+{
+  "styleId": "egg-tempera",
+  "artwork": "showcase.jpg",
+  "sha256": "7374dd3443d132fa48da6cc591b206e56ed3da8edaf0cd360b04bed221dfabe0",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Generate grouped contours and clipped tempera strokes."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the painted SVG for the final panel finish."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "-B",
+      "paint.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "8bddb787f90997108fa3200994a1f613f6c64ab67b3388839d9b2a0128ff9af8"
+    },
+    {
+      "path": "source/apprentice.py",
+      "sha256": "b3aa1d89ced125f2977bc9334f5ca764e9a650b8e5e593234305916da372e8ef"
+    },
+    {
+      "path": "source/composition.py",
+      "sha256": "cae17063e8de4d37e37b2ec38ca51cfdfeb68860f38073129ec7cb103b8529dc"
+    },
+    {
+      "path": "source/finish-panel.cjs",
+      "sha256": "a6f564a2b308af342ca4317689dfa4bd44eb74d25f6300e9385b285b861f4036"
+    },
+    {
+      "path": "source/finish.py",
+      "sha256": "6b2d97dc4ded393713ccd483154f5be371d2310d1e79be432d5afd85aa3b3609"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "e1fb7ab4c5f4a3c952e2ed290c5bc1f40ed8afd948bdb7a383fd88ab0b74818f"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "cb6614581456fa94313ba71ab3f10133775e30a964065adbe93d7732ba432fca"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "4974cdb77f489d1c01ceebfa39b8fa612685e7e09b84b50d699c6fcfb9d334a8"
+    },
+    {
+      "path": "source/paint.py",
+      "sha256": "519d96574adc1790fa23dbb5e9bc15ffe07d76682fee37954cbf638c227d61a2"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "11429044679f25196e474cc9cdd9971738a0388e58bd1f79fe54ff010795e01c"
+    },
+    {
+      "path": "source/peregrine.py",
+      "sha256": "524774940c7945c731f74e0b20f7c2b8609c76bb17c2074effd580f24c45c678"
+    },
+    {
+      "path": "source/pigment.py",
+      "sha256": "83ef2b9eee7e62eb6a3b259a7b26c34a11a5093396bc9c42cff3a46efd65f4b7"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "20088cc6fc2e15620885711b6fbf8b8e75112ea5f262c857c433985ea735d9be"
+    },
+    {
+      "path": "source/shop.py",
+      "sha256": "0ae6e8576a8a1a8000d93d83a62d1fab32f87e9a00c6004580f54e465e814dcd"
+    },
+    {
+      "path": "source/stitch.py",
+      "sha256": "7a1ed5fe3ab2c1f91f8323eb4ca9d1828c805d9ec8fb9829ef86558fe269ed66"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 -B paint.py final.png"
+    ],
+    "files": [
+      {
+        "path": "the-falcons-hood.svg",
+        "sha256": "ec1b7641a014b3b2857635e0b92518fb174ad7e6fe96b957a21c7d872a94f349"
+      }
+    ]
+  }
+}

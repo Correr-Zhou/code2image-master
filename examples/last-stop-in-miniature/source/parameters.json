@@ -1,0 +1,34 @@
+{
+  "title": "Last Stop, in Miniature",
+  "model_scale": 76,
+  "width": 2560,
+  "height": 1440,
+  "seed": 8173,
+  "camera": {
+    "azimuth_deg": -65,
+    "elevation_deg": 21,
+    "distance_m": 37,
+    "frame_width_m": 23.6,
+    "target_m": [
+      0,
+      0,
+      1.16
+    ]
+  },
+  "focus_point_m": [
+    3.35,
+    -1.78,
+    1.9
+  ],
+  "lens_blur": 0.41,
+  "model_lights": 1.0,
+  "exposure": 1.0,
+  "samples": 8,
+  "tram_centre_x_m": 3.87,
+  "shelter_centre_x_m": -3.9,
+  "rail_gauge_m": 1.435,
+  "enamel": "#226b68",
+  "upper_sash": "#e9cfa0",
+  "roof": "#797165",
+  "shelter_roof": "#975b46"
+}

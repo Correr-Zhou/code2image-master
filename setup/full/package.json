@@ -1,0 +1,18 @@
+{
+  "name": "code2image-full-bundle",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "p5": "2.4.0",
+    "p5.brush": "3.0.0",
+    "roughjs": "4.6.6",
+    "@resvg/resvg-js": "2.6.2",
+    "three": "0.187.0",
+    "fast-xml-parser": "5.12.1",
+    "playwright-core": "1.65.1",
+    "pngjs": "7.0.0"
+  }
+}

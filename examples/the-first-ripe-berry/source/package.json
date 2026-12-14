@@ -1,0 +1,9 @@
+{
+  "name": "the-first-ripe-berry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original native Petrykivka ornament geometry and PNG replay",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

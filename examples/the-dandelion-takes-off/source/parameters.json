@@ -1,0 +1,32 @@
+{
+  "camera": [
+    9,
+    -6,
+    1.13,
+    482,
+    277
+  ],
+  "transverseWindLoad": 73,
+  "seedHeadRadius": 77,
+  "seedPacking": 97,
+  "sunDirection": [
+    -0.32,
+    -1,
+    0.45
+  ],
+  "palette": {
+    "skyTop": "#56599e",
+    "skyMiddle": "#8383c4",
+    "skyHorizon": "#d5b9c5",
+    "body": "#fff2d9",
+    "shade": "#c5bddb",
+    "edge": "#a7a6cc",
+    "ink": "#37314e",
+    "far": "#9390ac",
+    "middle": "#737d9d",
+    "field": "#4c587a",
+    "near": "#303c5d",
+    "stem": "#a5ae79",
+    "stemlit": "#e7dda1"
+  }
+}

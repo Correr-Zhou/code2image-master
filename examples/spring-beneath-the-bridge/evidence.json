@@ -1,0 +1,86 @@
+{
+  "styleId": "pen-drawing",
+  "artwork": "showcase.jpg",
+  "sha256": "1b43d2caacec10be5c4714ece4bbb5c486540f4168f374320b0c415b9d6f25e4",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable paths and grouped pen marks."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "PNG rasterization from the editable SVG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Independent image review of the native 16:9 composition."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "render.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "identicalPixels": true,
+    "output": "final.png"
+  },
+  "sourceFiles": [
+    {
+      "path": "source/draw.py",
+      "sha256": "f350642d16c6d16c91bf2200636ad2b5d6c81235a14f56dfc47c54d23a2ce692"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "3f33c53253847d1d2819c74b36ce56b40ce359216d55353703fa348613a9fcd2"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "4f5728b856d22731cb8c6b9536de2583345445aa100a351fbcb10f2d87ea47a0"
+    },
+    {
+      "path": "source/pen.py",
+      "sha256": "3d7a7bdacc596fad53d3e6ec37a1cf82f263eeaafbabefe860153c3a8d0c73f1"
+    },
+    {
+      "path": "source/railway.py",
+      "sha256": "94484c2bb26eb87f6f58c756bd318c1cbf249fdb7fd50fa6410bf029ec0218c8"
+    },
+    {
+      "path": "source/raster.cjs",
+      "sha256": "123fbe7ab323cc218d65ca311b90a0abd350b12c1ef59dac93e4305a15dc9bd2"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "c32eaa72f91601bffb3ab59cbd58b4f6945cd47afc3fcc2c0ed3becdb6319a0c"
+    },
+    {
+      "path": "source/river.py",
+      "sha256": "71719d76ab3baf33d785aabfba4a000ca864001c8ee94d5c88fbc93c18114a05"
+    },
+    {
+      "path": "source/subjects.py",
+      "sha256": "9ffc639892e291a6cd66ac3cb8bacf750cb93c607f3fbc6ee36a69b4715451e9"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 render.py --output final.png"
+    ],
+    "files": [
+      {
+        "path": "final.svg",
+        "sha256": "88a59f4098627deb95ae61a4733d24bd7a5546d24219c57dab7abc40d3a29b8a"
+      }
+    ]
+  }
+}

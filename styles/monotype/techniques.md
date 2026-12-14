@@ -1,0 +1,7 @@
+# Working with a movable film of ink
+
+For the subtractive method, first lay down a continuous, thin film of ink. Wipe a broad light band with a wad of cloth, following the movement of the body. Ease the pressure as the wrist turns, leaving a slight haze at the end. A rigid stick or the corner of a cloth can lift a narrow light line from the same film. For the additive method, brush ink onto a bare plate. Let the ends of the brushstrokes fork and the ink build up where strokes overlap. Where the two methods meet, pushing the ink can displace some color to one side of the wipe, giving the edge a shape that varies with the motion.
+
+Transfer the plate image to paper in a single mirror-reversed impression. If you sketch the composition in the orientation of the finished print, mirror it onto the working plate first, then print it back. Let local paper texture and pressure affect how much ink actually transfers. Thick ink can squeeze out a little and thin passages can break up. If the orientation of the image matters to the brief, mark the direction at the edge of the sketch first.
+
+If the result looks like a copy of a flat-color illustration, pick one light shape and actually wipe it out of the surrounding ink film. Leave a continuous trace of the wiping tool pressing down, turning and lifting away. At delivery size, the white shape should indicate the subject's movement, and dark edges should appear only where ink was pushed.

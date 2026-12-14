@@ -1,0 +1,79 @@
+{
+  "styleId": "miniature-diorama",
+  "artwork": "showcase.jpg",
+  "sha256": "c812fbf6c750ce126e28ff285a0837f430802ad13d7fbc142d95c5537b2b72b8",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "cpp",
+      "role": "primary",
+      "purpose": "Trace the modeled tram, ground contacts, glazing and practical lights."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Construct native model geometry and calculate lens focus."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Compose and export the final photograph-like render."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python",
+      "render.py",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "12"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "4ab4c82f38bb3727c06423fdac8b34cc1e39b7537775584a775b854c5f32780a"
+    },
+    {
+      "path": "source/fittings.py",
+      "sha256": "46302ee1a704015a56714faf122fb1d41f8331d3bbe1ac1f4a00118bbcf66457"
+    },
+    {
+      "path": "source/geometry.py",
+      "sha256": "7f2e6878a6b7e493c158b4a4db302ac1882f81ea3746f1d9b5b5ae3a81a883c3"
+    },
+    {
+      "path": "source/model.py",
+      "sha256": "2fd80e0bfe523ca7cee4af5d1a2c0f9f8c6f3b2b3483cf5e7344814e44175aa4"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "bb849ee31766246257f11b144a100ab02b678bf2f14194d6c93226a3b15a3eae"
+    },
+    {
+      "path": "source/render.py",
+      "sha256": "811b7a5806b73e4c87a6c0ffa1f1043c00ae35d339d5ba93ad202376bce07fb6"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "600c49212722099a49a37c203dd0c906f8e08dbdaa88728c4274f608f9df66f2"
+    },
+    {
+      "path": "source/trace.cpp",
+      "sha256": "27b8ac1280613d504146be4b4957fea1ee7def2543348b502c6ba29568c9bc0a"
+    }
+  ]
+}

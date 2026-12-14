@@ -1,0 +1,2 @@
+Draw a black-ink stippling piece titled “Night Beneath the Surface.” A moth takes off from an old stone stele covered in lichen. As it lifts away, one wingtip brushes past a cluster of tiny spore capsules. The stele has only faint weathered marks and no legible writing. Let the takeoff read at first glance and reveal the miniature world on the stone on a second look.
+Draw the original artwork in code. Deliver the final PNG, editable source, key parameters, and brief rerun instructions.

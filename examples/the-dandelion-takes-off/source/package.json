@@ -1,0 +1,6 @@
+{
+  "name": "the-dandelion-takes-off",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {"@resvg/resvg-js": "2.6.2"}
+}

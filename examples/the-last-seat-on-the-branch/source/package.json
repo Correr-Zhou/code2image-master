@@ -1,0 +1,8 @@
+{
+  "name": "the-last-seat-on-the-branch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An original wordless geometric picture-book spread",
+  "scripts": { "render": "node render.cjs" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

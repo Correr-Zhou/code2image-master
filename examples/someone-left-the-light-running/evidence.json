@@ -1,0 +1,90 @@
+{
+  "styleId": "noir-comics",
+  "artwork": "showcase.jpg",
+  "sha256": "8fdde5dcee119d35859aa5f43af6f68521a1f42fbeb7d3efbef7819a5d338773",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Editable pen shapes, projected streetcar and depot surfaces, light boundaries and wet tracks."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the original grouped SVG before its one-bit PNG export."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Threshold raster coverage and encode the strictly black-and-white one-bit PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "scene.py",
+      "output.png"
+    ],
+    "output": "output.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "7f6a9177afa09cc74d975483bb843e41782ea59891db990b2e46c4b67cbceabb"
+    },
+    {
+      "path": "source/export.cjs",
+      "sha256": "ff42660b3f372de0cb1d96aaaa79d04dba68e8389285de5af71a974dc49dec92"
+    },
+    {
+      "path": "source/ink.py",
+      "sha256": "8265bc48279aef5b0534e7c303fc3ff77af8896b1617909cb454617eb36ad30d"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "fc239b78ea573efc27e12561e888f816126525858ed756eca16cb68dc50c5947"
+    },
+    {
+      "path": "source/params.json",
+      "sha256": "bc6e416adde14f5709d2386c895f4990d0ef91bd0c0d6368b6880ff58e7a7187"
+    },
+    {
+      "path": "source/portrait.py",
+      "sha256": "adc43e7cdd6c37dac407a52577c83eff02f9d078d9ab8807926d6ca576209b28"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "65eeaf46c99ca7d330f96a0e4ffd9b81785b3a45f1cffde4a933dad8465b856c"
+    },
+    {
+      "path": "source/scene.py",
+      "sha256": "31bb3ef2629e8174302f890d5227609fb9ebf3881a7095984ca82e23a3fc33c1"
+    },
+    {
+      "path": "source/setting.py",
+      "sha256": "2179c86e67eae4d22ae3a3d6983b1ad297443e696b7d41342bda175e80d72762"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "python3 scene.py output.png"
+    ],
+    "files": [
+      {
+        "path": "drawing.svg",
+        "sha256": "9f72e06ff1dae7d3cc5519e6428f8241a046c08a282158d98f1ad55d87557e32"
+      }
+    ]
+  }
+}

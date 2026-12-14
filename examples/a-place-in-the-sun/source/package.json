@@ -1,0 +1,12 @@
+{
+  "name": "a-place-in-the-sun",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Native vector drawing and deterministic print renderer for a wordless café triptych.",
+  "scripts": {"render": "node render.cjs final.png"},
+  "engines": {"node": ">=22"},
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "pngjs": "7.0.0"
+  }
+}

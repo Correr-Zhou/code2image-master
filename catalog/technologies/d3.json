@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "d3",
+  "name": "D3",
+  "aliases": [
+    "D3.js",
+    "Data-Driven Documents"
+  ],
+  "kind": "library",
+  "summary": "Maps data values to positions and binds graphical marks by identifier. Charts can be delivered as SVG or as interactive views in the browser.",
+  "tags": [
+    "data-driven DOM/graphics",
+    "scales",
+    "interactive charts",
+    "data binding",
+    "time series",
+    "data storytelling"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript ES module",
+    "CSV/JSON or JavaScript data arrays",
+    "SVG or Canvas drawing surface"
+  ],
+  "outputs": [
+    "image/svg+xml (serialized SVG DOM)",
+    "interactive HTML/JavaScript document",
+    "image/png (Canvas export or browser capture)"
+  ],
+  "editable": [
+    "source data and record IDs",
+    "scale domains and ranges",
+    "mark geometry",
+    "live JavaScript interactions"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Based on the official D3 documentation for selections, scales and shapes.",
+    "Static delivery must account for the CSS and fonts used by the SVG in the browser. Event handling, zoom behavior and data bindings require the JavaScript and data to be retained."
+  ],
+  "sources": [
+    "https://d3js.org/",
+    "https://d3js.org/d3-selection/joining",
+    "https://d3js.org/d3-scale/linear",
+    "https://d3js.org/d3-shape/line"
+  ],
+  "reference": "references/d3.md",
+  "evidence": []
+}

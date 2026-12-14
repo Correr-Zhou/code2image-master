@@ -1,0 +1,3 @@
+Build an original low-poly landscape titled “The Glacier’s Blue Door.” A meltwater stream passes beneath a natural opening in a fractured blue ice tongue. Frame the opening so the angular ice reads as immense, with thinner broken plates and a pale bank establishing scale. Give the facets a coherent light direction and use the change from open daylight into blue shade to draw the eye through the arch. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

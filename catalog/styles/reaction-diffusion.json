@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "reaction-diffusion",
+  "name": "Reaction–diffusion patterns",
+  "aliases": [
+    "Reaction-diffusion patterns",
+    "Reaction-diffusion pattern",
+    "Gray-Scott pattern",
+    "Reaction-diffusion"
+  ],
+  "summary": "Generate spots, branching bands, and island-shaped gaps with characteristic spacing in coupled concentration fields.",
+  "tags": {
+    "domain": [
+      "generative"
+    ],
+    "category": [
+      "Pixel constraints and procedural graphics"
+    ],
+    "technique": [
+      "two-field diffusion",
+      "Gray–Scott",
+      "concentration contours",
+      "labyrinthine patterns"
+    ]
+  },
+  "status": "example",
+  "references": {
+    "components": [],
+    "card": "../styles/reaction-diffusion/STYLE.md",
+    "techniques": "../styles/reaction-diffusion/techniques.md"
+  },
+  "routes": [
+    {
+      "id": "suggested-1",
+      "tools": [
+        {
+          "id": "numpy",
+          "role": "primary",
+          "purpose": "Use two sets of buffers to update the Gray–Scott U and V fields simultaneously. Record the seed, boundary conditions, step size, and diffusion and feed parameters. Save the final concentration arrays and the generating script."
+        },
+        {
+          "id": "pillow",
+          "role": "support",
+          "purpose": "Map the concentration field at a specified time to a fixed color scale and export it as a PNG. Save a version at the native grid size for comparing branches and the spacing of spots."
+        }
+      ],
+      "status": "suggested",
+      "evidence": [],
+      "limitations": [
+        "Recompute a smaller sample and check that concentrations stay finite, the boundaries join as intended, and fine branches remain distinguishable. Changing the grid or time step requires checking the resulting forms again."
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "path": "../examples/after-the-salt-lake-withdrew/evidence.json",
+      "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+    }
+  ],
+  "limitations": []
+}

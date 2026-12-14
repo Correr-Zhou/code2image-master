@@ -1,0 +1,8 @@
+{
+  "name": "the-sail-comes-down",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The original code and engraving geometry for The Sail Comes Down.",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@resvg/resvg-js": "2.6.2" }
+}

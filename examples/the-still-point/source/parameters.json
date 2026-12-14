@@ -1,0 +1,17 @@
+{
+  "title": "The Still Point",
+  "paper": "#FFF2D2",
+  "ultramarine": "#223887",
+  "vermilion": "#EC481E",
+  "center": [731, 361],
+  "apertureRadii": [151, 93],
+  "pitch": 20,
+  "broadWidth": 9,
+  "hairlineWidth": 2.4,
+  "hairlineOffset": 13.7,
+  "shear": 0.84,
+  "rise": 106,
+  "riseLength": 257,
+  "accentFirst": 2,
+  "accentCount": 3
+}

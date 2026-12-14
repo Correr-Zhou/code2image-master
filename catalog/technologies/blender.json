@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "blender",
+  "name": "Blender Python",
+  "aliases": [
+    "Blender"
+  ],
+  "kind": "application",
+  "summary": "Uses bpy to build offline 3D still lifes and adjust glass refraction and light positions. The .blend file and Python script preserve the scene. Still frames can be exported as PNG.",
+  "tags": [
+    "offline 3D scenes",
+    "offline 3D",
+    "glass materials",
+    "product still life",
+    "lighting tests",
+    "refraction",
+    "product lighting",
+    "glass refraction",
+    "frosted glass",
+    "camera position tests"
+  ],
+  "backends": [
+    "external"
+  ],
+  "inputs": [
+    "Blender Python script (bpy)",
+    ".blend scene (optional)",
+    "scene parameters and linked assets"
+  ],
+  "outputs": [
+    ".blend scene",
+    "image/png"
+  ],
+  "editable": [
+    "Python source",
+    "object transforms and mesh geometry",
+    "camera and lights",
+    "material node graphs"
+  ],
+  "preparation": "existing-program",
+  "status": "documented",
+  "limitations": [
+    "Based on the official Blender CLI, bpy and shader documentation.",
+    "Running the scene requires the matching Blender executable, a compute device the specified engine can use, and the assets referenced by the scene. Caustics, noise and render time depend on the settings."
+  ],
+  "sources": [
+    "https://docs.blender.org/api/current/",
+    "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html",
+    "https://docs.blender.org/api/current/bpy.types.Camera.html",
+    "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/glass.html",
+    "https://docs.blender.org/api/current/bpy.ops.render.html"
+  ],
+  "reference": "references/blender.md",
+  "evidence": []
+}

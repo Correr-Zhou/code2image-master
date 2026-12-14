@@ -1,0 +1,80 @@
+{
+  "styleId": "reaction-diffusion",
+  "artwork": "showcase.jpg",
+  "sha256": "2c9502d24a6519e2b454fb901e42e1ab7a628695ae10cb5787df4534b579c63a",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "c",
+      "role": "primary",
+      "purpose": "Advance the coupled reaction–diffusion fields with the original finite-difference solver."
+    },
+    {
+      "id": "numpy",
+      "role": "support",
+      "purpose": "Prepare initial fields and compose the computed concentrations and terrain colors."
+    },
+    {
+      "id": "pillow",
+      "role": "support",
+      "purpose": "Export the original native 2560 × 1440 composition as PNG."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "python3",
+      "draw.py",
+      "--output",
+      "final.png"
+    ],
+    "cwd": "source",
+    "output": "final.png",
+    "env": {
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "c919126cc1c64c752ba6f0c99b7a5f71d169d5ee053d97abb46d2f2fb198b297"
+    },
+    {
+      "path": "source/draw.py",
+      "sha256": "81fc57c2abbeb20845dd7cbb8c69816314136848dd245499ebfc855cdd94725a"
+    },
+    {
+      "path": "source/gray_scott.c",
+      "sha256": "5490c0a2665d089780662b37a091bef43d878b3da4803dc9fdad47abc7a3299a"
+    },
+    {
+      "path": "source/parameters.json",
+      "sha256": "46acf28375777bd9f59ef107faa0e78b66447c8d363daa1ddbb5bd977d34b4cd"
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "fa46276c0989905a92bd3c89ffcb013d9b6d7c70645fdbbdae6df2697e5481e9"
+    },
+    {
+      "path": "source/surface.py",
+      "sha256": "a489e1afbe9fd616a1745a31191ce444c4b96cabb42a89fb39f1898c748a2a97"
+    }
+  ],
+  "generatedFiles": {
+    "cwd": "source",
+    "command": "python3 draw.py --field terminal-field.npz --output final.png",
+    "outputs": [
+      {
+        "path": "terminal-field.npz",
+        "verification": "byte-identical"
+      }
+    ]
+  }
+}

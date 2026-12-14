@@ -1,0 +1,114 @@
+{
+  "styleId": "financial-business-charts",
+  "artwork": "showcase.jpg",
+  "sha256": "5e36398c14c682bc02b9f674c20e42a03417164497720e4248dedc9bb60ad708",
+  "dimensions": [
+    2560,
+    1440
+  ],
+  "tools": [
+    {
+      "id": "svg",
+      "role": "primary",
+      "purpose": "Draw the cumulative account spans, directly labelled typography and original pear engraving as editable vector shapes."
+    },
+    {
+      "id": "resvg",
+      "role": "support",
+      "purpose": "Rasterize the SVG at the publication dimensions with the bundled typefaces."
+    }
+  ],
+  "visualAcceptance": {
+    "status": "pass",
+    "scope": "Exact 2560 × 1440 original with independent image acceptance and a pixel-identical rerun."
+  },
+  "rerun": {
+    "command": [
+      "node",
+      "render.cjs"
+    ],
+    "output": "final.png",
+    "cwd": "source",
+    "identicalPixels": true
+  },
+  "sourceFiles": [
+    {
+      "path": "source/README.md",
+      "sha256": "07bb47109f5e19117d32ccb5a4e846ed01e80bc9637d2aa71352ec8e3986ef24"
+    },
+    {
+      "path": "source/accounts.json",
+      "sha256": "aceab3938d9e7e35e2b3d75408bdf2e6f4ec33469c70fea3b8b255986c28f45f"
+    },
+    {
+      "path": "source/bridge.cjs",
+      "sha256": "f8186228e7392503e014af84e5086693471aa64edba2d7fd9bbfa44fc3e30933"
+    },
+    {
+      "path": "source/design.json",
+      "sha256": "c1a9a7d9e5bc258819cdf329856dda02c8f928af46b5f7c1d720ce71c8972af8"
+    },
+    {
+      "path": "source/font-assets.cjs",
+      "sha256": "e6d3b8839da35de429af473b068d3c5f7581684c87e807f17ff3682a67fa8b1d"
+    },
+    {
+      "path": "source/fruit.cjs",
+      "sha256": "d1a72c5cc834994f07ea8e69e3e7fa39389e43ba9719686393a6ce1a4ec6bd28"
+    },
+    {
+      "path": "source/package-lock.json",
+      "sha256": "980d84cae5895de5aaa7c9b800ef0fa99514ff3d0a418183d4f4236e1b940a13"
+    },
+    {
+      "path": "source/package.json",
+      "sha256": "14a93192eb4d7f58b67d08df480f3ba3ead66020ac1c9fdaf2a664088ab2af49"
+    },
+    {
+      "path": "source/render.cjs",
+      "sha256": "d0c5553edaab3331c118e743b5c1739067cdd024cc5d70873fa7266e5445dab5"
+    },
+    {
+      "path": "source/type/LICENSE.txt",
+      "sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9"
+    },
+    {
+      "path": "source/vector.cjs",
+      "sha256": "7baed104a4456963bbfc7f8e054407323b52c72c0197a7d0f72b7aa8ca430a0c"
+    }
+  ],
+  "svgExport": {
+    "cwd": "source",
+    "commands": [
+      "node render.cjs ledger"
+    ],
+    "files": [
+      {
+        "path": "ledger.svg",
+        "sha256": "bfbb88d7b9e3a6bc59d2dce1fd656faeea9158123a9c7d915b30a1d8bbb73770"
+      }
+    ]
+  },
+  "sharedFonts": [
+    {
+      "path": "source/type/LiberationSans-Bold.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Bold.ttf",
+      "sha256": "3973aa5054fb467dd5627245d3dc82e37bf16fe075756156a570455871351582"
+    },
+    {
+      "path": "source/type/LiberationSans-Regular.ttf",
+      "asset": "fonts/assets/showcase/LiberationSans-Regular.ttf",
+      "sha256": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144"
+    },
+    {
+      "path": "source/type/LiberationSerif-BoldItalic.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-BoldItalic.ttf",
+      "sha256": "379010e87421a883f7bbfa7936d23dfe0257a54ce850819b74556e9f2c615a8a"
+    },
+    {
+      "path": "source/type/LiberationSerif-Italic.ttf",
+      "asset": "fonts/assets/showcase/LiberationSerif-Italic.ttf",
+      "sha256": "eaeaf7f2b12544ecde64290c1fa7ec403ff70fd58b313637b265400b20249242"
+    }
+  ]
+}

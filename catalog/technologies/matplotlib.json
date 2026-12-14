@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "matplotlib",
+  "name": "Matplotlib",
+  "aliases": [
+    "pyplot",
+    "mpl",
+    "Python plotting",
+    "scientific plotting"
+  ],
+  "kind": "library",
+  "summary": "Uses Figure and Axes to render data plots with native source and PNG, SVG or PDF output.",
+  "tags": [
+    "data",
+    "plot",
+    "scientific",
+    "data plots",
+    "charts",
+    "scientific graphics",
+    "axes",
+    "multiple subplots",
+    "error bars",
+    "small multiples"
+  ],
+  "backends": [
+    "python"
+  ],
+  "inputs": [
+    "data",
+    "Python source"
+  ],
+  "outputs": [
+    "image/png",
+    "image/svg+xml",
+    "application/pdf"
+  ],
+  "editable": [
+    "source",
+    "data",
+    "axes",
+    "labels"
+  ],
+  "preparation": "python",
+  "status": "verified",
+  "limitations": [
+    "The linked work verifies PNG export using Agg and Matplotlib 3.10.0 in its declared Python environment.",
+    "Fonts, export format, physical canvas dimensions and DPI affect the layout. Retain the Python program and original dataset to revise the figure."
+  ],
+  "sources": [
+    "https://matplotlib.org/3.10.0/users/explain/quick_start.html"
+  ],
+  "reference": "references/matplotlib.md",
+  "evidence": [
+    {
+      "path": "../examples/how-much-evidence-fits/evidence.json",
+      "scope": "How Much Evidence Fits? Matplotlib draws paired budget curves, grouped bars, an error ring and typography from a synthetic analysis table."
+    }
+  ]
+}

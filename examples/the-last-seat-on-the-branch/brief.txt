@@ -1,0 +1,3 @@
+Create a wordless geometric picture-book spread titled “The Last Seat on the Branch.” A large owl shuffles inward along a curving branch to make room for a tiny bird arriving from the open side of the spread. Their weight and differences in shape should make the offer feel deliberate and endearing. Use a small family of related geometric forms and an expressive balance between the crowded branch and the sky. Use no lettering.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

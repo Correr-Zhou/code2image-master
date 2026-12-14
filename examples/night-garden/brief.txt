@@ -1,0 +1,3 @@
+Design a flat two-ink Riso poster titled “Night Garden.” The poster announces a short exhibition about night-blooming flowers and moths. Use invented silhouettes and flight trails to show a garden that comes into use after dark. Give the single inks recognizable shapes and let their overlap reveal a relationship that cannot be read from either alone. Include exactly the following copy, with line breaks of your choice: “NIGHT GARDEN”, “FLOWERS AFTER DARK”, and “12–19 SEPTEMBER”. Keep the composition flat rather than depicting a room or a perspective scene.
+
+Compose and render on a 16:9 landscape canvas. Deliver an original code-drawn final PNG at exactly 2560 × 1440, editable native source, key parameters, and brief rerun instructions.

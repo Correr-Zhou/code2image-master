@@ -1,0 +1,113 @@
+{
+  "canvas": {
+    "width": 2560,
+    "height": 1440
+  },
+  "palette": {
+    "paper": "#f5efdf",
+    "ink": "#1c201d",
+    "sound": "#e14324"
+  },
+  "title": {
+    "lines": [
+      {
+        "text": "SOUND",
+        "x": 53,
+        "top": 62,
+        "capHeight": 129
+      },
+      {
+        "text": "IN SPACE",
+        "x": 56,
+        "top": 207,
+        "capHeight": 111
+      }
+    ],
+    "tracking": 7
+  },
+  "wall": {
+    "x": 1488,
+    "top": 62,
+    "bottom": 762,
+    "width": 29,
+    "reflectionY": 494
+  },
+  "outgoing": {
+    "sourceX": 227.15,
+    "sourceRadius": 41.28,
+    "sweepDegrees": 90,
+    "fronts": [
+      {
+        "position": 0.1402625,
+        "radius": 60,
+        "thickness": 23
+      },
+      {
+        "position": 0.3163342,
+        "radius": 111,
+        "thickness": 34
+      },
+      {
+        "position": 0.5376135,
+        "radius": 167,
+        "thickness": 45
+      },
+      {
+        "position": 0.7469961,
+        "radius": 249,
+        "thickness": 60
+      },
+      {
+        "position": 1.0,
+        "radius": 335,
+        "thickness": 76
+      }
+    ]
+  },
+  "return": {
+    "sweepDegrees": 124,
+    "fronts": [
+      {
+        "left": 0,
+        "down": 0,
+        "radius": 137,
+        "thickness": 31
+      },
+      {
+        "left": 233,
+        "down": 76,
+        "radius": 103,
+        "thickness": 23
+      },
+      {
+        "left": 443,
+        "down": 129,
+        "radius": 73,
+        "thickness": 16
+      },
+      {
+        "left": 597,
+        "down": 165,
+        "radius": 46,
+        "thickness": 11
+      },
+      {
+        "left": 714,
+        "down": 187,
+        "radius": 26,
+        "thickness": 7
+      }
+    ]
+  },
+  "footer": {
+    "x": 56,
+    "ruleY": 779,
+    "ruleWeight": 2,
+    "baseline": 836,
+    "tracking": 0.7,
+    "description": "AN EXHIBITION ON ACOUSTICS",
+    "descriptionSize": 28.5,
+    "date": "06–20 MARCH",
+    "dateSize": 33
+  }
+}

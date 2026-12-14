@@ -1,0 +1,10 @@
+{
+  "title": "The Room That Holds the Tide",
+  "size": [2560, 1440],
+  "seed": 88317,
+  "camera": {"x": -0.34, "y": 1.49, "z": 6.15, "yaw": -0.008, "f": 0.80, "cy": 0.395, "cx": 0.539},
+  "room": {"half_width": 1.76, "height": 3.1, "door_angle": 0.66, "hinge_z": 3.13},
+  "mirror": {"cx": 0.145, "bottom": 0.64, "width": 2.50, "height": 2.02, "radius": 0.28},
+  "pigment": {"plaster": "c8a58e", "panel": "527474", "door": "475c59", "floor": "ac896a", "sea_shadow": "173f53", "sea_turn": "368f93", "sea_transmission": "8cd6b8", "foam": "f3efce"},
+  "marine_light": 1.0
+}

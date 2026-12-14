@@ -1,0 +1,7 @@
+{
+  "sheetRatio": 1.41421356237, "figureScale": 1, "camera": [16, 22],
+  "title": "The paper boat", "titleFont": "Liberation Serif",
+  "paper": "#fbf8ee", "page": "#f3efe3", "ink": "#183c44",
+  "muted": "#536e6d", "accent": "#aa462f", "water": "#174a56",
+  "reverse": "#c3d5d0", "shadow": "#92aeac", "rule": "#aab9af"
+}

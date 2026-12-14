@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "zdog",
+  "name": "Zdog",
+  "aliases": [
+    "pseudo-3D"
+  ],
+  "kind": "library",
+  "summary": "Builds rounded pseudo-3D icons using paths with thickness, geometric primitives, and group rotation. Supports SVG or Canvas output.",
+  "tags": [
+    "pseudo-3D vector scenes",
+    "pseudo-3D",
+    "orthographic",
+    "Zdog Anchor",
+    "pseudo-3D icons",
+    "orthographic projection",
+    "depth sorting",
+    "round-capped strokes"
+  ],
+  "backends": [
+    "browser"
+  ],
+  "inputs": [
+    "JavaScript, shape paths, and stroke widths",
+    "Anchor hierarchy, rotations about three axes, and an SVG or canvas element"
+  ],
+  "outputs": [
+    "image/svg+xml (SVG rendering mode)",
+    "Canvas pixel snapshot (Canvas rendering mode)"
+  ],
+  "editable": [
+    "3D coordinates, groups, and rotations in the source code",
+    "Projected paths for the chosen view in the delivered SVG"
+  ],
+  "preparation": "npm",
+  "status": "documented",
+  "limitations": [
+    "Uses the painter's algorithm for depth sorting. Long shapes that intersect may be drawn in the wrong order. The SVG preserves only the specified view."
+  ],
+  "sources": [
+    "https://zzz.dog/",
+    "https://zzz.dog/api",
+    "https://zzz.dog/extras",
+    "https://zzz.dog/shapes"
+  ],
+  "reference": "references/zdog.md",
+  "evidence": []
+}

@@ -1,0 +1,7 @@
+{
+  "name":"the-garden-of-green-tara",
+  "version":"1.0.0",
+  "private":true,
+  "dependencies":{"@resvg/resvg-js":"2.6.2","pngjs":"7.0.0"},
+  "engines":{"node":">=22"}
+}
