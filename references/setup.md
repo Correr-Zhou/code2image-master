@@ -23,4 +23,4 @@ Use `--allow-large chromium` instead of `--browser` only when the user has autho
 
 For on-demand setup, `doctor` probes read-only and `prepare` prepares selected requirements. Direct scripts may use `prepare <environment.json> --profile <id> --json` with `nodes: {}`. The returned binding provides interpreter/vendor paths; see the [environment contract](../docs/environment-contract.md) for declarations and [runtime usage](../runtime/README.md) for options. Prepare only what this artwork needs.
 
-Provide the absolute path to SKILL.md in the task or register the release root through the host's discovery path. See [installation](../docs/installation.md) and the [registration commands](../README.md#install--%E5%AE%89%E8%A3%85).
+Provide the absolute path to SKILL.md in the task or register the release root through the host's discovery path. See [installation](../docs/installation.md) and the [registration commands](../README.md#install).

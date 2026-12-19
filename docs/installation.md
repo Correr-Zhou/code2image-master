@@ -11,7 +11,7 @@ node scripts/c2i.mjs styles show graphite
 ```
 
 The README has separate instructions for agent-assisted and manual installation. When using the Codex GitHub Skill installer directly, select the full release with `--path . --name code2image-master --method download` and run the commands above in the installed directory.  
-README 分别提供 Agent 安装和手动安装的入口。直接使用 Codex 的 GitHub Skill 安装器时，传入 `--path . --name code2image-master --method download` 获取完整发布包，再在安装目录执行上面的命令。[Installation options · 安装方式](../README.md#install--安装)
+README 分别提供 Agent 安装和手动安装的入口。直接使用 Codex 的 GitHub Skill 安装器时，传入 `--path . --name code2image-master --method download` 获取完整发布包，再在安装目录执行上面的命令。[Installation options · 安装方式](../README.md#install)
 
 If a discovery symlink still points to the former nested Skill directory, recreate it with the repository root as the target. To rebuild after editing runtime source, follow the runtime README.  
 如果已有的 Skill 链接指向旧的嵌套目录，请将它重新指向仓库根目录。修改运行时源码后，可以按运行时文档重新构建。[Runtime · 运行时](../runtime/README.md#prepare-the-local-runtime)
