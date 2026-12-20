@@ -28,9 +28,7 @@
 - **Shape the picture with computation.** Test camera angles in 3D, solve poses with inverse kinematics, and calculate occlusion, lighting, support, deformation, refraction, and liquid shape.
 - **Edit the artwork in your browser.** Edit text, move layers, tune parameters, and pin notes right on the canvas.
 
-<p align="center">
-  <a href="assets/drawing-highlights.png"><img src="assets/drawing-highlights.png" width="1120" alt="Code2Image Master overview with a watercolor draft and final painting, two review loops, six computational drawing examples, and a workbench screenshot"></a>
-</p>
+https://github.com/user-attachments/assets/472f7395-77e7-4544-a1a0-c880c81c9c68
 
 ## Install
 
