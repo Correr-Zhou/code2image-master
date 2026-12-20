@@ -21,6 +21,8 @@
   <a href="README.zh-CN.md"><kbd>简体中文</kbd></a>
 </p>
 
+https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
+
 ## Highlights
 
 - **Supports 101 styles, 61 tools and techniques, and 31 fonts across 8 languages.** Fine art, graphic design, scientific visualization, and 3D scenes in one toolkit.
@@ -28,7 +30,7 @@
 - **Shape the picture with computation.** Test camera angles in 3D, solve poses with inverse kinematics, and calculate occlusion, lighting, support, deformation, refraction, and liquid shape.
 - **Edit the artwork in your browser.** Edit text, move layers, tune parameters, and pin notes right on the canvas.
 
-https://github.com/user-attachments/assets/472f7395-77e7-4544-a1a0-c880c81c9c68
+
 
 ## Install
 
