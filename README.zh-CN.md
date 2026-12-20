@@ -1,4 +1,4 @@
-<h1 align="center">Code2Image Master</h1>
+<h1 align="center">🖼️ Code2Image Master</h1>
 
 <p align="center">
   <strong>一套强大的创作工具包，以 Skill 的形式让 coding agent 把你的想法画成可编辑的作品。</strong>
@@ -21,16 +21,14 @@
   <kbd><strong>简体中文</strong></kbd>
 </p>
 
+https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
+
 ## 亮点
 
 - **支持 101 种风格、61 项工具与技法，以及覆盖 8 种语言的 31 种字体。** 艺术绘画、平面设计、科研可视化和 3D 场景，一套工具全覆盖。
 - **草稿定章法，正稿几番推敲。** 独立评审 Agent 看图定位问题，绘图 Agent 改稿、出图、再送审。
 - **用计算塑造画面。** 3D 场景试机位，逆运动学定姿态，并计算遮挡、光照、支撑、形变、折射和液体形态。
 - **打开工作台，直接改图。** 改文字、移图层、调参数，批注直接落在画上。
-
-<p align="center">
-  <a href="assets/drawing-highlights.png"><img src="assets/drawing-highlights.png" width="1120" alt="Code2Image Master 简介、水彩草稿与正稿、两处评审修订回环、六项计算绘制示例及工作台截图"></a>
-</p>
 
 ## 安装
 
@@ -42,7 +40,8 @@
 Install Code2Image Master from https://github.com/Correr-Zhou/code2image-master by following its README.
 ```
 
-### 手动安装
+<details>
+<summary><strong>手动安装</strong></summary>
 
 运行下面的命令，下载仓库并安装依赖。需要 Git、Node.js 22 或更高版本和 npm。
 
@@ -71,6 +70,8 @@ node scripts/c2i.mjs styles show graphite
 ```
 
 [环境准备](docs/installation.md)
+
+</details>
 
 ## 快速上手
 

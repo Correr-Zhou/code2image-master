@@ -1,4 +1,4 @@
-<h1 align="center">Code2Image Master</h1>
+<h1 align="center">🖼️ Code2Image Master</h1>
 
 <p align="center">
   <strong>A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into editable artwork.</strong>
@@ -42,7 +42,8 @@ Paste this into Codex or Claude Code. Once it verifies the installation, go stra
 Install Code2Image Master from https://github.com/Correr-Zhou/code2image-master by following its README.
 ```
 
-### Manual install
+<details>
+<summary><strong>Manual install</strong></summary>
 
 Run these commands to download the repository and install its dependencies. You’ll need Git, Node.js 22 or later, and npm.
 
@@ -71,6 +72,8 @@ node scripts/c2i.mjs styles show graphite
 ```
 
 [Setup guide](docs/installation.md)
+
+</details>
 
 ## Quick start
 
