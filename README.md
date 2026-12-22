@@ -19,6 +19,7 @@
 <p align="center">
   <kbd><strong>English</strong></kbd>
   <a href="docs/readme/README.zh-CN.md"><kbd>简体中文</kbd></a>
+  <a href="docs/readme/README.zh-Hant.md"><kbd>繁體中文</kbd></a>
   <a href="docs/readme/README.ja.md"><kbd>日本語</kbd></a>
   <a href="docs/readme/README.ko.md"><kbd>한국어</kbd></a>
   <a href="docs/readme/README.fr.md"><kbd>Français</kbd></a>
