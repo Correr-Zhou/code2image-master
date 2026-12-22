@@ -18,7 +18,13 @@
 
 <p align="center">
   <kbd><strong>English</strong></kbd>
-  <a href="README.zh-CN.md"><kbd>简体中文</kbd></a>
+  <a href="docs/readme/README.zh-CN.md"><kbd>简体中文</kbd></a>
+  <a href="docs/readme/README.ja.md"><kbd>日本語</kbd></a>
+  <a href="docs/readme/README.ko.md"><kbd>한국어</kbd></a>
+  <a href="docs/readme/README.fr.md"><kbd>Français</kbd></a>
+  <a href="docs/readme/README.es.md"><kbd>Español</kbd></a>
+  <a href="docs/readme/README.ru.md"><kbd>Русский</kbd></a>
+  <a href="docs/readme/README.ar.md"><kbd>العربية</kbd></a>
 </p>
 
 https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
@@ -41,6 +47,23 @@ Paste this into Codex or Claude Code. Once it verifies the installation, go stra
 ```text
 Install Code2Image Master from https://github.com/Correr-Zhou/code2image-master by following its README.
 ```
+
+<details>
+<summary><strong>Install with NPX Skills</strong></summary>
+
+The preferred way to install Code2Image Master yourself. You’ll need Node.js 22 or later and npm.
+
+```sh
+npx skills add https://github.com/correr-zhou/code2image-master --skill code2image-master
+```
+
+The Skill lands in `.agents/skills/code2image-master`. Install its runtime dependencies from there.
+
+```sh
+npm --prefix .agents/skills/code2image-master/runtime ci --omit=dev
+```
+
+</details>
 
 <details>
 <summary><strong>Manual install</strong></summary>
@@ -374,7 +397,7 @@ Ask your agent to open a finished artwork in the workbench. In the browser, sele
 | 2 | [Etching](styles/etching/STYLE.md) | Fine lines printed from etched grooves cross and thicken into shadow. |
 | 3 | [Cyanotype](styles/cyanotype/STYLE.md) | Pale silhouettes sit on a Prussian blue ground, with softer edges where objects lift off the paper. |
 | 4 | [Woodcut](styles/woodcut/STYLE.md) | Carved white channels break up solid ink shapes and follow the form. |
-| 5 | [Riso · Riso](styles/riso/STYLE.md) | Separate spot inks overlap to create extra colors and retain the texture of the print. |
+| 5 | [Riso](styles/riso/STYLE.md) | Separate spot inks overlap to create extra colors and retain the texture of the print. |
 | 6 | [Screen printing](styles/screenprint/STYLE.md) | Flat spot colors meet at clean, stencil-defined edges. |
 | 7 | [Lithography](styles/lithography/STYLE.md) | Grainy crayon marks and fluid tusche washes share the same printed surface. |
 | 8 | [Copperplate mezzotint](styles/mezzotint/STYLE.md) | A velvety black ground gives way to smooth light where the copper plate is scraped and burnished. |
@@ -424,7 +447,7 @@ Ask your agent to open a finished artwork in the workbench. In the browser, sele
 | # | Style card | Style traits |
 | ---: | --- | --- |
 | 1 | [Brutalist poster](styles/brutalist-poster/STYLE.md) | Oversized lettering, exposed grids and abrupt crops give the poster a blunt visual hierarchy. |
-| 2 | [Art Deco · Art Deco](styles/art-deco/STYLE.md) | Stepped and radiating patterns echo across silhouettes, borders and lettering. |
+| 2 | [Art Deco](styles/art-deco/STYLE.md) | Stepped and radiating patterns echo across silhouettes, borders and lettering. |
 | 3 | [Bauhaus](styles/bauhaus/STYLE.md) | Type, geometric shapes and photographs share the layout through shifts in scale and position. |
 | 4 | [Swiss typography](styles/swiss-typography/STYLE.md) | An asymmetric layout uses shared columns and baselines to align the information. |
 | 5 | [De Stijl](styles/de-stijl/STYLE.md) | Horizontal and vertical lines frame unequal color rectangles and open space. |
