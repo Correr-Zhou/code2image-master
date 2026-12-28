@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#亮点">亮点</a> ·
+  <a href="#社区">社区</a> ·
   <a href="#安装">安装</a> ·
   <a href="#快速上手">快速上手</a> ·
   <a href="#交互式工作台">交互式工作台</a> ·
@@ -36,6 +37,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **草稿定章法，正稿几番推敲。** 独立评审 Agent 看图定位问题，绘图 Agent 改稿、出图、再送审。
 - **用计算塑造画面。** 3D 场景试机位，逆运动学定姿态，并计算遮挡、光照、支撑、形变、折射和液体形态。
 - **打开工作台，直接改图。** 改文字、移图层、调参数，批注直接落在画上。
+
+## 社区
+
+社区用 Code2Image Master 做出来的作品：
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="白墙上探出的波斯菊与雏菊照片，下方是同一画面的油画棒重绘，配手写短句 Bloom where you are planted"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">Easya 在 X 上的介绍</a>：把照片重绘成油画棒明信片，每张配一句手写短句，盖一枚红色印章。该帖已有 <b>45K+</b> 浏览和 <b>1K+</b> 点赞。
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="Code2Image 风格画廊页面，展示 Marks, lines and grain 一组的风格样图网格"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Code2Image 风格画廊</a>：Shared Inventions 把整个风格库铺在一页上，101 种画风各配一张样图，点进去就是它所依据的风格卡。
+</td>
+</tr>
+</table>
+
+用它画了什么？欢迎提 PR 加到这里！
 
 ## 安装
 

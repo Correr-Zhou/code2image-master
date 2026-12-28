@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#destacados">Destacados</a> ·
+  <a href="#comunidad">Comunidad</a> ·
   <a href="#instalación">Instalación</a> ·
   <a href="#inicio-rápido">Inicio rápido</a> ·
   <a href="#banco-de-trabajo">Banco de trabajo</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **Edita la obra en tu navegador.** Modifica textos, mueve capas, ajusta parámetros y fija notas directamente sobre el lienzo.
 
 
+
+## Comunidad
+
+Hecho con Code2Image Master por la comunidad:
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="Una fotografía de cosmos y margaritas desbordando un muro blanco, redibujada debajo al pastel al óleo con la frase manuscrita Bloom where you are planted"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">La presentación de Easya en X</a>: fotografías redibujadas como postales al pastel al óleo, cada una con una frase manuscrita y un sello rojo. La publicación acumula <b>45K+</b> visualizaciones y <b>1K+</b> me gusta.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="La página Galería de estilos Code2Image, con una cuadrícula de imágenes de muestra de los estilos de la familia Marks, lines and grain"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Galería de estilos Code2Image</a>: Shared Inventions despliega toda la biblioteca de estilos en una sola página, con una imagen de muestra para cada uno de los 101 estilos enlazada a la ficha de estilo de la que salió.
+</td>
+</tr>
+</table>
+
+¿Has dibujado algo con él? ¡Abre un pull request y añádelo aquí!
 
 ## Instalación
 

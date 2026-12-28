@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#주요-기능">주요 기능</a> ·
+  <a href="#커뮤니티">커뮤니티</a> ·
   <a href="#설치">설치</a> ·
   <a href="#빠른-시작">빠른 시작</a> ·
   <a href="#워크벤치">워크벤치</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **브라우저에서 작품을 편집한다.** 텍스트를 고치고, 레이어를 옮기고, 파라미터를 조정하고, 캔버스 위에 바로 메모를 붙인다.
 
 
+
+## 커뮤니티
+
+커뮤니티가 Code2Image Master로 만든 것들:
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="흰 담장 위로 넘쳐나는 코스모스와 데이지 사진과, 그 아래 같은 장면을 오일 파스텔로 다시 그리고 Bloom where you are planted라는 손글씨를 더한 이미지"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">Easya의 X 소개 글</a>: 사진을 오일 파스텔 엽서로 다시 그리고, 각각에 손글씨 한 줄과 붉은 낙관을 더했다. 이 글은 <b>45K+</b> 조회와 <b>1K+</b> 좋아요를 기록했다.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="Code2Image 스타일 갤러리 페이지. Marks, lines and grain 계열의 스타일 샘플 이미지가 격자로 나열되어 있다"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Code2Image 스타일 갤러리</a>: Shared Inventions가 스타일 라이브러리 전체를 한 페이지에 펼쳐 놓았다. 101가지 스타일마다 샘플 이미지가 있고, 각각 그 그림이 따른 스타일 카드로 이어진다.
+</td>
+</tr>
+</table>
+
+무언가 그렸다면 풀 리퀘스트를 보내 여기에 추가해 보자!
 
 ## 설치
 

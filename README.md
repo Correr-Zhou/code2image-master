@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#highlights">Highlights</a> ·
+  <a href="#community">Community</a> ·
   <a href="#install">Install</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#workbench">Workbench</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **Edit the artwork in your browser.** Edit text, move layers, tune parameters, and pin notes right on the canvas.
 
 
+
+## Community
+
+Made with Code2Image Master by the community:
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="A photograph of cosmos and daisies spilling over a white wall, redrawn below in oil pastel with the hand-lettered line Bloom where you are planted"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">Easya's introduction on X</a>: photographs redrawn as oil-pastel postcards, each hand-lettered with a line of its own and sealed with a red stamp. The post has <b>45K+</b> views and <b>1K+</b> likes.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="assets/community/sharedinventions-style-gallery.jpg" width="135" alt="The Code2Image style gallery page, showing a grid of sample images for the Marks, lines and grain styles"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Code2Image style gallery</a>: Shared Inventions lays the whole style library out on one page, with a sample image for each of the 101 styles linking to the style card it was drawn from.
+</td>
+</tr>
+</table>
+
+Drawn something with it? Open a pull request and add it here!
 
 ## Install
 

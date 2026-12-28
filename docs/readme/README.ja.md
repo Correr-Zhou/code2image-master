@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#ハイライト">ハイライト</a> ·
+  <a href="#コミュニティ">コミュニティ</a> ·
   <a href="#インストール">インストール</a> ·
   <a href="#クイックスタート">クイックスタート</a> ·
   <a href="#ワークベンチ">ワークベンチ</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **ブラウザで作品を編集。** テキストの編集、レイヤーの移動、パラメータの調整、キャンバス上への注釈のピン留めができます。
 
 
+
+## コミュニティ
+
+コミュニティが Code2Image Master で作ったもの：
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="白い壁からあふれるコスモスとデイジーの写真と、その下に同じ情景をオイルパステルで描き直し、Bloom where you are planted の手書き文字を添えた画像"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">Easya さんの紹介ポスト</a>：写真をオイルパステル調のポストカードに描き直し、それぞれに手書きの一文と朱印を添えています。この投稿は <b>45K+</b> 表示、<b>1K+</b> いいねを集めました。
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="Code2Image スタイルギャラリーのページ。Marks, lines and grain のスタイルのサンプル画像がグリッド状に並んでいる"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Code2Image スタイルギャラリー</a>：Shared Inventions がスタイルライブラリ全体を 1 ページにまとめています。101 のスタイルそれぞれにサンプル画像があり、元になったスタイルカードへリンクしています。
+</td>
+</tr>
+</table>
+
+何か描いたら、プルリクエストでここに追加してください！
 
 ## インストール
 

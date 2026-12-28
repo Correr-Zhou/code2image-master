@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="#أبرز-المزايا">أبرز المزايا</a> ·
+  <a href="#المجتمع">المجتمع</a> ·
   <a href="#التثبيت">التثبيت</a> ·
   <a href="#البدء-السريع">البدء السريع</a> ·
   <a href="#طاولة-العمل">طاولة العمل</a> ·
@@ -40,6 +41,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **حرِّر العمل الفني في متصفحك.** عدّل النصوص، وحرّك الطبقات، واضبط المعاملات، وثبّت الملاحظات على لوحة الرسم مباشرة.
 
 
+
+## المجتمع
+
+أعمال صنعها المجتمع باستخدام Code2Image Master:
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="صورة فوتوغرافية لأزهار الكوزموس والأقحوان تتدلى فوق جدار أبيض، وتحتها المشهد نفسه مُعاد رسمه بالباستيل الزيتي مع عبارة Bloom where you are planted بخط اليد"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">تعريف Easya على X</a>: صور فوتوغرافية أُعيد رسمها كبطاقات بريدية بالباستيل الزيتي، كل واحدة بعبارة مكتوبة بخط اليد وختم أحمر. حصد المنشور <b>45K+</b> مشاهدة و<b>1K+</b> إعجاب.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="صفحة معرض أساليب Code2Image، وتعرض شبكة من الصور النموذجية لأساليب عائلة Marks, lines and grain"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">معرض أساليب Code2Image</a>: يعرض Shared Inventions مكتبة الأساليب كاملة في صفحة واحدة، مع صورة نموذجية لكل أسلوب من الأساليب الـ101 تربطها ببطاقة الأسلوب التي رُسمت منها.
+</td>
+</tr>
+</table>
+
+هل رسمت شيئًا به؟ افتح طلب سحب وأضفه هنا!
 
 ## التثبيت
 

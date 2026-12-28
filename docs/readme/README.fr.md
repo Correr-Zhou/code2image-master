@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#points-forts">Points forts</a> ·
+  <a href="#communauté">Communauté</a> ·
   <a href="#installation">Installation</a> ·
   <a href="#démarrage-rapide">Démarrage rapide</a> ·
   <a href="#atelier">Atelier</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **Retouchez l’œuvre dans votre navigateur.** Modifiez le texte, déplacez les calques, réglez les paramètres et épinglez des notes directement sur la toile.
 
 
+
+## Communauté
+
+Réalisé avec Code2Image Master par la communauté :
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="Une photographie de cosmos et de marguerites débordant d’un mur blanc, redessinée en dessous au pastel gras avec la phrase manuscrite Bloom where you are planted"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">La présentation d’Easya sur X</a>: des photographies redessinées en cartes postales au pastel gras, chacune accompagnée d’une phrase manuscrite et d’un sceau rouge. Le billet compte <b>45K+</b> vues et <b>1K+</b> mentions J’aime.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="La page Galerie de styles Code2Image, montrant une grille d’images d’exemple pour les styles de la famille Marks, lines and grain"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Galerie de styles Code2Image</a>: Shared Inventions présente toute la bibliothèque de styles sur une seule page, avec une image d’exemple pour chacun des 101 styles, reliée à la fiche de style dont elle est issue.
+</td>
+</tr>
+</table>
+
+Vous avez dessiné quelque chose avec ? Ouvrez une pull request et ajoutez-le ici !
 
 ## Installation
 

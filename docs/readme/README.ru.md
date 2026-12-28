@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="#возможности">Возможности</a> ·
+  <a href="#сообщество">Сообщество</a> ·
   <a href="#установка">Установка</a> ·
   <a href="#быстрый-старт">Быстрый старт</a> ·
   <a href="#мастерская">Мастерская</a> ·
@@ -38,6 +39,31 @@ https://github.com/user-attachments/assets/aabeb587-8191-41e6-9623-937db554781c
 - **Правьте работу прямо в браузере.** Меняйте текст, двигайте слои, настраивайте параметры и прикалывайте заметки прямо на холсте.
 
 
+
+## Сообщество
+
+Сделано сообществом с помощью Code2Image Master:
+
+<table>
+<tr>
+<td width="18%" align="center">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606"><img src="../../assets/community/easya-bloom-where-you-are-planted.jpg" width="135" alt="Фотография космей и ромашек над белой стеной, под ней та же сцена, перерисованная масляной пастелью с рукописной строкой Bloom where you are planted"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://x.com/Callmeeasya/status/2134255420453892606">Рассказ Easya в X</a>: фотографии, перерисованные в открытки масляной пастелью, каждая с рукописной строкой и красной печатью. У поста <b>45K+</b> просмотров и <b>1K+</b> лайков.
+</td>
+</tr>
+<tr>
+<td width="18%" align="center">
+  <a href="https://tools.sharedinventions.com/styles/"><img src="../../assets/community/sharedinventions-style-gallery.jpg" width="135" alt="Страница «Галерея стилей Code2Image» с сеткой образцов стилей из семейства Marks, lines and grain"></a>
+</td>
+<td width="82%" valign="middle">
+  <a href="https://tools.sharedinventions.com/styles/">Галерея стилей Code2Image</a>: Shared Inventions выкладывает всю библиотеку стилей на одной странице: для каждого из 101 стиля есть образец, который ведёт к карточке стиля, по которой он нарисован.
+</td>
+</tr>
+</table>
+
+Нарисовали что-нибудь? Откройте пулл-реквест и добавьте сюда!
 
 ## Установка
 
